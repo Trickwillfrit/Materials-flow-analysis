@@ -1,0 +1,17 @@
+Propagation,Scenario,Cases,Changed,Max_abs_change,D_changed
+Demand channel,15-year life,46,12,1,12
+Demand channel,25-year life,46,16,1,16
+Demand channel,Baseline,46,0,0,0
+Demand channel,Distributed lifetime,46,1,1,1
+Demand channel,Fixed 2018 mix,46,13,1,13
+Demand channel,Higher intensity,46,11,1,11
+Demand channel,Lower intensity,46,6,1,6
+Demand channel,Medium recycling maturity,46,46,1,0
+Joint scenario,15-year life,46,11,1,11
+Joint scenario,25-year life,46,15,1,15
+Joint scenario,Baseline,46,0,0,0
+Joint scenario,Distributed lifetime,46,8,1,8
+Joint scenario,Fixed 2018 mix,46,16,2,13
+Joint scenario,Higher intensity,46,11,1,11
+Joint scenario,Lower intensity,46,6,1,6
+Joint scenario,Medium recycling maturity,46,46,1,0

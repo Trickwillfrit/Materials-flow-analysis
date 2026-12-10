@@ -1,0 +1,17 @@
+Year,Subtechnology,Share,Technology
+2018,c-Si,0.954,Solar PV
+2018,CdTe,0.024,Solar PV
+2018,CIGS,0.019,Solar PV
+2018,a-Si,0.003,Solar PV
+2050,c-Si,0.77,Solar PV
+2050,CdTe,0.1,Solar PV
+2050,CIGS,0.1,Solar PV
+2050,a-Si,0.03,Solar PV
+2018,DD-EESG,0.3,Wind
+2018,DD-PMSG,0.07,Wind
+2018,GB-PMSG,0.23,Wind
+2018,GB-DFIG,0.4,Wind
+2050,DD-EESG,0.25,Wind
+2050,DD-PMSG,0.25,Wind
+2050,GB-PMSG,0.4,Wind
+2050,GB-DFIG,0.1,Wind

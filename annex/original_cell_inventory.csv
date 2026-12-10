@@ -1,0 +1,591 @@
+Original zero_based_cell,Cell type,Original section,Saved execution count,Assigned names,Function definitions,Literal CSV exports,Plot code
+0,markdown,# ENV-501 – Material Flow Analysis,,,,,False
+1,markdown,## 1. Load and inspect the raw IRENA datasets,,,,,False
+2,code,## 1. Load and inspect the raw IRENA datasets,586.0,"BASE_URL, pv_raw, pv_url, wind_raw, wind_url",,,False
+3,code,## 1. Load and inspect the raw IRENA datasets,587.0,,,,False
+4,markdown,## 2. Filter the raw IRENA datasets to Austria and Croatia,,,,,False
+5,code,## 2. Filter the raw IRENA datasets to Austria and Croatia,588.0,"countries, pv, wind",,,False
+6,markdown,## 3. Check historical data coverage,,,,,False
+7,code,## 3. Check historical data coverage,589.0,"pv_coverage, wind_coverage",,,False
+8,markdown,## 4. Standardize the historical capacity datasets,,,,,False
+9,code,## 4. Standardize the historical capacity datasets,590.0,"historical, pv_hist, wind_hist",,,False
+10,markdown,## 5. Quality control of the historical dataset,,,,,False
+11,code,## 5. Quality control of the historical dataset,591.0,"duplicates, latest_2025, negative_capacity",,,False
+12,markdown,## 6. Visual inspection of historical installed capacity,,,,,False
+13,code,## 6. Visual inspection of historical installed capacity,592.0,"country, subset, technology",,,True
+14,markdown,## 7. Define official future deployment anchors,,,,,False
+15,code,## 7. Define official future deployment anchors,593.0,future_anchors,,,False
+16,markdown,## 8. Compare 2025 observed capacity with 2030 scenario targets,,,,,False
+17,code,## 8. Compare 2025 observed capacity with 2030 scenario targets,594.0,"capacity_2025, capacity_2030, comparison_2030",,,False
+18,markdown,## 9. Construct annual future capacity pathways,,,,,False
+19,code,## 9. Construct annual future capacity pathways,595.0,"anchors, capacities, country, future_annual, future_annual_list, start_2025, technology, temp, years",,,False
+20,markdown,## 10. Validate the interpolated capacity pathway,,,,,False
+21,code,## 10. Validate the interpolated capacity pathway,596.0,anchor_check,,,False
+22,markdown,## 11. Combine historical observations and future scenario pathways,,,,,False
+23,code,## 11. Combine historical observations and future scenario pathways,597.0,"columns, deployment, future_deployment, historical_deployment",,,False
+24,markdown,## 12. Final quality control of the deployment pathway,,,,,False
+25,code,## 12. Final quality control of the deployment pathway,598.0,"duplicate_count, negative_count, transition_check",,,False
+26,markdown,## 13. Visualize the complete deployment pathways to 2050,,,,,False
+27,code,## 13. Visualize the complete deployment pathways to 2050,599.0,"country, country_colors, default_colors, last_observed, modelled, modelled_plot, observed, technology",,,True
+28,markdown,## 14. Export the validated deployment pathway,,,,,False
+29,code,## 14. Export the validated deployment pathway,600.0,,,deployment_pathway_2000_2050.csv,False
+30,markdown,## 15. Define technology subcategories,,,,,False
+31,markdown,## 15. Define technology subcategories,,,,,False
+32,code,## 15. Define technology subcategories,601.0,pv_share_anchors,,,False
+33,code,## 15. Define technology subcategories,602.0,pv_share_check,,,False
+34,markdown,## 17. Historical PV subtechnology-share assumption,,,,,False
+35,code,## 17. Historical PV subtechnology-share assumption,603.0,"pv_share_list, pv_shares, pv_subtechnologies, share, share_2018, share_2050, share_status, subtech, year",,,False
+36,code,## 17. Historical PV subtechnology-share assumption,604.0,"key_years, pv_key_years, pv_share_check",,,False
+37,markdown,## 18. Calculate annual net PV capacity changes,,,,,False
+38,code,## 18. Calculate annual net PV capacity changes,605.0,pv_deployment,,,False
+39,code,## 18. Calculate annual net PV capacity changes,606.0,negative_pv_changes,,,False
+40,markdown,## 19. Separate positive PV additions from capacity reductions,,,,,False
+41,code,## 19. Separate positive PV additions from capacity reductions,607.0,,,,False
+42,code,## 19. Separate positive PV additions from capacity reductions,608.0,,,,False
+43,markdown,## 20. Allocate annual PV additions by subtechnology,,,,,False
+44,code,## 20. Allocate annual PV additions by subtechnology,609.0,pv_additions_subtech,,,False
+45,code,## 20. Allocate annual PV additions by subtechnology,610.0,pv_subtech_check,,,False
+46,code,## 20. Allocate annual PV additions by subtechnology,611.0,,,,False
+47,markdown,## 21. Define PV material-intensity input data,,,,,False
+48,code,## 21. Define PV material-intensity input data,612.0,pv_common_materials,,,False
+49,code,## 21. Define PV material-intensity input data,613.0,pv_specific_mi,,,False
+50,markdown,## 22. Standardize PV material-intensity units,,,,,False
+51,code,## 22. Standardize PV material-intensity units,614.0,,,,False
+52,code,## 22. Standardize PV material-intensity units,615.0,,,,False
+53,markdown,## 23. Construct annual PV material-intensity pathways,,,,,False
+54,code,## 23. Construct annual PV material-intensity pathways,616.0,"anchor_values, anchor_years, annual_mi_list, group, intensity, material, pv_specific_mi_annual, status, subtech, year",,,False
+55,code,## 23. Construct annual PV material-intensity pathways,617.0,mi_key_years,,,False
+56,markdown,## 24. Calculate annual PV-specific material inflows,,,,,False
+57,code,## 24. Calculate annual PV-specific material inflows,618.0,pv_specific_inflows,,,False
+58,code,## 24. Calculate annual PV-specific material inflows,619.0,,,,False
+59,code,## 24. Calculate annual PV-specific material inflows,620.0,,,,False
+60,markdown,## 25. Calculate annual common PV material inflows,,,,,False
+61,code,## 25. Calculate annual common PV material inflows,621.0,pv_common_inflows,,,False
+62,code,## 25. Calculate annual common PV material inflows,622.0,,,,False
+63,code,## 25. Calculate annual common PV material inflows,623.0,,,,False
+64,markdown,## 26. Combine common and subtechnology-specific PV material inflows,,,,,False
+65,code,## 26. Combine common and subtechnology-specific PV material inflows,624.0,"pv_common_combined, pv_material_inflows, pv_specific_combined",,,False
+66,code,## 26. Combine common and subtechnology-specific PV material inflows,625.0,,,,False
+67,markdown,## 27. Aggregate annual PV material inflows by material,,,,,False
+68,code,## 27. Aggregate annual PV material inflows by material,626.0,pv_material_inflows_total,,,False
+69,markdown,## 28. Construct a stock-driven PV capacity model,,,,,False
+70,code,## 28. Construct a stock-driven PV capacity model,627.0,"PV_LIFETIME, TOL, country, first_year, gross_addition, gross_additions, group, i, opening_stock, previous_stock, pv_dynamic_capacity, pv_dynamic_records, required_gross_addition, retirement_cohort_year, row, scheduled_eol, stock_adjustment, stock_change, target_stock, year",,,False
+71,markdown,## 28. Construct a stock-driven PV capacity model,,,,,False
+72,code,## 28. Construct a stock-driven PV capacity model,628.0,"adjustment, country, eol, gross, group, idx, j, previous_idx, previous_stock, row_idx",,,False
+73,code,## 28. Construct a stock-driven PV capacity model,629.0,,,,False
+74,markdown,## 29. Allocate dynamic PV capacity cohorts by subtechnology,,,,,False
+75,code,## 29. Allocate dynamic PV capacity cohorts by subtechnology,630.0,"pv_capacity_cohorts, pv_capacity_cohorts_subtech",,,False
+76,code,## 29. Allocate dynamic PV capacity cohorts by subtechnology,631.0,pv_cohort_check,,,False
+77,code,## 29. Allocate dynamic PV capacity cohorts by subtechnology,632.0,,,,False
+78,markdown,## 30. Calculate PV-specific material cohorts,,,,,False
+79,code,## 30. Calculate PV-specific material cohorts,633.0,pv_specific_cohort_materials,,,False
+80,code,## 30. Calculate PV-specific material cohorts,634.0,,,,False
+81,code,## 30. Calculate PV-specific material cohorts,635.0,,,,False
+82,markdown,## 31. Calculate common PV material cohorts,,,,,False
+83,code,## 31. Calculate common PV material cohorts,636.0,pv_common_cohort_materials,,,False
+84,code,## 31. Calculate common PV material cohorts,637.0,,,,False
+85,code,## 31. Calculate common PV material cohorts,638.0,,,,False
+86,markdown,## 32. Combine PV material cohorts into a master dataset,,,,,False
+87,code,## 32. Combine PV material cohorts into a master dataset,639.0,"pv_common_master, pv_material_cohorts, pv_specific_master",,,False
+88,code,## 32. Combine PV material cohorts into a master dataset,640.0,,,,False
+89,code,## 32. Combine PV material cohorts into a master dataset,641.0,,,,False
+90,markdown,## 33. Assign end-of-life years to PV material cohorts,,,,,False
+91,code,## 33. Assign end-of-life years to PV material cohorts,642.0,pv_material_cohorts_eol,,,False
+92,code,## 33. Assign end-of-life years to PV material cohorts,643.0,pv_eol_outflows,,,False
+93,code,## 33. Assign end-of-life years to PV material cohorts,644.0,,,,False
+94,markdown,## 34. Aggregate annual PV end-of-life material outflows,,,,,False
+95,code,## 34. Aggregate annual PV end-of-life material outflows,645.0,pv_material_outflows_total,,,False
+96,code,## 34. Aggregate annual PV end-of-life material outflows,646.0,,,,False
+97,code,## 34. Aggregate annual PV end-of-life material outflows,647.0,,,,False
+98,markdown,## 35. Aggregate annual dynamic PV material inflows,,,,,False
+99,code,## 35. Aggregate annual dynamic PV material inflows,648.0,pv_material_inflows_dynamic,,,False
+100,code,## 35. Aggregate annual dynamic PV material inflows,649.0,,,,False
+101,code,## 35. Aggregate annual dynamic PV material inflows,650.0,,,,False
+102,markdown,## 36. Calculate annual in-use PV material stocks,,,,,False
+103,code,## 36. Calculate annual in-use PV material stocks,651.0,pv_initial_material_stock,,,False
+104,code,## 36. Calculate annual in-use PV material stocks,652.0,"country, country_years, first_year, last_year, material, materials, pv_material_balance, pv_stock_records, year",,,False
+105,code,## 36. Calculate annual in-use PV material stocks,653.0,pv_material_balance,,,False
+106,code,## 36. Calculate annual in-use PV material stocks,654.0,"country, group, idx, inflow, initial_stock, j, material, outflow, previous_idx, previous_stock, pv_material_balance, row_idx, year",,,False
+107,code,## 36. Calculate annual in-use PV material stocks,655.0,,,,False
+108,code,## 36. Calculate annual in-use PV material stocks,656.0,,,,False
+109,markdown,## 37. Validate the PV material mass balance,,,,,False
+110,code,## 37. Validate the PV material mass balance,657.0,pv_balance_qc,,,False
+111,markdown,## 38. Compare PV net additions and gross installations,,,,,False
+112,code,## 38. Compare PV net additions and gross installations,658.0,pv_capacity_results,,,False
+113,code,## 38. Compare PV net additions and gross installations,659.0,"country, plot_data",,,True
+114,code,## 38. Compare PV net additions and gross installations,660.0,"country, plot_data",,,True
+115,markdown,## 39. Visualize PV material flows and in-use stocks,,,,,False
+116,code,## 39. Visualize PV material flows and in-use stocks,661.0,"pv_selected_material, selected_material",,,False
+117,code,## 39. Visualize PV material flows and in-use stocks,662.0,"country, plot_data",,,True
+118,code,## 39. Visualize PV material flows and in-use stocks,663.0,,,,True
+119,code,## 39. Visualize PV material flows and in-use stocks,664.0,"country, plot_data",,,True
+120,code,## 39. Visualize PV material flows and in-use stocks,665.0,,,,True
+121,markdown,## 40. Compare PV copper stocks between Austria and Croatia,,,,,False
+122,code,## 40. Compare PV copper stocks between Austria and Croatia,666.0,"country, country_data, cu_stock_comparison",,,True
+123,code,## 40. Compare PV copper stocks between Austria and Croatia,667.0,"comparison_years, cu_stock_key_years",,,False
+124,code,## 40. Compare PV copper stocks between Austria and Croatia,668.0,,,,False
+125,markdown,## 41. Export validated PV MFA results,,,,,False
+126,code,## 41. Export validated PV MFA results,669.0,,,"pv_dynamic_capacity_2000_2050.csv, pv_material_cohorts_2000_2050.csv, pv_material_inflows_2000_2050.csv, pv_material_outflows_2000_2050.csv, pv_material_balance_2000_2050.csv",False
+127,markdown,## 42. Define the wind subtechnology modelling framework,,,,,False
+128,markdown,## 43. Define wind subtechnology-share anchors,,,,,False
+129,code,## 43. Define wind subtechnology-share anchors,670.0,wind_share_anchors,,,False
+130,code,## 43. Define wind subtechnology-share anchors,671.0,"pm_share, wind_anchor_check, year",,,False
+131,markdown,## 44. Construct annual wind subtechnology-share pathways,,,,,False
+132,code,## 44. Construct annual wind subtechnology-share pathways,672.0,"share, share_2018, share_2050, share_status, subtech, wind_share_list, wind_shares, wind_subtechnologies, year",,,False
+133,code,## 44. Construct annual wind subtechnology-share pathways,673.0,wind_share_check,,,False
+134,code,## 44. Construct annual wind subtechnology-share pathways,674.0,wind_key_years,,,False
+135,markdown,## 45. Calculate annual net wind capacity changes,,,,,False
+136,code,## 45. Calculate annual net wind capacity changes,675.0,wind_deployment,,,False
+137,code,## 45. Calculate annual net wind capacity changes,676.0,negative_wind_changes,,,False
+138,markdown,## 46. Construct a stock-driven wind capacity model,,,,,False
+139,code,## 46. Construct a stock-driven wind capacity model,677.0,"TOL, WIND_LIFETIME, country, first_year, gross_addition, gross_additions, group, i, opening_stock, previous_stock, required_gross_addition, retirement_cohort_year, row, scheduled_eol, stock_adjustment, stock_change, target_stock, wind_dynamic_capacity, wind_dynamic_records, year",,,False
+140,code,## 46. Construct a stock-driven wind capacity model,678.0,"adjustment, country, eol, gross, group, idx, j, previous_idx, previous_stock, row_idx",,,False
+141,code,## 46. Construct a stock-driven wind capacity model,679.0,,,,False
+142,markdown,## 47. Allocate wind capacity cohorts by subtechnology,,,,,False
+143,code,## 47. Allocate wind capacity cohorts by subtechnology,680.0,"wind_capacity_cohorts, wind_capacity_cohorts_subtech",,,False
+144,code,## 47. Allocate wind capacity cohorts by subtechnology,681.0,wind_cohort_check,,,False
+145,code,## 47. Allocate wind capacity cohorts by subtechnology,682.0,,,,False
+146,markdown,## 48. Define wind material-intensity data,,,,,False
+147,code,## 48. Define wind material-intensity data,683.0,wind_material_intensity,,,False
+148,code,## 48. Define wind material-intensity data,684.0,wind_mi_long,,,False
+149,code,## 48. Define wind material-intensity data,685.0,,,,False
+150,code,## 48. Define wind material-intensity data,686.0,,,,False
+151,markdown,## 49. Calculate wind material cohorts,,,,,False
+152,code,## 49. Calculate wind material cohorts,687.0,wind_material_cohorts,,,False
+153,code,## 49. Calculate wind material cohorts,688.0,,,,False
+154,code,## 49. Calculate wind material cohorts,689.0,,,,False
+155,markdown,## 50. Calculate annual wind material inflows and end-of-life outflows,,,,,False
+156,code,## 50. Calculate annual wind material inflows and end-of-life outflows,690.0,wind_material_inflows,,,False
+157,code,## 50. Calculate annual wind material inflows and end-of-life outflows,691.0,,,,False
+158,code,## 50. Calculate annual wind material inflows and end-of-life outflows,692.0,"wind_eol_outflows, wind_material_cohorts_eol",,,False
+159,code,## 50. Calculate annual wind material inflows and end-of-life outflows,693.0,wind_material_outflows,,,False
+160,code,## 50. Calculate annual wind material inflows and end-of-life outflows,694.0,,,,False
+161,markdown,## 51. Calculate annual in-use wind material stocks,,,,,False
+162,code,## 51. Calculate annual in-use wind material stocks,695.0,wind_initial_material_stock,,,False
+163,code,## 51. Calculate annual in-use wind material stocks,696.0,"country, country_years, first_year, last_year, material, wind_material_balance, wind_materials, wind_stock_records, year",,,False
+164,code,## 51. Calculate annual in-use wind material stocks,697.0,wind_material_balance,,,False
+165,code,## 51. Calculate annual in-use wind material stocks,698.0,"country, group, idx, inflow, initial_stock, j, material, outflow, previous_idx, previous_stock, row_idx, wind_material_balance",,,False
+166,code,## 51. Calculate annual in-use wind material stocks,699.0,,,,False
+167,code,## 51. Calculate annual in-use wind material stocks,700.0,,,,False
+168,markdown,## 52. Validate the wind material mass balance,,,,,False
+169,code,## 52. Validate the wind material mass balance,701.0,wind_balance_qc,,,False
+170,markdown,## 53. Visualize wind neodymium flows and in-use stocks,,,,,False
+171,code,## 53. Visualize wind neodymium flows and in-use stocks,702.0,"selected_wind_material, wind_selected_material",,,False
+172,code,## 53. Visualize wind neodymium flows and in-use stocks,703.0,"country, plot_data",,,True
+173,code,## 53. Visualize wind neodymium flows and in-use stocks,704.0,,,,True
+174,code,## 53. Visualize wind neodymium flows and in-use stocks,705.0,"country, plot_data",,,True
+175,code,## 53. Visualize wind neodymium flows and in-use stocks,706.0,,,,True
+176,markdown,## 54. Compare wind neodymium stocks between Austria and Croatia,,,,,False
+177,code,## 54. Compare wind neodymium stocks between Austria and Croatia,707.0,"country, country_data, nd_stock_comparison",,,True
+178,code,## 54. Compare wind neodymium stocks between Austria and Croatia,708.0,"comparison_years, nd_stock_key_years",,,False
+179,markdown,## 55. Export validated wind MFA results,,,,,False
+180,code,## 55. Export validated wind MFA results,709.0,,,"wind_dynamic_capacity_2000_2050.csv, wind_material_cohorts_2000_2050.csv, wind_material_inflows_2000_2050.csv, wind_material_outflows_2000_2050.csv, wind_material_balance_2000_2050.csv",False
+181,markdown,## 56. Define the integrated material criticality framework,,,,,False
+182,markdown,## 57. Define country-specific criticality adjustment rules,,,,,False
+183,markdown,## 58. Calculate baseline-to-target deployment gaps,,,,,False
+184,code,## 58. Calculate baseline-to-target deployment gaps,710.0,bt_capacity,,,False
+185,code,## 58. Calculate baseline-to-target deployment gaps,711.0,,bt_adjustment,,False
+186,code,## 58. Calculate baseline-to-target deployment gaps,712.0,,,,False
+187,markdown,## 59. Calculate material-demand growth,,,,,False
+188,code,## 59. Calculate material-demand growth,713.0,"material_demand_input, pv_demand_growth_input, wind_demand_growth_input",,,False
+189,code,## 59. Calculate material-demand growth,714.0,material_demand_growth,,,False
+190,code,## 59. Calculate material-demand growth,715.0,,,,False
+191,code,## 59. Calculate material-demand growth,716.0,,,,False
+192,code,## 59. Calculate material-demand growth,717.0,,demand_growth_adjustment,,False
+193,code,## 59. Calculate material-demand growth,718.0,,,,False
+194,markdown,## 60. Define recycling maturity,,,,,False
+195,code,## 60. Define recycling maturity,719.0,recycling_maturity,,,False
+196,code,## 60. Define recycling maturity,720.0,,rm_adjustment,,False
+197,code,## 60. Define recycling maturity,721.0,,,,False
+198,markdown,## 61. Define the criticality-material scope,,,,,False
+199,code,## 61. Define the criticality-material scope,722.0,"all_mfa_materials, criticality_materials, material, structural_materials_excluded",,,False
+200,code,## 61. Define the criticality-material scope,723.0,external_criticality,,,False
+201,markdown,## 62. Calculate the external Energy Demand sub-score,,,,,False
+202,code,## 62. Calculate the external Energy Demand sub-score,724.0,"material_subtechnology_presence, pv_common_presence, pv_specific_presence, wind_presence",,,False
+203,code,## 62. Calculate the external Energy Demand sub-score,725.0,"criticality_subtechnology_shares, pv_criticality_shares, wind_criticality_shares",,,False
+204,code,## 62. Calculate the external Energy Demand sub-score,726.0,material_share_candidates,,,False
+205,code,## 62. Calculate the external Energy Demand sub-score,727.0,dominant_material_subtechnology,,,False
+206,code,## 62. Calculate the external Energy Demand sub-score,728.0,,energy_demand_score,,False
+207,code,## 62. Calculate the external Energy Demand sub-score,729.0,external_criticality,,,False
+208,code,## 62. Calculate the external Energy Demand sub-score,730.0,,,,False
+209,code,## 62. Calculate the external Energy Demand sub-score,731.0,,,,False
+210,markdown,## 63. Compile substitutability-limitation scores,,,,,False
+211,code,## 63. Compile substitutability-limitation scores,732.0,substitutability,,,False
+212,code,## 63. Compile substitutability-limitation scores,733.0,"doe_substitutability_scores, mask, material, score",,,False
+213,code,## 63. Compile substitutability-limitation scores,734.0,,,,False
+214,markdown,## 64. Complete substitutability-limitation scores,,,,,False
+215,code,## 64. Complete substitutability-limitation scores,735.0,"additional_notes, additional_sources, additional_substitutability_scores, mask, material, score",,,False
+216,code,## 64. Complete substitutability-limitation scores,736.0,,,,False
+217,markdown,## 65. Calculate the Importance to Energy score,,,,,False
+218,code,## 65. Calculate the Importance to Energy score,737.0,external_criticality,,,False
+219,code,## 65. Calculate the Importance to Energy score,738.0,,,,False
+220,code,## 65. Calculate the Importance to Energy score,739.0,,,,False
+221,code,## 65. Calculate the Importance to Energy score,740.0,,,,False
+222,code,## 65. Calculate the Importance to Energy score,741.0,ite_change,,,False
+223,markdown,## 66. Define the Supply Risk framework,,,,,False
+224,code,## 66. Define the Supply Risk framework,742.0,supply_risk,,,False
+225,code,## 66. Define the Supply Risk framework,743.0,supply_risk_sources,,,False
+226,markdown,## 67. Define Supply Risk scoring thresholds,,,,,False
+227,markdown,## 68. Assess Basic Availability,,,,,False
+228,code,## 68. Assess Basic Availability,744.0,"doe_basic_availability_2025, mask, material, score",,,False
+229,code,## 68. Assess Basic Availability,745.0,"mask, material",,,False
+230,code,## 68. Assess Basic Availability,746.0,,,,False
+231,code,## 68. Assess Basic Availability,747.0,,,,False
+232,markdown,## 69. Complete the 2025 Basic Availability assessment,,,,,False
+233,code,## 69. Complete the 2025 Basic Availability assessment,748.0,"additional_ba_notes_2025, additional_ba_sources_2025, additional_basic_availability_2025",,,False
+234,code,## 69. Complete the 2025 Basic Availability assessment,749.0,"mask, material, score",,,False
+235,code,## 69. Complete the 2025 Basic Availability assessment,750.0,,,,False
+236,markdown,## 70. Assess long-term Basic Availability in 2050,,,,,False
+237,code,## 70. Assess long-term Basic Availability in 2050,751.0,basic_availability_2050_jrc,,,False
+238,code,## 70. Assess long-term Basic Availability in 2050,752.0,basic_availability_2050_notes,,,False
+239,code,## 70. Assess long-term Basic Availability in 2050,753.0,"final_2050_score, jrc_score, mask, material, score_2025",,,False
+240,code,## 70. Assess long-term Basic Availability in 2050,754.0,,,,False
+241,code,## 70. Assess long-term Basic Availability in 2050,755.0,ba_change,,,False
+242,markdown,## 71. Assess material-specific recycling rates,,,,,False
+243,code,## 71. Assess material-specific recycling rates,756.0,recycling_rates_eu,,,False
+244,code,## 71. Assess material-specific recycling rates,757.0,,recycling_rate_score,,False
+245,code,## 71. Assess material-specific recycling rates,758.0,"mask, material, rate",,,False
+246,code,## 71. Assess material-specific recycling rates,759.0,"mask, material, note, rare_earth_recycling_notes",,,False
+247,code,## 71. Assess material-specific recycling rates,760.0,,,,False
+248,code,## 71. Assess material-specific recycling rates,761.0,,,,False
+249,code,## 71. Assess material-specific recycling rates,762.0,recycling_summary,,,False
+250,markdown,"## 72. Assess Political, Regulatory and Social risk using WGI",,,,,False
+251,code,"## 72. Assess Political, Regulatory and Social risk using WGI",763.0,,wgi_score,,False
+252,code,"## 72. Assess Political, Regulatory and Social risk using WGI",764.0,wgi_producer_data,,,False
+253,code,"## 72. Assess Political, Regulatory and Social risk using WGI",765.0,"total_share, weighted_wgi",calculate_weighted_wgi,,False
+254,code,"## 72. Assess Political, Regulatory and Social risk using WGI",766.0,,,,False
+255,markdown,## 73. Populate producer-country data for the WGI assessment,,,,,False
+256,code,## 73. Populate producer-country data for the WGI assessment,767.0,wgi_block_1,,,False
+257,code,## 73. Populate producer-country data for the WGI assessment,768.0,"materials_block_1, wgi_producer_data",,,False
+258,code,## 73. Populate producer-country data for the WGI assessment,769.0,wgi_results_block_1,,,False
+259,code,## 73. Populate producer-country data for the WGI assessment,770.0,,,,False
+260,markdown,## 74. Populate producer-country data for the WGI assessment – Block 2,,,,,False
+261,code,## 74. Populate producer-country data for the WGI assessment – Block 2,771.0,wgi_block_2,,,False
+262,code,## 74. Populate producer-country data for the WGI assessment – Block 2,772.0,"materials_block_2, wgi_producer_data",,,False
+263,code,## 74. Populate producer-country data for the WGI assessment – Block 2,773.0,wgi_results_block_2,,,False
+264,code,## 74. Populate producer-country data for the WGI assessment – Block 2,774.0,,,,False
+265,markdown,## 75. Populate producer-country data for the WGI assessment – Block 3,,,,,False
+266,code,## 75. Populate producer-country data for the WGI assessment – Block 3,775.0,wgi_block_3,,,False
+267,code,## 75. Populate producer-country data for the WGI assessment – Block 3,776.0,"materials_block_3, wgi_producer_data",,,False
+268,code,## 75. Populate producer-country data for the WGI assessment – Block 3,777.0,wgi_results_block_3,,,False
+269,code,## 75. Populate producer-country data for the WGI assessment – Block 3,778.0,,,,False
+270,markdown,"## 76. Consolidate the WGI-based Political, Regulatory and Social risk scores",,,,,False
+271,code,"## 76. Consolidate the WGI-based Political, Regulatory and Social risk scores",779.0,wgi_results_all,,,False
+272,code,"## 76. Consolidate the WGI-based Political, Regulatory and Social risk scores",780.0,,,,False
+273,code,"## 76. Consolidate the WGI-based Political, Regulatory and Social risk scores",781.0,supply_risk,,,False
+274,code,"## 76. Consolidate the WGI-based Political, Regulatory and Social risk scores",782.0,,,,False
+275,code,"## 76. Consolidate the WGI-based Political, Regulatory and Social risk scores",783.0,,,,False
+276,code,"## 76. Consolidate the WGI-based Political, Regulatory and Social risk scores",784.0,prs_summary,,,False
+277,markdown,## 77. Assess environmental supply risk using the Environmental Performance Index,,,,,False
+278,code,## 77. Assess environmental supply risk using the Environmental Performance Index,785.0,epi_2024,,,False
+279,code,## 77. Assess environmental supply risk using the Environmental Performance Index,786.0,,,,False
+280,code,## 77. Assess environmental supply risk using the Environmental Performance Index,787.0,,environmental_score,,False
+281,code,## 77. Assess environmental supply risk using the Environmental Performance Index,788.0,"epi_results_all, total_share, weighted_epi",calculate_weighted_epi,,False
+282,code,## 77. Assess environmental supply risk using the Environmental Performance Index,789.0,,,,False
+283,code,## 77. Assess environmental supply risk using the Environmental Performance Index,790.0,supply_risk,,,False
+284,code,## 77. Assess environmental supply risk using the Environmental Performance Index,791.0,,,,False
+285,markdown,## 78. Assess co-dependence on other markets,,,,,False
+286,code,## 78. Assess co-dependence on other markets,792.0,codependence_scores,,,False
+287,code,## 78. Assess co-dependence on other markets,793.0,codependence_sources,,,False
+288,code,## 78. Assess co-dependence on other markets,794.0,codependence_notes,,,False
+289,code,## 78. Assess co-dependence on other markets,795.0,"mask, material, score",,,False
+290,code,## 78. Assess co-dependence on other markets,796.0,,,,False
+291,code,## 78. Assess co-dependence on other markets,797.0,codependence_summary,,,False
+292,markdown,## 79. Assess Producer Diversity using the Herfindahl–Hirschman Index,,,,,False
+293,code,## 79. Assess Producer Diversity using the Herfindahl–Hirschman Index,798.0,,hhi_score,,False
+294,code,## 79. Assess Producer Diversity using the Herfindahl–Hirschman Index,799.0,"chunk, covered_share, hhi_lower, hhi_upper, lower_score, max_omitted_share, remaining, residual_hhi_upper, residual_share, shares, upper_score",calculate_hhi_bounds,,False
+295,code,## 79. Assess Producer Diversity using the Herfindahl–Hirschman Index,800.0,hhi_results_all,,,False
+296,code,## 79. Assess Producer Diversity using the Herfindahl–Hirschman Index,801.0,,,,False
+297,code,## 79. Assess Producer Diversity using the Herfindahl–Hirschman Index,802.0,supply_risk,,,False
+298,code,## 79. Assess Producer Diversity using the Herfindahl–Hirschman Index,803.0,,,,False
+299,markdown,## 80. Calculate the final Supply Risk score,,,,,False
+300,code,## 80. Calculate the final Supply Risk score,804.0,supply_risk_components,,,False
+301,code,## 80. Calculate the final Supply Risk score,805.0,,,,False
+302,code,## 80. Calculate the final Supply Risk score,806.0,,,,False
+303,code,## 80. Calculate the final Supply Risk score,807.0,,,,False
+304,code,## 80. Calculate the final Supply Risk score,808.0,supply_risk_summary,,,False
+305,code,## 80. Calculate the final Supply Risk score,809.0,supply_risk_change,,,False
+306,markdown,## 81. Construct the external criticality matrix,,,,,False
+307,code,## 81. Construct the external criticality matrix,810.0,external_criticality_matrix,,,False
+308,code,## 81. Construct the external criticality matrix,811.0,,,,False
+309,code,## 81. Construct the external criticality matrix,812.0,,classify_external_criticality,,False
+310,code,## 81. Construct the external criticality matrix,813.0,,,,False
+311,code,## 81. Construct the external criticality matrix,814.0,criticality_level_map,,,False
+312,code,## 81. Construct the external criticality matrix,815.0,,,,False
+313,code,## 81. Construct the external criticality matrix,816.0,external_matrix_summary,,,False
+314,code,## 81. Construct the external criticality matrix,817.0,external_class_counts,,,False
+315,code,## 81. Construct the external criticality matrix,818.0,external_class_change,,,False
+316,code,## 81. Construct the external criticality matrix,819.0,threshold_check,,,False
+317,markdown,## 82. Calculate the integrated country-specific criticality score,,,,,False
+318,code,## 82. Calculate the integrated country-specific criticality score,820.0,internal_adjustments,,,False
+319,code,## 82. Calculate the integrated country-specific criticality score,821.0,,,,False
+320,code,## 82. Calculate the integrated country-specific criticality score,822.0,internal_adjustments_criticality,,,False
+321,code,## 82. Calculate the integrated country-specific criticality score,823.0,,,,False
+322,code,## 82. Calculate the integrated country-specific criticality score,824.0,integrated_criticality,,,False
+323,code,## 82. Calculate the integrated country-specific criticality score,825.0,,,,False
+324,code,## 82. Calculate the integrated country-specific criticality score,826.0,,,,False
+325,code,## 82. Calculate the integrated country-specific criticality score,827.0,,,,False
+326,code,## 82. Calculate the integrated country-specific criticality score,828.0,,,,False
+327,code,## 82. Calculate the integrated country-specific criticality score,829.0,integrated_summary,,,False
+328,code,## 82. Calculate the integrated country-specific criticality score,830.0,integrated_score_counts,,,False
+329,code,## 82. Calculate the integrated country-specific criticality score,831.0,highest_criticality_2050,,,False
+330,markdown,## 83. Compare integrated criticality between Austria and Croatia,,,,,False
+331,code,## 83. Compare integrated criticality between Austria and Croatia,832.0,country_comparison,,,False
+332,code,## 83. Compare integrated criticality between Austria and Croatia,833.0,,,,False
+333,code,## 83. Compare integrated criticality between Austria and Croatia,834.0,comparison_2050,,,False
+334,code,## 83. Compare integrated criticality between Austria and Croatia,835.0,different_2050,,,False
+335,code,## 83. Compare integrated criticality between Austria and Croatia,836.0,comparison_direction_2050,,,False
+336,markdown,## 84. Visualize integrated material criticality,,,,,False
+337,code,## 84. Visualize integrated material criticality,837.0,"ax, col, colorbar, column_order, fig, fig_height, future_columns, i, im, j, material_order, matrix, plot_data, value",plot_integrated_criticality_heatmap,,True
+338,code,## 84. Visualize integrated material criticality,838.0,,,,False
+339,code,## 84. Visualize integrated material criticality,839.0,,,,False
+340,code,## 84. Visualize integrated material criticality,840.0,difference_plot,,,True
+341,markdown,## 85. Export baseline criticality results,,,,,False
+342,code,## 85. Export baseline criticality results,841.0,external_matrix_export,,"external_criticality_matrix_2025_2050.csv, supply_risk_2025_2050.csv, integrated_criticality_austria_croatia_2025_2050.csv, criticality_country_comparison_2025_2050.csv",False
+343,markdown,## 86. Define the uncertainty and sensitivity-analysis framework,,,,,False
+344,code,## 86. Define the uncertainty and sensitivity-analysis framework,842.0,sensitivity_scenarios,,,False
+345,markdown,## 87. Sensitivity analysis: technology lifetime,,,,,False
+346,code,## 87. Sensitivity analysis: technology lifetime,843.0,"calculated_stock, cohort_additions, country, gross_addition, group, i, opening_stock, previous_stock, records, required_addition, row, scheduled_eol, stock_adjustment, target_stock, tech_data, year",build_dynamic_capacity_sensitivity,,False
+347,code,## 87. Sensitivity analysis: technology lifetime,844.0,"lifetime, lifetime_capacity_results, lifetime_results_list, lifetime_scenarios, scenario, scenario_result, technology",,,False
+348,code,## 87. Sensitivity analysis: technology lifetime,845.0,,,,False
+349,code,## 87. Sensitivity analysis: technology lifetime,846.0,baseline_lifetime_check,,,False
+350,code,## 87. Sensitivity analysis: technology lifetime,847.0,lifetime_future,,,False
+351,code,## 87. Sensitivity analysis: technology lifetime,848.0,lifetime_summary,,,False
+352,markdown,## 88. Quantify lifetime sensitivity relative to the baseline,,,,,False
+353,code,## 88. Quantify lifetime sensitivity relative to the baseline,849.0,lifetime_baseline,,,False
+354,code,## 88. Quantify lifetime sensitivity relative to the baseline,850.0,lifetime_sensitivity_comparison,,,False
+355,code,## 88. Quantify lifetime sensitivity relative to the baseline,851.0,,,,False
+356,code,## 88. Quantify lifetime sensitivity relative to the baseline,852.0,,,,False
+357,markdown,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,,,,,False
+358,code,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,853.0,lifetime_capacity_cohorts,,,False
+359,code,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,854.0,pv_sensitivity_cohorts,,,False
+360,code,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,855.0,pv_specific_sensitivity,,,False
+361,code,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,856.0,pv_specific_sensitivity,,,False
+362,code,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,857.0,,,,False
+363,code,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,858.0,pv_common_sensitivity,,,False
+364,code,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,859.0,,,,False
+365,code,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,860.0,pv_lifetime_material_cohorts,,,False
+366,code,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,861.0,wind_sensitivity_cohorts,,,False
+367,code,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,862.0,wind_material_sensitivity,,,False
+368,code,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,863.0,wind_material_sensitivity,,,False
+369,code,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,864.0,,,,False
+370,code,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,865.0,wind_lifetime_material_cohorts,,,False
+371,code,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,866.0,lifetime_material_cohorts,,,False
+372,code,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,867.0,lifetime_material_inflows,,,False
+373,code,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,868.0,lifetime_material_outflows,,,False
+374,code,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,869.0,,,,False
+375,code,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,870.0,,,,False
+376,code,## 89. Convert lifetime scenarios into material inflows and end-of-life outflows,871.0,,,,False
+377,markdown,## 90. Reconcile the lifetime-sensitivity baseline with the validated MFA,,,,,False
+378,code,## 90. Reconcile the lifetime-sensitivity baseline with the validated MFA,872.0,original_material_inflows,,,False
+379,code,## 90. Reconcile the lifetime-sensitivity baseline with the validated MFA,873.0,sensitivity_baseline_inflows,,,False
+380,code,## 90. Reconcile the lifetime-sensitivity baseline with the validated MFA,874.0,inflow_reconciliation,,,False
+381,code,## 90. Reconcile the lifetime-sensitivity baseline with the validated MFA,875.0,original_material_outflows,,,False
+382,code,## 90. Reconcile the lifetime-sensitivity baseline with the validated MFA,876.0,sensitivity_baseline_outflows,,,False
+383,code,## 90. Reconcile the lifetime-sensitivity baseline with the validated MFA,877.0,outflow_reconciliation,,,False
+384,code,## 90. Reconcile the lifetime-sensitivity baseline with the validated MFA,878.0,"inflow_max_diff, inflow_missing, outflow_max_diff, outflow_missing",,,False
+385,markdown,## 91. Evaluate the lifetime sensitivity of cumulative material flows,,,,,False
+386,code,## 91. Evaluate the lifetime sensitivity of cumulative material flows,879.0,lifetime_cumulative_inflows,,,False
+387,code,## 91. Evaluate the lifetime sensitivity of cumulative material flows,880.0,lifetime_cumulative_outflows,,,False
+388,code,## 91. Evaluate the lifetime sensitivity of cumulative material flows,881.0,lifetime_material_summary,,,False
+389,code,## 91. Evaluate the lifetime sensitivity of cumulative material flows,882.0,material_lifetime_baseline,,,False
+390,code,## 91. Evaluate the lifetime sensitivity of cumulative material flows,883.0,lifetime_material_comparison,,,False
+391,code,## 91. Evaluate the lifetime sensitivity of cumulative material flows,884.0,,,,False
+392,code,## 91. Evaluate the lifetime sensitivity of cumulative material flows,885.0,,,,False
+393,code,## 91. Evaluate the lifetime sensitivity of cumulative material flows,886.0,,,,False
+394,code,## 91. Evaluate the lifetime sensitivity of cumulative material flows,887.0,key_materials,,,False
+395,code,## 91. Evaluate the lifetime sensitivity of cumulative material flows,888.0,key_lifetime_sensitivity,,,False
+396,markdown,## 92. Identify the materials most sensitive to technology lifetime,,,,,False
+397,code,## 92. Identify the materials most sensitive to technology lifetime,889.0,lifetime_effects,,,False
+398,code,## 92. Identify the materials most sensitive to technology lifetime,890.0,largest_inflow_sensitivity,,,False
+399,code,## 92. Identify the materials most sensitive to technology lifetime,891.0,largest_outflow_sensitivity,,,False
+400,code,## 92. Identify the materials most sensitive to technology lifetime,892.0,key_materials,,,False
+401,code,## 92. Identify the materials most sensitive to technology lifetime,893.0,key_lifetime_summary,,,False
+402,code,## 92. Identify the materials most sensitive to technology lifetime,894.0,plot_inflow_sensitivity,,,True
+403,code,## 92. Identify the materials most sensitive to technology lifetime,895.0,plot_outflow_sensitivity,,,True
+404,markdown,## 93. Sensitivity analysis: constant subtechnology mix,,,,,False
+405,code,## 93. Sensitivity analysis: constant subtechnology mix,896.0,"pv_2018_share_map, pv_shares_constant, share, subtech",,,False
+406,code,## 93. Sensitivity analysis: constant subtechnology mix,897.0,pv_constant_check,,,False
+407,code,## 93. Sensitivity analysis: constant subtechnology mix,898.0,"share, subtech, wind_2018_share_map, wind_shares_constant",,,False
+408,code,## 93. Sensitivity analysis: constant subtechnology mix,899.0,wind_constant_check,,,False
+409,code,## 93. Sensitivity analysis: constant subtechnology mix,900.0,pv_share_sensitivity_comparison,,,False
+410,code,## 93. Sensitivity analysis: constant subtechnology mix,901.0,wind_share_sensitivity_comparison,,,False
+411,markdown,## 94. Quantify the material-flow sensitivity to subtechnology mix,,,,,False
+412,code,## 94. Quantify the material-flow sensitivity to subtechnology mix,902.0,mix_capacity_cohorts,,,False
+413,code,## 94. Quantify the material-flow sensitivity to subtechnology mix,903.0,"pv_capacity, pv_common, pv_specific, result",build_pv_mix_material_cohorts,,False
+414,code,## 94. Quantify the material-flow sensitivity to subtechnology mix,904.0,"result, wind_capacity",build_wind_mix_material_cohorts,,False
+415,code,## 94. Quantify the material-flow sensitivity to subtechnology mix,905.0,"pv_mix_baseline, pv_mix_constant",,,False
+416,code,## 94. Quantify the material-flow sensitivity to subtechnology mix,906.0,"wind_mix_baseline, wind_mix_constant",,,False
+417,code,## 94. Quantify the material-flow sensitivity to subtechnology mix,907.0,mix_material_cohorts,,,False
+418,code,## 94. Quantify the material-flow sensitivity to subtechnology mix,908.0,mix_material_inflows,,,False
+419,code,## 94. Quantify the material-flow sensitivity to subtechnology mix,909.0,mix_material_outflows,,,False
+420,code,## 94. Quantify the material-flow sensitivity to subtechnology mix,910.0,,,,False
+421,code,## 94. Quantify the material-flow sensitivity to subtechnology mix,911.0,"mix_baseline_inflows, validated_baseline_inflows",,,False
+422,code,## 94. Quantify the material-flow sensitivity to subtechnology mix,912.0,mix_inflow_reconciliation,,,False
+423,markdown,## 95. Evaluate material-flow sensitivity to subtechnology mix,,,,,False
+424,code,## 95. Evaluate material-flow sensitivity to subtechnology mix,913.0,mix_cumulative_inflows,,,False
+425,code,## 95. Evaluate material-flow sensitivity to subtechnology mix,914.0,mix_cumulative_outflows,,,False
+426,code,## 95. Evaluate material-flow sensitivity to subtechnology mix,915.0,mix_material_summary,,,False
+427,code,## 95. Evaluate material-flow sensitivity to subtechnology mix,916.0,mix_baseline_reference,,,False
+428,code,## 95. Evaluate material-flow sensitivity to subtechnology mix,917.0,mix_sensitivity_comparison,,,False
+429,code,## 95. Evaluate material-flow sensitivity to subtechnology mix,918.0,,,,False
+430,code,## 95. Evaluate material-flow sensitivity to subtechnology mix,919.0,,,,False
+431,code,## 95. Evaluate material-flow sensitivity to subtechnology mix,920.0,,,,False
+432,code,## 95. Evaluate material-flow sensitivity to subtechnology mix,921.0,"mix_key_materials, mix_key_results",,,False
+433,code,## 95. Evaluate material-flow sensitivity to subtechnology mix,922.0,mix_inflow_ranking,,,False
+434,markdown,## 96. Summarize and visualize subtechnology-mix sensitivity,,,,,False
+435,code,## 96. Summarize and visualize subtechnology-mix sensitivity,923.0,"mix_key_materials, mix_key_summary",,,False
+436,code,## 96. Summarize and visualize subtechnology-mix sensitivity,924.0,,,,False
+437,code,## 96. Summarize and visualize subtechnology-mix sensitivity,925.0,pv_mix_plot,,,True
+438,code,## 96. Summarize and visualize subtechnology-mix sensitivity,926.0,"wind_mix_plot, wind_rare_earths",,,True
+439,code,## 96. Summarize and visualize subtechnology-mix sensitivity,927.0,mix_inflow_ranking,,,False
+440,code,## 96. Summarize and visualize subtechnology-mix sensitivity,928.0,most_mix_sensitive,,,False
+441,code,## 96. Summarize and visualize subtechnology-mix sensitivity,929.0,mix_sensitivity_stats,,,False
+442,markdown,## 97. Sensitivity analysis: future material intensity,,,,,False
+443,code,## 97. Sensitivity analysis: future material intensity,930.0,mi_scenarios,,,False
+444,code,## 97. Sensitivity analysis: future material intensity,931.0,,calculate_mi_factor,,False
+445,code,## 97. Sensitivity analysis: future material intensity,932.0,"mi_factor_check, scenario, target_factor, year",,,False
+446,code,## 97. Sensitivity analysis: future material intensity,933.0,mi_base_cohorts,,,False
+447,code,## 97. Sensitivity analysis: future material intensity,934.0,"mi_material_cohorts, mi_sensitivity_list, scenario, scenario_data, target_factor",,,False
+448,code,## 97. Sensitivity analysis: future material intensity,935.0,,,,False
+449,code,## 97. Sensitivity analysis: future material intensity,936.0,mi_material_inflows,,,False
+450,code,## 97. Sensitivity analysis: future material intensity,937.0,mi_material_outflows,,,False
+451,code,## 97. Sensitivity analysis: future material intensity,938.0,,,,False
+452,code,## 97. Sensitivity analysis: future material intensity,939.0,"mi_baseline_inflows, validated_mi_reference",,,False
+453,code,## 97. Sensitivity analysis: future material intensity,940.0,mi_baseline_reconciliation,,,False
+454,code,## 97. Sensitivity analysis: future material intensity,941.0,mi_cumulative_inflows,,,False
+455,code,## 97. Sensitivity analysis: future material intensity,942.0,mi_baseline_reference,,,False
+456,code,## 97. Sensitivity analysis: future material intensity,943.0,mi_sensitivity_comparison,,,False
+457,code,## 97. Sensitivity analysis: future material intensity,944.0,,,,False
+458,markdown,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,,,,,False
+459,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,945.0,mi_2050_demand,,,False
+460,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,946.0,mi_2025_reference,,,False
+461,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,947.0,mi_2025_reference,,,False
+462,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,948.0,mi_demand_sensitivity,,,False
+463,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,949.0,,,,False
+464,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,950.0,,sensitivity_d_adjustment,,False
+465,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,951.0,,,,False
+466,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,952.0,,,,False
+467,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,953.0,d_threshold_changes,,,False
+468,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,954.0,external_2050,,,False
+469,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,955.0,mi_integrated_sensitivity,,,False
+470,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,956.0,,,,False
+471,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,957.0,baseline_integrated_2050,,,False
+472,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,958.0,mi_integrated_sensitivity,,,False
+473,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,959.0,,,,False
+474,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,960.0,,,,False
+475,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,961.0,mi_baseline_criticality_check,,,False
+476,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,962.0,mi_criticality_changes,,,False
+477,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,963.0,mi_robustness_summary,,,False
+478,markdown,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,,,,,False
+479,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,964.0,mi_2050_demand,,,False
+480,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,965.0,mi_2025_reference,,,False
+481,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,966.0,mi_demand_sensitivity,,,False
+482,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,967.0,,,,False
+483,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,968.0,,,,False
+484,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,969.0,,sensitivity_d_adjustment,,False
+485,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,970.0,,,,False
+486,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,971.0,,,,False
+487,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,972.0,baseline_d_check,,,False
+488,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,973.0,d_threshold_changes,,,False
+489,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,974.0,external_2050,,,False
+490,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,975.0,mi_integrated_sensitivity,,,False
+491,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,976.0,,,,False
+492,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,977.0,baseline_integrated_2050,,,False
+493,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,978.0,mi_integrated_sensitivity,,,False
+494,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,979.0,,,,False
+495,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,980.0,,,,False
+496,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,981.0,mi_baseline_criticality_check,,,False
+497,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,982.0,mi_criticality_changes,,,False
+498,code,## 98. Evaluate the effect of material-intensity uncertainty on integrated criticality,983.0,mi_robustness_summary,,,False
+499,markdown,## 99. Sensitivity analysis: recycling maturity,,,,,False
+500,code,## 99. Sensitivity analysis: recycling maturity,984.0,rm_sensitivity,,,False
+501,code,## 99. Sensitivity analysis: recycling maturity,985.0,,,,False
+502,code,## 99. Sensitivity analysis: recycling maturity,986.0,,,,False
+503,code,## 99. Sensitivity analysis: recycling maturity,987.0,,,,False
+504,code,## 99. Sensitivity analysis: recycling maturity,988.0,,,,False
+505,code,## 99. Sensitivity analysis: recycling maturity,989.0,,,,False
+506,code,## 99. Sensitivity analysis: recycling maturity,990.0,rm_sensitivity_2050,,,False
+507,code,## 99. Sensitivity analysis: recycling maturity,991.0,rm_country_comparison,,,False
+508,code,## 99. Sensitivity analysis: recycling maturity,992.0,rm_country_comparison,,,False
+509,markdown,## 100. Propagate MFA sensitivity scenarios into integrated criticality,,,,,False
+510,code,## 100. Propagate MFA sensitivity scenarios into integrated criticality,993.0,"baseline_2050, external_2050, reference_2025, result, scenario_2050",propagate_demand_sensitivity_to_criticality,,False
+511,code,## 100. Propagate MFA sensitivity scenarios into integrated criticality,994.0,lifetime_criticality_sensitivity,,,False
+512,code,## 100. Propagate MFA sensitivity scenarios into integrated criticality,995.0,lifetime_baseline_check,,,False
+513,code,## 100. Propagate MFA sensitivity scenarios into integrated criticality,996.0,lifetime_criticality_changes,,,False
+514,code,## 100. Propagate MFA sensitivity scenarios into integrated criticality,997.0,lifetime_criticality_robustness,,,False
+515,code,## 100. Propagate MFA sensitivity scenarios into integrated criticality,998.0,mix_criticality_sensitivity,,,False
+516,code,## 100. Propagate MFA sensitivity scenarios into integrated criticality,999.0,mix_baseline_check,,,False
+517,code,## 100. Propagate MFA sensitivity scenarios into integrated criticality,1000.0,mix_criticality_changes,,,False
+518,code,## 100. Propagate MFA sensitivity scenarios into integrated criticality,1001.0,mix_criticality_robustness,,,False
+519,markdown,## 101. Consolidate the sensitivity-analysis results,,,,,False
+520,code,## 101. Consolidate the sensitivity-analysis results,1002.0,"rm_2050_robustness, rm_robustness_summary",,,False
+521,code,## 101. Consolidate the sensitivity-analysis results,1003.0,lifetime_summary_final,,,False
+522,code,## 101. Consolidate the sensitivity-analysis results,1004.0,mix_summary_final,,,False
+523,code,## 101. Consolidate the sensitivity-analysis results,1005.0,mi_summary_final,,,False
+524,code,## 101. Consolidate the sensitivity-analysis results,1006.0,rm_summary_final,,,False
+525,code,## 101. Consolidate the sensitivity-analysis results,1007.0,sensitivity_summary_final,,,False
+526,code,## 101. Consolidate the sensitivity-analysis results,1008.0,,sensitivity_interpretation,,False
+527,code,## 101. Consolidate the sensitivity-analysis results,1009.0,,,,False
+528,code,## 101. Consolidate the sensitivity-analysis results,1010.0,sensitivity_plot,,,True
+529,markdown,## 102. Export validated sensitivity-analysis results,,,,,False
+530,code,## 102. Export validated sensitivity-analysis results,1011.0,,,"sensitivity_lifetime_capacity_summary.csv, sensitivity_lifetime_material_flows.csv, sensitivity_lifetime_criticality.csv",False
+531,code,## 102. Export validated sensitivity-analysis results,1012.0,,,"sensitivity_subtechnology_mix_material_flows.csv, sensitivity_subtechnology_mix_criticality.csv",False
+532,code,## 102. Export validated sensitivity-analysis results,1013.0,,,"sensitivity_material_intensity_flows.csv, sensitivity_material_intensity_criticality.csv",False
+533,code,## 102. Export validated sensitivity-analysis results,1014.0,,,sensitivity_recycling_maturity_criticality.csv,False
+534,code,## 102. Export validated sensitivity-analysis results,1015.0,,,sensitivity_summary_2050.csv,False
+535,markdown,## 103. Define the environmental-impact assessment,,,,,False
+536,code,## 103. Define the environmental-impact assessment,1016.0,environmental_factors,,,False
+537,code,## 103. Define the environmental-impact assessment,1017.0,critical_raw_material_set,,,False
+538,code,## 103. Define the environmental-impact assessment,1018.0,result,calculate_material_climate_impact,,False
+539,code,## 103. Define the environmental-impact assessment,1019.0,,,,False
+540,markdown,## 104. Populate and audit the open-source GWP factor database,,,,,False
+541,code,## 104. Populate and audit the open-source GWP factor database,1020.0,environmental_factors_quant,,,False
+542,code,## 104. Populate and audit the open-source GWP factor database,1021.0,nuss_gwp_factors,,,False
+543,code,## 104. Populate and audit the open-source GWP factor database,1022.0,"factor, mask, material",,,False
+544,code,## 104. Populate and audit the open-source GWP factor database,1023.0,"mask, silicon_gwp_factor",,,False
+545,code,## 104. Populate and audit the open-source GWP factor database,1024.0,environmental_source_register,,,False
+546,code,## 104. Populate and audit the open-source GWP factor database,1025.0,,,,False
+547,code,## 104. Populate and audit the open-source GWP factor database,1026.0,environmental_factor_summary,,,False
+548,markdown,## 105. Calculate embodied climate impacts from material inflows,,,,,False
+549,code,## 105. Calculate embodied climate impacts from material inflows,1027.0,environmental_material_inflows,,,False
+550,code,## 105. Calculate embodied climate impacts from material inflows,1028.0,environmental_material_inflows,,,False
+551,code,## 105. Calculate embodied climate impacts from material inflows,1029.0,environmental_impacts,,,False
+552,code,## 105. Calculate embodied climate impacts from material inflows,1030.0,,,,False
+553,code,## 105. Calculate embodied climate impacts from material inflows,1031.0,,,,False
+554,code,## 105. Calculate embodied climate impacts from material inflows,1032.0,,,,False
+555,code,## 105. Calculate embodied climate impacts from material inflows,1033.0,,,,False
+556,code,## 105. Calculate embodied climate impacts from material inflows,1034.0,annual_climate_impact,,,False
+557,code,## 105. Calculate embodied climate impacts from material inflows,1035.0,impact_key_years,,,False
+558,code,## 105. Calculate embodied climate impacts from material inflows,1036.0,cumulative_future_climate_impact,,,False
+559,code,## 105. Calculate embodied climate impacts from material inflows,1037.0,material_climate_impact_2026_2050,,,False
+560,code,## 105. Calculate embodied climate impacts from material inflows,1038.0,,,,False
+561,code,## 105. Calculate embodied climate impacts from material inflows,1039.0,,,,False
+562,markdown,## 106. Visualize and compare embodied climate impacts,,,,,False
+563,code,## 106. Visualize and compare embodied climate impacts,1051.0,"country, plot_data, technology",,,True
+564,code,## 106. Visualize and compare embodied climate impacts,1052.0,cumulative_impact_plot,,,False
+565,code,## 106. Visualize and compare embodied climate impacts,1053.0,"bar, bars, value",,,True
+566,code,## 106. Visualize and compare embodied climate impacts,1054.0,pv_absolute_impact,,,False
+567,code,## 106. Visualize and compare embodied climate impacts,1056.0,"main_pv_materials, pv_absolute_plot",,,False
+568,code,## 106. Visualize and compare embodied climate impacts,1057.0,pv_absolute_pivot,,,False
+569,code,## 106. Visualize and compare embodied climate impacts,1058.0,,,,True
+570,code,## 106. Visualize and compare embodied climate impacts,1059.0,wind_absolute_impact,,,False
+571,code,## 106. Visualize and compare embodied climate impacts,1060.0,"main_wind_materials, wind_absolute_plot",,,False
+572,code,## 106. Visualize and compare embodied climate impacts,1061.0,wind_absolute_pivot,,,False
+573,code,## 106. Visualize and compare embodied climate impacts,1062.0,,,,True
+574,code,## 106. Visualize and compare embodied climate impacts,1063.0,impact_country_summary,,,False
+575,markdown,### Interpretation,,,,,False
+576,markdown,## 107. Sensitivity of PV climate impacts to the solar-grade silicon GWP factor,,,,,False
+577,code,## 107. Sensitivity of PV climate impacts to the solar-grade silicon GWP factor,1064.0,silicon_gwp_scenarios,,,False
+578,code,## 107. Sensitivity of PV climate impacts to the solar-grade silicon GWP factor,1065.0,"scenario, scenario_data, si_factor, silicon_impact_sensitivity, silicon_impact_sensitivity_list",,,False
+579,code,## 107. Sensitivity of PV climate impacts to the solar-grade silicon GWP factor,1066.0,silicon_sensitivity_summary,,,False
+580,code,## 107. Sensitivity of PV climate impacts to the solar-grade silicon GWP factor,1067.0,,,,False
+581,code,## 107. Sensitivity of PV climate impacts to the solar-grade silicon GWP factor,1068.0,si_baseline,,,False
+582,code,## 107. Sensitivity of PV climate impacts to the solar-grade silicon GWP factor,1069.0,silicon_sensitivity_summary,,,False
+583,code,## 107. Sensitivity of PV climate impacts to the solar-grade silicon GWP factor,1070.0,,,,False
+584,code,## 107. Sensitivity of PV climate impacts to the solar-grade silicon GWP factor,1071.0,,,,False
+585,markdown,## 108. Export environmental-impact results and source register,,,,,False
+586,code,## 108. Export environmental-impact results and source register,1072.0,,,"environmental_gwp_factors.csv, environmental_source_register.csv",False
+587,code,## 108. Export environmental-impact results and source register,1073.0,,,"environmental_material_impacts_2000_2050.csv, environmental_annual_climate_impact_2000_2050.csv, environmental_cumulative_impact_2026_2050.csv, environmental_material_contributions_2026_2050.csv",False
+588,code,## 108. Export environmental-impact results and source register,1074.0,,,environmental_silicon_gwp_sensitivity.csv,False
+589,code,## 108. Export environmental-impact results and source register,1075.0,,,,False

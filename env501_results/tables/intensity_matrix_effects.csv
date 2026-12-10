@@ -1,0 +1,7 @@
+Year,From,To,Materials,Importance_scores_changed,Classifications_changed
+2025,Baseline,Weighted,21,9,2
+2025,Baseline,Coverage,21,10,3
+2025,Coverage,Weighted,21,5,4
+2050,Baseline,Weighted,21,6,0
+2050,Baseline,Coverage,21,11,3
+2050,Coverage,Weighted,21,5,3

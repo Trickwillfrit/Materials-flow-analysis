@@ -1,0 +1,50 @@
+Material,Source_row,Product_or_process,Supply_weight_pct,Route_GWP,Use_in_primary,Published_TOTAL_GWP,Reference_ID
+Ag,Ag (from Cu),"Silver, from copper production, at refinery/GLO U re-allocated",17.0,240.0,True,196.0,S38
+Ag,Ag (from Pb),"Silver, from lead production, at refinery/GLO U reallocated",28.0,55.4,True,196.0,S38
+Ag,Ag (from Au-Ag),"Silver, from combined gold-silver production, at refinery/GLO U, realloc",34.0,405.0,True,196.0,S38
+Ag,"Ag (secondary, E-scrap)","Silver, secondary, at precious metal refinery/SE U, reallocated",21.0,15.7,False,196.0,S38
+Al,Al,"Aluminum, primary, at plant/RER U",64.0,12.2,True,8.2,S38
+Al,Al (new scrap),"Aluminum, secondary, from new scrap, at plant/RER U",20.0,0.4,False,8.2,S38
+Al,Al (old scrap),"Aluminum, secondary, from old scrap, at plant/RER U",16.0,1.4,False,8.2,S38
+B,Borax,"Borax, anhydrous, powder, at plant (GLO)",81.0,1.6,True,1.5,S38
+B,Boric acid,"Boric acid, anhydrous, powder, at plant (RER)",19.0,0.7,True,1.5,S38
+Cd,Cd,"Cadmium, primary, at plant/GLO U reallocated",50.0,1.4,True,3.0,S38
+Cd,Cd (semicond. grade),"Cadmium, semiconductor-grade, at plant/US U reallocated",50.0,4.5,True,3.0,S38
+Cr,FeCr,"Ferrochromium, high-carbon, 68% Cr, at plant/GLO U",75.0,1.9,True,2.4,S38
+Cr,Cr,"Chromium, at regional storage/RER U",1.0,26.7,True,2.4,S38
+Cr,Na2Cr2O7,"Sodium dichromate, at plant/RER U",17.0,4.8,True,2.4,S38
+Cr,Chromite,"Chromite, ore concentrate, at beneficiation, GLO U",8.0,0.0,True,2.4,S38
+Cu,Cu (from Mo),"Copper, primary, at refinery/GLO U, realloc (with Mo)",77.0,3.1,True,2.8,S38
+Cu,"Cu (from PGM, ZA)","Copper, primary, from platinum metal production, ZA U, reallocated",0.0,2.3,True,2.8,S38
+Cu,"Cu (from PGM, RU)","Copper, primary, from platinum metal production, RU U, reallocated",0.0,2.5,True,2.8,S38
+Cu,"Cu (combined metal, SE)","Copper, from combined metal production, at refinery/SE U",3.0,2.3,True,2.8,S38
+Cu,Cu (from Ni),"Copper, primary, couple production nickel, reallocated",4.0,5.0,True,2.8,S38
+Cu,"Cu (secondary, electr. scrap, SE)","Copper, secondary, from electronic and electric scrap recycling, at refinery/SE U, reallocated",8.0,0.2,False,2.8,S38
+Cu,Cu (secondary),"Copper, secondary, at refinery/RER U",8.0,1.8,False,2.8,S38
+Dy,Dy2O3,"Dysprosium concentrate, at plant, CN",100.0,59.6,True,59.6,S38
+Fe,Fe,"Pig iron, at plant/GLO U",100.0,1.5,True,1.5,S38
+Ga,Ga,"Gallium, semiconductor-grade, at plant/GLO U",100.0,205.0,True,205.0,S38
+Ge,Ge,"Germanium, at regional storage/RER U reallocated",100.0,170.0,True,170.0,S38
+In,In,"Indium, at regional storage/RER U reallocated",100.0,102.0,True,102.0,S38
+Mn,FeMn,"Ferromanganese, high-coal, 74.5% Mn, at regional storage",84.0,1.0,True,1.0,S38
+Mn,SiMn,"Ferromanganese, high-coal, 74.5% Mn, at regional storage",13.0,1.0,True,1.0,S38
+Mn,Mn,"Manganese, at regional storage/RER U",1.0,2.6,True,1.0,S38
+Mn,Mn conc,"Manganese concentrate, at beneficiation GLO/U",1.0,0.01,True,1.0,S38
+Mn,Mn2O3,"Manganese oxide (MN2O3), at plant/CNU U",1.0,2.4,True,1.0,S38
+Mo,Mo,"Molybdenum, at regional storage/RER U, realloc",6.0,11.7,True,5.7,S38
+Mo,MoS2,"Molybdenum concentrate, main product/GLO U",40.0,2.6,True,5.7,S38
+Mo,MoS2 (from Cu),"Molybdenum concentrate, couple production Cu/GLO U, realloc",55.0,7.3,True,5.7,S38
+Nd,Nd2O3,"Neodymium oxide, at plant, CN",100.0,17.6,True,17.6,S38
+Ni,FeNi,"Ferronickel, 25% Ni, at plant/GLO U",21.0,9.2,True,6.5,S38
+Ni,Ni (from Cu),"Nickel, 99.5%, at plant/GLO U, reallocated",28.0,10.9,True,6.5,S38
+Ni,"Ni ( from PGM, ZA)","Nickel, primary, from platinum group metal production, ZA U, reallocated",2.0,7.8,True,6.5,S38
+Ni,"Ni (from PGM, RU)","Nickel, primary, from platinum group metal production, RU U, reallocated",14.0,8.3,True,6.5,S38
+Ni,Ni (secondary),"Nickel, secondary, from electronic and electric scrap recycling , at refinery/SE U",35.0,0.7,False,6.5,S38
+Pr,Pr6O11,"Praesodymium oxide, at plant, CN",100.0,19.2,True,19.2,S38
+Se,Se,"Selenium, at plant/RER U upstream included",100.0,3.6,True,3.6,S38
+Tb,Tb4O7,"Terbium concentrate, at plant, CN",100.0,297.0,True,297.0,S38
+Te,Te,"Tellurium, semiconductor-grade, at plant/GLO U reallocated",100.0,21.9,True,21.9,S38
+Zn,Zn,"Zinc, primary, at regional storage/RER U reallocated",88.0,3.2,True,3.1,S38
+Zn,"Zn (from Au-Ag, SE)","Zinc, from combined metal production, at refinery/SE U, realloc",7.0,0.9,True,3.1,S38
+Zn,Zn,"Zinc, secondary, GLO",6.0,,False,3.1,S38
+Si,Solar-grade silicon,"Modified Siemens, APAC",100.0,59.614,True,59.614,CLIC

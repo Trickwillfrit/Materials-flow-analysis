@@ -1,0 +1,61 @@
+Check,Expected condition,Result,Status
+Deployment keys,Unique country × technology × year,0,PASS
+Independent OWID historical extract,91 provider observations and canonical SHA-256 match,0709dc1514bb1ba86c7053c44fe6d3dc305035cf50387e7e0e94f46194d08f79,PASS
+Observations and coverage,26/26/17/22 rows; consecutive from first observation,"{('Austria', 'Solar PV'): 26, ('Austria', 'Wind'): 26, ('Croatia', 'Solar PV'): 17, ('Croatia', 'Wind'): 22}",PASS
+Capacity domain,Finite nonnegative throughout supported windows,0.0003,PASS
+2025 observation checkpoints (GW),Maximum absolute difference ≤ 1e-09,0,PASS
+12 official scenario anchors (GW),Maximum absolute difference ≤ 1e-12,0,PASS
+Future years,Exactly 25 years for all four pathways,"[25, 25, 25, 25]",PASS
+Subtechnology allocation by year,Maximum absolute difference ≤ 1e-12,1.11022302e-16,PASS
+Shares retained at input anchors,Maximum absolute difference ≤ 1e-12,0,PASS
+Independent source-tables fingerprint,134 raw coefficients and their units match JRC and MDC source tables,697dffcaf23b9b71325924d13763c3c54885b53b6e1714a14dcbffc99a781874,PASS
+All intensity anchors and unit conversion,Maximum absolute difference ≤ 1e-10,0,PASS
+Input coefficient coverage,"6 common PV + 10 specific × 6 years + 17 wind × 4, finite nonnegative",134,PASS
+Gross additions and scheduled retirements,All scenario values finite and nonnegative,"{'Gross_Addition_GW': 0.0, 'Scheduled_EOL_GW': 0.0}",PASS
+"Annual capacity accounting, all scenarios (GW)",Maximum absolute difference ≤ 1e-10,4.4408921e-16,PASS
+"Surviving vintage capacity vs target, all scenarios (GW)",Maximum absolute difference ≤ 1e-10,1.42108547e-14,PASS
+Subcohort capacity reconstruction (GW),Maximum absolute difference ≤ 1e-10,2.22044605e-16,PASS
+2005 adjustment allocation (GW),Maximum absolute difference ≤ 1e-12,8.67361738e-19,PASS
+Opening_t all scenarios,Finite and nonnegative,0.0,PASS
+Material_Inflow_t all scenarios,Finite and nonnegative,0.0,PASS
+Material_Outflow_t all scenarios,Finite and nonnegative,0.0,PASS
+Material_Stock_t all scenarios,Finite and nonnegative,6.2699976130895e-05,PASS
+Cohort masses,Finite/nonnegative,0.0,PASS
+"Material mass balance vs surviving vintages, all scenarios (t)",Maximum absolute difference ≤ 1e-07,1.45519152e-09,PASS
+Structural materials excluded from index,21 assessed and 46 applicable national rows per external year,"{2025: 46, 2050: 46}",PASS
+Integrated score completeness and bounds,Finite and bounded 0–6,"1–5, clipped 0",PASS
+External factor domain,42 complete rows with all components 1–4,42,PASS
+Threshold equality and near-critical edges,3/3 critical; 2/3 and 3/2 near; 2.9/2.9 noncritical,"[3, 2, 2, 1]",PASS
+"BT, D and RM tie conventions",BT .2/.5 = 1/0; D 2/5 = 0/1; RM 30/60 = 1/0,boundary tests,PASS
+Producer indicator mapping,"All supplier values populated, WGI 0–10 and EPI 0–100",100,PASS
+Supply weights,ITE and SR weights each sum to one,integer tenths,PASS
+Producer structure,"All 21, unique supplier per material, one stage, 80–100% covered",81.06–100.00%,PASS
+HHI bounds with ranked suppliers,Same category for both endpoints,21 / 21,PASS
+HHI bounds without ranking assumption,Lower ≤ ranked upper ≤ unrestricted upper,20 / 21 classes invariant under loose bound,PASS
+Solar PV coefficient application,Same complete coefficient grid per country-year,[34],PASS
+Wind coefficient application,Same complete coefficient grid per country-year,[68],PASS
+"Original four flow tables, same-input numerical regression (t)",Maximum absolute difference ≤ 1e-07,5.82076609e-11,PASS
+Scenario baseline vs audited Material_Inflow_t,Maximum absolute difference ≤ 1e-10,0,PASS
+Scenario baseline vs audited Material_Outflow_t,Maximum absolute difference ≤ 1e-10,0,PASS
+Scenario score reconciliation,Each baseline exactly matches all 46 scores; every scenario covers 46,0,PASS
+GWP coverage and units,21 positive finite factor pairs; structural groups excluded,21,PASS
+Impact domain,No missing/negative quantified impacts,0.0,PASS
+Material contributions reconcile to annual totals (t CO2e),Maximum absolute difference ≤ 1e-07,2.32830644e-10,PASS
+Baseline silicon stress agrees with climate total (Mt CO2e),Maximum absolute difference ≤ 1e-10,4.4408921e-16,PASS
+Secondary supply upper bound,No same-year substitution potential exceeds gross demand or gross EoL,2968,PASS
+Provenance keys,Each input record resolves to a reference,692,PASS
+Intensity matrix coverage and pairing,One paired row per baseline material and year,42,PASS
+Original dominant shares independently recovered,Maximum absolute difference ≤ 1e-12,0,PASS
+Supply-risk axis held fixed,Maximum absolute difference ≤ 1e-12,0,PASS
+Intensity indicator agrees with mixed tonnes / peak tonnes,Maximum absolute difference ≤ 1e-12,1.11022302e-16,PASS
+Intensity shares and equal-intensity bounds,0 ≤ weighted ≤ eligible share ≤ 1,46,PASS
+All-design intensities reproduce national material inflows,Maximum absolute difference ≤ 1e-07,7.10542736e-15,PASS
+Original importance-to-energy scores independently reproduced,Maximum absolute difference ≤ 1e-12,0,PASS
+Eurostat generation observations,"24 positive values, 2019-2024 for each country and technology",24,PASS
+Capacity factors,PV 0.08-0.20 and wind 0.15-0.45 of the year,"{('Austria', 'Solar PV'): 0.131, ('Austria', 'Wind'): 0.247, ('Croatia', 'Solar PV'): 0.124, ('Croatia', 'Wind'): 0.261}",PASS
+Modelled vs observed generation 2019-2024 (relative),Maximum absolute difference ≤ 0.1,0.0451726997,PASS
+Weibull retirement shares sum to one,Maximum absolute difference ≤ 1e-12,0,PASS
+Weibull mean lifetime equals the baseline (years),Maximum absolute difference ≤ 0.05,1.35458222e-09,PASS
+Bulk climate factors,"Every non-assessed material has positive factors, low <= central <= high",6,PASS
+Bulk contributions reconcile to annual impacts (t CO2e),Maximum absolute difference ≤ 1e-06,1.86264515e-09,PASS
+Export completeness,"All scheduled tables and figures exist, table dimensions round-trip",78,PASS

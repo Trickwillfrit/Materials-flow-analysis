@@ -1,0 +1,383 @@
+Boundary,Country,Technology,Year,t_CO2e
+Primary_routes,Austria,Solar PV,2000,0.0
+Primary_routes,Austria,Solar PV,2001,1048.2127368453694
+Primary_routes,Austria,Solar PV,2002,1048.2127368453691
+Primary_routes,Austria,Solar PV,2003,7337.4891579175855
+Primary_routes,Austria,Solar PV,2004,2096.4254736907387
+Primary_routes,Austria,Solar PV,2005,0.0
+Primary_routes,Austria,Solar PV,2006,717.5026665833927
+Primary_routes,Austria,Solar PV,2007,970.1208879503905
+Primary_routes,Austria,Solar PV,2008,3082.791562636756
+Primary_routes,Austria,Solar PV,2009,9850.581290929833
+Primary_routes,Austria,Solar PV,2010,20910.80008017922
+Primary_routes,Austria,Solar PV,2011,42704.73764227141
+Primary_routes,Austria,Solar PV,2012,78059.50019849332
+Primary_routes,Austria,Solar PV,2013,131110.57544110186
+Primary_routes,Austria,Solar PV,2014,68687.35663828015
+Primary_routes,Austria,Solar PV,2015,61962.6258930207
+Primary_routes,Austria,Solar PV,2016,61157.06892269556
+Primary_routes,Austria,Solar PV,2017,62544.383071229015
+Primary_routes,Austria,Solar PV,2018,62998.71746847106
+Primary_routes,Austria,Solar PV,2019,82477.90826457829
+Primary_routes,Austria,Solar PV,2020,113612.76870377627
+Primary_routes,Austria,Solar PV,2021,241515.7032231879
+Primary_routes,Austria,Solar PV,2022,325560.98264844087
+Primary_routes,Austria,Solar PV,2023,829500.4791863047
+Primary_routes,Austria,Solar PV,2024,790958.5061166476
+Primary_routes,Austria,Solar PV,2025,435650.2673554622
+Primary_routes,Austria,Solar PV,2026,597440.0051275664
+Primary_routes,Austria,Solar PV,2027,590661.8397260392
+Primary_routes,Austria,Solar PV,2028,585001.3487885818
+Primary_routes,Austria,Solar PV,2029,582004.9844788137
+Primary_routes,Austria,Solar PV,2030,581377.2385707622
+Primary_routes,Austria,Solar PV,2031,581519.6576538122
+Primary_routes,Austria,Solar PV,2032,601645.2112581257
+Primary_routes,Austria,Solar PV,2033,635153.6785511757
+Primary_routes,Austria,Solar PV,2034,595033.4310331586
+Primary_routes,Austria,Solar PV,2035,590201.9310062473
+Primary_routes,Austria,Solar PV,2036,589528.4111947697
+Primary_routes,Austria,Solar PV,2037,590819.3153136945
+Primary_routes,Austria,Solar PV,2038,591839.0692054742
+Primary_routes,Austria,Solar PV,2039,606233.0184893593
+Primary_routes,Austria,Solar PV,2040,630836.0411525513
+Primary_routes,Austria,Solar PV,2041,231414.46882991414
+Primary_routes,Austria,Solar PV,2042,301959.34993545717
+Primary_routes,Austria,Solar PV,2043,727608.9248444503
+Primary_routes,Austria,Solar PV,2044,693453.883122032
+Primary_routes,Austria,Solar PV,2045,392298.38386968576
+Primary_routes,Austria,Solar PV,2046,527490.4737536013
+Primary_routes,Austria,Solar PV,2047,520557.57506919926
+Primary_routes,Austria,Solar PV,2048,514585.17480559595
+Primary_routes,Austria,Solar PV,2049,510863.07685757754
+Primary_routes,Austria,Solar PV,2050,509132.4077917109
+Primary_routes,Austria,Wind,2000,0.0
+Primary_routes,Austria,Wind,2001,1288.694766603239
+Primary_routes,Austria,Wind,2002,3183.8341292550604
+Primary_routes,Austria,Wind,2003,16146.587369793526
+Primary_routes,Austria,Wind,2004,19633.643797072873
+Primary_routes,Austria,Wind,2005,18513.16160029862
+Primary_routes,Austria,Wind,2006,10843.987433093727
+Primary_routes,Austria,Wind,2007,1735.1896004440055
+Primary_routes,Austria,Wind,2008,61.78154322245017
+Primary_routes,Austria,Wind,2009,683.0840318742221
+Primary_routes,Austria,Wind,2010,1125.182142393635
+Primary_routes,Austria,Wind,2011,6832.962874828401
+Primary_routes,Austria,Wind,2012,17525.035936611956
+Primary_routes,Austria,Wind,2013,25575.891171454918
+Primary_routes,Austria,Wind,2014,33031.27845743777
+Primary_routes,Austria,Wind,2015,28688.718219070142
+Primary_routes,Austria,Wind,2016,18289.61854163765
+Primary_routes,Austria,Wind,2017,11878.86997513573
+Primary_routes,Austria,Wind,2018,18649.293250996634
+Primary_routes,Austria,Wind,2019,6932.581296568584
+Primary_routes,Austria,Wind,2020,3935.5518320232136
+Primary_routes,Austria,Wind,2021,16199.017461997293
+Primary_routes,Austria,Wind,2022,18352.358432431894
+Primary_routes,Austria,Wind,2023,37042.07032755364
+Primary_routes,Austria,Wind,2024,34589.41791250926
+Primary_routes,Austria,Wind,2025,33797.88337587491
+Primary_routes,Austria,Wind,2026,73430.26883148351
+Primary_routes,Austria,Wind,2027,64316.82726167184
+Primary_routes,Austria,Wind,2028,62668.21223437562
+Primary_routes,Austria,Wind,2029,63325.78905806458
+Primary_routes,Austria,Wind,2030,63803.68544630739
+Primary_routes,Austria,Wind,2031,31302.690565279056
+Primary_routes,Austria,Wind,2032,42089.560964493685
+Primary_routes,Austria,Wind,2033,50225.651924028556
+Primary_routes,Austria,Wind,2034,57769.72232743351
+Primary_routes,Austria,Wind,2035,53418.49174418352
+Primary_routes,Austria,Wind,2036,42949.0006844211
+Primary_routes,Austria,Wind,2037,36496.691408097206
+Primary_routes,Austria,Wind,2038,43357.069553354224
+Primary_routes,Austria,Wind,2039,31530.159552985377
+Primary_routes,Austria,Wind,2040,28514.413594628382
+Primary_routes,Austria,Wind,2041,17903.036437883526
+Primary_routes,Austria,Wind,2042,20079.619785691102
+Primary_routes,Austria,Wind,2043,38965.523978972415
+Primary_routes,Austria,Wind,2044,36487.822267612384
+Primary_routes,Austria,Wind,2045,35688.62287431686
+Primary_routes,Austria,Wind,2046,75735.5313403813
+Primary_routes,Austria,Wind,2047,66527.35531913296
+Primary_routes,Austria,Wind,2048,64861.98526864083
+Primary_routes,Austria,Wind,2049,65526.87308608127
+Primary_routes,Austria,Wind,2050,66010.20104340932
+Primary_routes,Croatia,Solar PV,2009,0.0
+Primary_routes,Croatia,Solar PV,2010,0.0
+Primary_routes,Croatia,Solar PV,2011,0.0
+Primary_routes,Croatia,Solar PV,2012,1767.4244586427076
+Primary_routes,Croatia,Solar PV,2013,6817.053674522005
+Primary_routes,Croatia,Solar PV,2014,6037.614853432633
+Primary_routes,Croatia,Solar PV,2015,6039.083207443473
+Primary_routes,Croatia,Solar PV,2016,3078.672972108661
+Primary_routes,Croatia,Solar PV,2017,1518.8127375206734
+Primary_routes,Croatia,Solar PV,2018,2605.7573019212227
+Primary_routes,Croatia,Solar PV,2019,5710.912426309539
+Primary_routes,Croatia,Solar PV,2020,7810.741398402084
+Primary_routes,Croatia,Solar PV,2021,9709.830395522338
+Primary_routes,Croatia,Solar PV,2022,26962.063219193275
+Primary_routes,Croatia,Solar PV,2023,76587.154564754
+Primary_routes,Croatia,Solar PV,2024,138291.71112381932
+Primary_routes,Croatia,Solar PV,2025,129761.5750373246
+Primary_routes,Croatia,Solar PV,2026,65404.97639962665
+Primary_routes,Croatia,Solar PV,2027,64646.8918924344
+Primary_routes,Croatia,Solar PV,2028,63894.79229089497
+Primary_routes,Croatia,Solar PV,2029,63237.76998148459
+Primary_routes,Croatia,Solar PV,2030,62408.54780477404
+Primary_routes,Croatia,Solar PV,2031,72402.99750970588
+Primary_routes,Croatia,Solar PV,2032,73154.52470076016
+Primary_routes,Croatia,Solar PV,2033,76097.1377239518
+Primary_routes,Croatia,Solar PV,2034,75464.74119906739
+Primary_routes,Croatia,Solar PV,2035,75351.56981748837
+Primary_routes,Croatia,Solar PV,2036,73065.58089208094
+Primary_routes,Croatia,Solar PV,2037,71650.47380429482
+Primary_routes,Croatia,Solar PV,2038,72311.4525438951
+Primary_routes,Croatia,Solar PV,2039,74625.48328199078
+Primary_routes,Croatia,Solar PV,2040,76129.90746056558
+Primary_routes,Croatia,Solar PV,2041,33429.84429917887
+Primary_routes,Croatia,Solar PV,2042,47711.17875649774
+Primary_routes,Croatia,Solar PV,2043,89340.54601822468
+Primary_routes,Croatia,Solar PV,2044,141027.1317208368
+Primary_routes,Croatia,Solar PV,2045,133302.75467266794
+Primary_routes,Croatia,Solar PV,2046,78615.29268867617
+Primary_routes,Croatia,Solar PV,2047,77563.68823110526
+Primary_routes,Croatia,Solar PV,2048,76522.42638128327
+Primary_routes,Croatia,Solar PV,2049,75566.09366810422
+Primary_routes,Croatia,Solar PV,2050,74470.93050488569
+Primary_routes,Croatia,Wind,2004,0.0
+Primary_routes,Croatia,Wind,2005,0.0
+Primary_routes,Croatia,Wind,2006,833.8613195668017
+Primary_routes,Croatia,Wind,2007,0.0
+Primary_routes,Croatia,Wind,2008,0.0
+Primary_routes,Croatia,Wind,2009,4017.695448821863
+Primary_routes,Croatia,Wind,2010,682.2501705546554
+Primary_routes,Croatia,Wind,2011,3866.084299809717
+Primary_routes,Croatia,Wind,2012,3790.278725303643
+Primary_routes,Croatia,Wind,2013,5609.612513449394
+Primary_routes,Croatia,Wind,2014,6443.473833016196
+Primary_routes,Croatia,Wind,2015,5988.640385979754
+Primary_routes,Croatia,Wind,2016,4927.362342894738
+Primary_routes,Croatia,Wind,2017,7057.498986515382
+Primary_routes,Croatia,Wind,2018,773.2168599619508
+Primary_routes,Croatia,Wind,2019,4550.716493234045
+Primary_routes,Croatia,Wind,2020,11762.18987670493
+Primary_routes,Croatia,Wind,2021,14091.650232087333
+Primary_routes,Croatia,Wind,2022,0.0
+Primary_routes,Croatia,Wind,2023,13171.54797536509
+Primary_routes,Croatia,Wind,2024,11330.567945976974
+Primary_routes,Croatia,Wind,2025,5478.028232188752
+Primary_routes,Croatia,Wind,2026,14429.987738478965
+Primary_routes,Croatia,Wind,2027,13599.726265260277
+Primary_routes,Croatia,Wind,2028,13606.82419474297
+Primary_routes,Croatia,Wind,2029,17654.79237381437
+Primary_routes,Croatia,Wind,2030,14307.563326291895
+Primary_routes,Croatia,Wind,2031,13776.181790111792
+Primary_routes,Croatia,Wind,2032,13706.994747900155
+Primary_routes,Croatia,Wind,2033,15547.774170717814
+Primary_routes,Croatia,Wind,2034,16396.720973802647
+Primary_routes,Croatia,Wind,2035,15946.359508046218
+Primary_routes,Croatia,Wind,2036,14883.352298866284
+Primary_routes,Croatia,Wind,2037,17042.44353061481
+Primary_routes,Croatia,Wind,2038,10701.10289802244
+Primary_routes,Croatia,Wind,2039,14523.342187766579
+Primary_routes,Croatia,Wind,2040,21815.490177131076
+Primary_routes,Croatia,Wind,2041,20300.073615227768
+Primary_routes,Croatia,Wind,2042,6064.008177152815
+Primary_routes,Croatia,Wind,2043,19376.47322766974
+Primary_routes,Croatia,Wind,2044,17519.31458763463
+Primary_routes,Croatia,Wind,2045,11608.69866412096
+Primary_routes,Croatia,Wind,2046,20657.26101165139
+Primary_routes,Croatia,Wind,2047,19821.39465522837
+Primary_routes,Croatia,Wind,2048,19831.632909343345
+Primary_routes,Croatia,Wind,2049,23924.87741444112
+Primary_routes,Croatia,Wind,2050,20545.807860204703
+Supply_mix,Austria,Solar PV,2000,0.0
+Supply_mix,Austria,Solar PV,2001,976.935808412
+Supply_mix,Austria,Solar PV,2002,976.9358084119997
+Supply_mix,Austria,Solar PV,2003,6838.550658883999
+Supply_mix,Austria,Solar PV,2004,1953.871616824
+Supply_mix,Austria,Solar PV,2005,0.0
+Supply_mix,Austria,Solar PV,2006,668.7135377938229
+Supply_mix,Austria,Solar PV,2007,904.154090685307
+Supply_mix,Austria,Solar PV,2008,2873.1662586680736
+Supply_mix,Austria,Solar PV,2009,9180.756213423385
+Supply_mix,Austria,Solar PV,2010,19488.896349754217
+Supply_mix,Austria,Solar PV,2011,39698.57381387663
+Supply_mix,Austria,Solar PV,2012,72359.39304036398
+Supply_mix,Austria,Solar PV,2013,121156.7222751369
+Supply_mix,Austria,Solar PV,2014,63252.241898936605
+Supply_mix,Austria,Solar PV,2015,56838.182399904304
+Supply_mix,Austria,Solar PV,2016,55854.31377598017
+Supply_mix,Austria,Solar PV,2017,56838.69160967763
+Supply_mix,Austria,Solar PV,2018,56927.82340718675
+Supply_mix,Austria,Solar PV,2019,74437.27740712327
+Supply_mix,Austria,Solar PV,2020,102406.81249459485
+Supply_mix,Austria,Solar PV,2021,217449.21456720462
+Supply_mix,Austria,Solar PV,2022,292783.9883256562
+Supply_mix,Austria,Solar PV,2023,745119.08517513
+Supply_mix,Austria,Solar PV,2024,709656.5653121719
+Supply_mix,Austria,Solar PV,2025,390399.4691132813
+Supply_mix,Austria,Solar PV,2026,534728.4595839027
+Supply_mix,Austria,Solar PV,2027,528003.2003942339
+Supply_mix,Austria,Solar PV,2028,522280.5404144852
+Supply_mix,Austria,Solar PV,2029,518935.6718207848
+Supply_mix,Austria,Solar PV,2030,517696.2355673028
+Supply_mix,Austria,Solar PV,2031,517586.90859963343
+Supply_mix,Austria,Solar PV,2032,535252.8253396471
+Supply_mix,Austria,Solar PV,2033,564799.9262498529
+Supply_mix,Austria,Solar PV,2034,528873.9128744891
+Supply_mix,Austria,Solar PV,2035,524329.1382074864
+Supply_mix,Austria,Solar PV,2036,523477.8183868727
+Supply_mix,Austria,Solar PV,2037,524367.733579503
+Supply_mix,Austria,Solar PV,2038,525013.1195971982
+Supply_mix,Austria,Solar PV,2039,537512.8427908964
+Supply_mix,Austria,Solar PV,2040,559043.9305711639
+Supply_mix,Austria,Solar PV,2041,204734.1998493145
+Supply_mix,Austria,Solar PV,2042,266688.9382966459
+Supply_mix,Austria,Solar PV,2043,641500.594322102
+Supply_mix,Austria,Solar PV,2044,610301.9303060676
+Supply_mix,Austria,Solar PV,2045,344633.16836873424
+Supply_mix,Austria,Solar PV,2046,462544.516569676
+Supply_mix,Austria,Solar PV,2047,455607.3245209334
+Supply_mix,Austria,Solar PV,2048,449517.42518059694
+Supply_mix,Austria,Solar PV,2049,445394.76133734634
+Supply_mix,Austria,Solar PV,2050,443002.6441026229
+Supply_mix,Austria,Wind,2000,0.0
+Supply_mix,Austria,Wind,2001,1178.8223130000001
+Supply_mix,Austria,Wind,2002,2912.3845379999993
+Supply_mix,Austria,Wind,2003,14769.950157000003
+Supply_mix,Austria,Wind,2004,17959.704650999996
+Supply_mix,Austria,Wind,2005,16934.753321091004
+Supply_mix,Austria,Wind,2006,9919.44305145
+Supply_mix,Austria,Wind,2007,1587.2495732099976
+Supply_mix,Austria,Wind,2008,56.51412853500071
+Supply_mix,Austria,Wind,2009,624.8451683789995
+Supply_mix,Austria,Wind,2010,1029.2505642269957
+Supply_mix,Austria,Wind,2011,6250.393273482004
+Supply_mix,Austria,Wind,2012,16030.873976976003
+Supply_mix,Austria,Wind,2013,23395.323678732002
+Supply_mix,Austria,Wind,2014,30215.074260895195
+Supply_mix,Austria,Wind,2015,26242.755107285702
+Supply_mix,Austria,Wind,2016,16730.269255278894
+Supply_mix,Austria,Wind,2017,10866.0928427802
+Supply_mix,Austria,Wind,2018,17059.278562837215
+Supply_mix,Austria,Wind,2019,6343.113710060801
+Supply_mix,Austria,Wind,2020,3601.822139646877
+Supply_mix,Austria,Wind,2021,14829.081762548609
+Supply_mix,Austria,Wind,2022,16804.526772835394
+Supply_mix,Austria,Wind,2023,33926.443361571495
+Supply_mix,Austria,Wind,2024,31688.00304948954
+Supply_mix,Austria,Wind,2025,30970.592680117046
+Supply_mix,Austria,Wind,2026,67304.3891874236
+Supply_mix,Austria,Wind,2027,58965.908921167946
+Supply_mix,Austria,Wind,2028,57468.73879640017
+Supply_mix,Austria,Wind,2029,58086.178785961616
+Supply_mix,Austria,Wind,2030,58539.04863522787
+Supply_mix,Austria,Wind,2031,28726.923746581837
+Supply_mix,Austria,Wind,2032,38635.74305841902
+Supply_mix,Austria,Wind,2033,46115.586658195025
+Supply_mix,Austria,Wind,2034,53055.39829040362
+Supply_mix,Austria,Wind,2035,49071.34104344453
+Supply_mix,Austria,Wind,2036,39463.55787304897
+Supply_mix,Austria,Wind,2037,33543.11570662879
+Supply_mix,Austria,Wind,2038,39858.084201021484
+Supply_mix,Austria,Wind,2039,28992.73094020082
+Supply_mix,Austria,Wind,2040,26226.100590935643
+Supply_mix,Austria,Wind,2041,16470.324607521077
+Supply_mix,Austria,Wind,2042,18477.235632017364
+Supply_mix,Austria,Wind,2043,35864.761437170164
+Supply_mix,Austria,Wind,2044,33592.408866408325
+Supply_mix,Austria,Wind,2045,32864.62165456639
+Supply_mix,Austria,Wind,2046,69759.60804051069
+Supply_mix,Austria,Wind,2047,61292.87430227991
+Supply_mix,Austria,Wind,2048,59773.02087840276
+Supply_mix,Austria,Wind,2049,60400.35864346183
+Supply_mix,Austria,Wind,2050,60860.581863997955
+Supply_mix,Croatia,Solar PV,2009,0.0
+Supply_mix,Croatia,Solar PV,2010,0.0
+Supply_mix,Croatia,Solar PV,2011,0.0
+Supply_mix,Croatia,Solar PV,2012,1638.3625407141499
+Supply_mix,Croatia,Solar PV,2013,6299.50616874375
+Supply_mix,Croatia,Solar PV,2014,5559.868568142
+Supply_mix,Croatia,Solar PV,2015,5539.637933768299
+Supply_mix,Croatia,Solar PV,2016,2811.730013012
+Supply_mix,Croatia,Solar PV,2017,1380.2571000256482
+Supply_mix,Croatia,Solar PV,2018,2354.652562569999
+Supply_mix,Croatia,Solar PV,2019,5154.1652967399505
+Supply_mix,Croatia,Solar PV,2020,7040.345367477569
+Supply_mix,Croatia,Solar PV,2021,8742.267955702795
+Supply_mix,Croatia,Solar PV,2022,24247.562894624694
+Supply_mix,Croatia,Solar PV,2023,68796.28400146918
+Supply_mix,Croatia,Solar PV,2024,124076.82573528
+Supply_mix,Croatia,Solar PV,2025,116283.2983287037
+Supply_mix,Croatia,Solar PV,2026,58539.60561584118
+Supply_mix,Croatia,Solar PV,2027,57789.01482881871
+Supply_mix,Croatia,Solar PV,2028,57044.32428483188
+Supply_mix,Croatia,Solar PV,2029,56384.97182146478
+Supply_mix,Croatia,Solar PV,2030,55572.643925964665
+Supply_mix,Croatia,Solar PV,2031,64442.95246284688
+Supply_mix,Croatia,Solar PV,2032,65081.82114602019
+Supply_mix,Croatia,Solar PV,2033,67668.12383477349
+Supply_mix,Croatia,Solar PV,2034,67074.10185796325
+Supply_mix,Croatia,Solar PV,2035,66941.53575137442
+Supply_mix,Croatia,Solar PV,2036,64879.33432595765
+Supply_mix,Croatia,Solar PV,2037,63591.68629872445
+Supply_mix,Croatia,Solar PV,2038,64146.59534667294
+Supply_mix,Croatia,Solar PV,2039,66166.23384107449
+Supply_mix,Croatia,Solar PV,2040,67465.96567788925
+Supply_mix,Croatia,Solar PV,2041,29575.646061741943
+Supply_mix,Croatia,Solar PV,2042,42138.26665798423
+Supply_mix,Croatia,Solar PV,2043,78767.60634843024
+Supply_mix,Croatia,Solar PV,2044,124116.5891627267
+Supply_mix,Croatia,Solar PV,2045,117106.14314022318
+Supply_mix,Croatia,Solar PV,2046,68935.97962615159
+Supply_mix,Croatia,Solar PV,2047,67886.02484605474
+Supply_mix,Croatia,Solar PV,2048,66846.39542614389
+Supply_mix,Croatia,Solar PV,2049,65882.11945464976
+Supply_mix,Croatia,Solar PV,2050,64798.11266687972
+Supply_mix,Croatia,Wind,2004,0.0
+Supply_mix,Croatia,Wind,2005,0.0
+Supply_mix,Croatia,Wind,2006,762.7673790000001
+Supply_mix,Croatia,Wind,2007,0.0
+Supply_mix,Croatia,Wind,2008,0.0
+Supply_mix,Croatia,Wind,2009,3675.151917
+Supply_mix,Croatia,Wind,2010,624.0824009999995
+Supply_mix,Croatia,Wind,2011,3536.4669390000004
+Supply_mix,Croatia,Wind,2012,3467.1244499999993
+Supply_mix,Croatia,Wind,2013,5131.344186
+Supply_mix,Croatia,Wind,2014,5894.111565000001
+Supply_mix,Croatia,Wind,2015,5478.056630999998
+Supply_mix,Croatia,Wind,2016,4507.261785000001
+Supply_mix,Croatia,Wind,2017,6455.785725899997
+Supply_mix,Croatia,Wind,2018,707.2933878000067
+Supply_mix,Croatia,Wind,2019,4163.775503522811
+Supply_mix,Croatia,Wind,2020,10764.771426442312
+Supply_mix,Croatia,Wind,2021,12899.93260091808
+Supply_mix,Croatia,Wind,2022,0.0
+Supply_mix,Croatia,Wind,2023,12063.682521493596
+Supply_mix,Croatia,Wind,2024,10380.1420576875
+Supply_mix,Croatia,Wind,2025,5019.775326830141
+Supply_mix,Croatia,Wind,2026,13226.173976690281
+Supply_mix,Croatia,Wind,2027,12468.280144596609
+Supply_mix,Croatia,Wind,2028,12477.889469252907
+Supply_mix,Croatia,Wind,2029,16194.025238502969
+Supply_mix,Croatia,Wind,2030,13127.002610440533
+Supply_mix,Croatia,Wind,2031,12642.597701890636
+Supply_mix,Croatia,Wind,2032,12582.21551965623
+Supply_mix,Croatia,Wind,2033,14275.468802203137
+Supply_mix,Croatia,Wind,2034,15058.659222750013
+Supply_mix,Croatia,Wind,2035,14648.6585500781
+Supply_mix,Croatia,Wind,2036,13675.522723031263
+Supply_mix,Croatia,Wind,2037,15663.24598794376
+Supply_mix,Croatia,Wind,2038,9837.506656862519
+Supply_mix,Croatia,Wind,2039,13354.558250642142
+Supply_mix,Croatia,Wind,2040,20064.7731340261
+Supply_mix,Croatia,Wind,2041,18675.536027613736
+Supply_mix,Croatia,Wind,2042,5580.091115249981
+Supply_mix,Croatia,Wind,2043,17834.550105860435
+Supply_mix,Croatia,Wind,2044,16129.106702250014
+Supply_mix,Croatia,Wind,2045,10690.115189980092
+Supply_mix,Croatia,Wind,2046,19027.296776816525
+Supply_mix,Croatia,Wind,2047,18261.814937191604
+Supply_mix,Croatia,Wind,2048,18275.675698691713
+Supply_mix,Croatia,Wind,2049,22053.10750041046
+Supply_mix,Croatia,Wind,2050,18942.978531691777

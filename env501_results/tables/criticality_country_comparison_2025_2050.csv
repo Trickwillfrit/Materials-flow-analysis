@@ -1,0 +1,47 @@
+External_year,Technology,Material,Austria,Croatia,Croatia_minus_Austria
+2025,Solar PV,Ag,2,2,0
+2025,Solar PV,Al,1,1,0
+2025,Solar PV,Cd,1,1,0
+2025,Solar PV,Cu,1,1,0
+2025,Solar PV,Ga,1,1,0
+2025,Solar PV,Ge,2,1,-1
+2025,Solar PV,In,2,1,-1
+2025,Solar PV,Se,1,1,0
+2025,Solar PV,Si,2,2,0
+2025,Solar PV,Te,1,1,0
+2025,Wind,Al,1,2,1
+2025,Wind,B,3,4,1
+2025,Wind,Cr,3,3,0
+2025,Wind,Cu,1,2,1
+2025,Wind,Dy,3,4,1
+2025,Wind,Fe,1,2,1
+2025,Wind,Mn,1,2,1
+2025,Wind,Mo,1,2,1
+2025,Wind,Nd,3,4,1
+2025,Wind,Ni,2,3,1
+2025,Wind,Pr,2,3,1
+2025,Wind,Tb,3,4,1
+2025,Wind,Zn,1,2,1
+2050,Solar PV,Ag,2,2,0
+2050,Solar PV,Al,1,1,0
+2050,Solar PV,Cd,1,1,0
+2050,Solar PV,Cu,1,1,0
+2050,Solar PV,Ga,2,2,0
+2050,Solar PV,Ge,2,1,-1
+2050,Solar PV,In,3,2,-1
+2050,Solar PV,Se,1,1,0
+2050,Solar PV,Si,3,3,0
+2050,Solar PV,Te,1,1,0
+2050,Wind,Al,1,2,1
+2050,Wind,B,3,4,1
+2050,Wind,Cr,3,3,0
+2050,Wind,Cu,1,2,1
+2050,Wind,Dy,3,4,1
+2050,Wind,Fe,1,2,1
+2050,Wind,Mn,1,2,1
+2050,Wind,Mo,1,2,1
+2050,Wind,Nd,4,5,1
+2050,Wind,Ni,2,3,1
+2050,Wind,Pr,3,4,1
+2050,Wind,Tb,3,4,1
+2050,Wind,Zn,1,2,1

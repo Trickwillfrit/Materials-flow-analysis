@@ -1,0 +1,65 @@
+Boundary,Country,Technology,Material,t_CO2e
+High,Austria,Solar PV,Concrete,978870.149559468
+High,Austria,Solar PV,Glass,2563494.22289904
+High,Austria,Solar PV,Plastic,1198527.1219208
+High,Austria,Solar PV,Steel,8989650.23250014
+High,Austria,Wind,Concrete,1866845.4308124753
+High,Austria,Wind,Glass/carbon composites,288693.80123284756
+High,Austria,Wind,Polymers,207348.1004
+High,Austria,Wind,Steel,5022215.556978201
+High,Croatia,Solar PV,Concrete,134393.07583332
+High,Croatia,Solar PV,Glass,351952.57884960005
+High,Croatia,Solar PV,Plastic,164550.677592
+High,Croatia,Solar PV,Steel,1234225.7509386
+High,Croatia,Wind,Concrete,616174.5124762199
+High,Croatia,Wind,Glass/carbon composites,95447.45069482413
+High,Croatia,Wind,Polymers,68506.14528799999
+High,Croatia,Wind,Steel,1658931.71439303
+Low,Austria,Solar PV,Concrete,189731.62158127959
+Low,Austria,Solar PV,Glass,1108538.04233472
+Low,Austria,Solar PV,Plastic,898895.3414406
+Low,Austria,Solar PV,Steel,2399493.10717109
+Low,Austria,Wind,Concrete,361845.34893525747
+Low,Austria,Wind,Glass/carbon composites,288693.80123284756
+Low,Austria,Wind,Polymers,155511.07530000003
+Low,Austria,Wind,Steel,1340516.1825017
+Low,Croatia,Solar PV,Concrete,26049.028278803995
+Low,Croatia,Solar PV,Glass,152195.70977279998
+Low,Croatia,Solar PV,Plastic,123413.008194
+Low,Croatia,Solar PV,Steel,329436.1966791
+Low,Croatia,Wind,Concrete,119431.35612193398
+Low,Croatia,Wind,Glass/carbon composites,95447.45069482413
+Low,Croatia,Wind,Polymers,51379.608966
+Low,Croatia,Wind,Steel,442797.5628643049
+Primary_routes,Austria,Solar PV,Concrete,447138.216465436
+Primary_routes,Austria,Solar PV,Glass,2378737.8825099203
+Primary_routes,Austria,Solar PV,Plastic,984504.4215778
+Primary_routes,Austria,Solar PV,Steel,8989650.23250014
+Primary_routes,Austria,Wind,Concrete,852756.554815575
+Primary_routes,Austria,Wind,Glass/carbon composites,288693.80123284756
+Primary_routes,Austria,Wind,Polymers,170321.6539
+Primary_routes,Austria,Wind,Steel,5022215.556978201
+Primary_routes,Croatia,Solar PV,Concrete,61389.429701639994
+Primary_routes,Croatia,Solar PV,Glass,326586.6272208
+Primary_routes,Croatia,Solar PV,Plastic,135166.628022
+Primary_routes,Croatia,Solar PV,Steel,1234225.7509386
+Primary_routes,Croatia,Wind,Concrete,281462.43162493996
+Primary_routes,Croatia,Wind,Glass/carbon composites,95447.45069482413
+Primary_routes,Croatia,Wind,Polymers,56272.90505799999
+Primary_routes,Croatia,Wind,Steel,1658931.71439303
+Supply_mix,Austria,Solar PV,Concrete,447138.216465436
+Supply_mix,Austria,Solar PV,Glass,2378737.8825099203
+Supply_mix,Austria,Solar PV,Plastic,984504.4215778
+Supply_mix,Austria,Solar PV,Steel,7367457.709342221
+Supply_mix,Austria,Wind,Concrete,852756.554815575
+Supply_mix,Austria,Wind,Glass/carbon composites,288693.80123284756
+Supply_mix,Austria,Wind,Polymers,170321.6539
+Supply_mix,Austria,Wind,Steel,4115951.0955686006
+Supply_mix,Croatia,Solar PV,Concrete,61389.429701639994
+Supply_mix,Croatia,Solar PV,Glass,326586.6272208
+Supply_mix,Croatia,Solar PV,Plastic,135166.628022
+Supply_mix,Croatia,Solar PV,Steel,1011508.3221978
+Supply_mix,Croatia,Wind,Concrete,281462.43162493996
+Supply_mix,Croatia,Wind,Glass/carbon composites,95447.45069482413
+Supply_mix,Croatia,Wind,Polymers,56272.90505799999
+Supply_mix,Croatia,Wind,Steel,1359575.61555519

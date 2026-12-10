@@ -1,0 +1,7 @@
+Year,Method,Non-critical,Near-critical,Critical
+2025,Baseline,13,8,0
+2025,Coverage,12,7,2
+2025,Weighted,15,6,0
+2050,Baseline,10,9,2
+2050,Coverage,10,6,5
+2050,Weighted,10,9,2

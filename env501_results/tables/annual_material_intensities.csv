@@ -1,0 +1,4285 @@
+Technology,Subtechnology,Material,Year,t_per_GW
+Solar PV,All,Concrete,2000,60700.0
+Solar PV,All,Concrete,2001,60700.0
+Solar PV,All,Concrete,2002,60700.0
+Solar PV,All,Concrete,2003,60700.0
+Solar PV,All,Concrete,2004,60700.0
+Solar PV,All,Concrete,2005,60700.0
+Solar PV,All,Concrete,2006,60700.0
+Solar PV,All,Concrete,2007,60700.0
+Solar PV,All,Concrete,2008,60700.0
+Solar PV,All,Concrete,2009,60700.0
+Solar PV,All,Concrete,2010,60700.0
+Solar PV,All,Concrete,2011,60700.0
+Solar PV,All,Concrete,2012,60700.0
+Solar PV,All,Concrete,2013,60700.0
+Solar PV,All,Concrete,2014,60700.0
+Solar PV,All,Concrete,2015,60700.0
+Solar PV,All,Concrete,2016,60700.0
+Solar PV,All,Concrete,2017,60700.0
+Solar PV,All,Concrete,2018,60700.0
+Solar PV,All,Concrete,2019,60700.0
+Solar PV,All,Concrete,2020,60700.0
+Solar PV,All,Concrete,2021,60700.0
+Solar PV,All,Concrete,2022,60700.0
+Solar PV,All,Concrete,2023,60700.0
+Solar PV,All,Concrete,2024,60700.0
+Solar PV,All,Concrete,2025,60700.0
+Solar PV,All,Concrete,2026,60700.0
+Solar PV,All,Concrete,2027,60700.0
+Solar PV,All,Concrete,2028,60700.0
+Solar PV,All,Concrete,2029,60700.0
+Solar PV,All,Concrete,2030,60700.0
+Solar PV,All,Concrete,2031,60700.0
+Solar PV,All,Concrete,2032,60700.0
+Solar PV,All,Concrete,2033,60700.0
+Solar PV,All,Concrete,2034,60700.0
+Solar PV,All,Concrete,2035,60700.0
+Solar PV,All,Concrete,2036,60700.0
+Solar PV,All,Concrete,2037,60700.0
+Solar PV,All,Concrete,2038,60700.0
+Solar PV,All,Concrete,2039,60700.0
+Solar PV,All,Concrete,2040,60700.0
+Solar PV,All,Concrete,2041,60700.0
+Solar PV,All,Concrete,2042,60700.0
+Solar PV,All,Concrete,2043,60700.0
+Solar PV,All,Concrete,2044,60700.0
+Solar PV,All,Concrete,2045,60700.0
+Solar PV,All,Concrete,2046,60700.0
+Solar PV,All,Concrete,2047,60700.0
+Solar PV,All,Concrete,2048,60700.0
+Solar PV,All,Concrete,2049,60700.0
+Solar PV,All,Concrete,2050,60700.0
+Solar PV,All,Steel,2000,67900.0
+Solar PV,All,Steel,2001,67900.0
+Solar PV,All,Steel,2002,67900.0
+Solar PV,All,Steel,2003,67900.0
+Solar PV,All,Steel,2004,67900.0
+Solar PV,All,Steel,2005,67900.0
+Solar PV,All,Steel,2006,67900.0
+Solar PV,All,Steel,2007,67900.0
+Solar PV,All,Steel,2008,67900.0
+Solar PV,All,Steel,2009,67900.0
+Solar PV,All,Steel,2010,67900.0
+Solar PV,All,Steel,2011,67900.0
+Solar PV,All,Steel,2012,67900.0
+Solar PV,All,Steel,2013,67900.0
+Solar PV,All,Steel,2014,67900.0
+Solar PV,All,Steel,2015,67900.0
+Solar PV,All,Steel,2016,67900.0
+Solar PV,All,Steel,2017,67900.0
+Solar PV,All,Steel,2018,67900.0
+Solar PV,All,Steel,2019,67900.0
+Solar PV,All,Steel,2020,67900.0
+Solar PV,All,Steel,2021,67900.0
+Solar PV,All,Steel,2022,67900.0
+Solar PV,All,Steel,2023,67900.0
+Solar PV,All,Steel,2024,67900.0
+Solar PV,All,Steel,2025,67900.0
+Solar PV,All,Steel,2026,67900.0
+Solar PV,All,Steel,2027,67900.0
+Solar PV,All,Steel,2028,67900.0
+Solar PV,All,Steel,2029,67900.0
+Solar PV,All,Steel,2030,67900.0
+Solar PV,All,Steel,2031,67900.0
+Solar PV,All,Steel,2032,67900.0
+Solar PV,All,Steel,2033,67900.0
+Solar PV,All,Steel,2034,67900.0
+Solar PV,All,Steel,2035,67900.0
+Solar PV,All,Steel,2036,67900.0
+Solar PV,All,Steel,2037,67900.0
+Solar PV,All,Steel,2038,67900.0
+Solar PV,All,Steel,2039,67900.0
+Solar PV,All,Steel,2040,67900.0
+Solar PV,All,Steel,2041,67900.0
+Solar PV,All,Steel,2042,67900.0
+Solar PV,All,Steel,2043,67900.0
+Solar PV,All,Steel,2044,67900.0
+Solar PV,All,Steel,2045,67900.0
+Solar PV,All,Steel,2046,67900.0
+Solar PV,All,Steel,2047,67900.0
+Solar PV,All,Steel,2048,67900.0
+Solar PV,All,Steel,2049,67900.0
+Solar PV,All,Steel,2050,67900.0
+Solar PV,All,Plastic,2000,8600.0
+Solar PV,All,Plastic,2001,8600.0
+Solar PV,All,Plastic,2002,8600.0
+Solar PV,All,Plastic,2003,8600.0
+Solar PV,All,Plastic,2004,8600.0
+Solar PV,All,Plastic,2005,8600.0
+Solar PV,All,Plastic,2006,8600.0
+Solar PV,All,Plastic,2007,8600.0
+Solar PV,All,Plastic,2008,8600.0
+Solar PV,All,Plastic,2009,8600.0
+Solar PV,All,Plastic,2010,8600.0
+Solar PV,All,Plastic,2011,8600.0
+Solar PV,All,Plastic,2012,8600.0
+Solar PV,All,Plastic,2013,8600.0
+Solar PV,All,Plastic,2014,8600.0
+Solar PV,All,Plastic,2015,8600.0
+Solar PV,All,Plastic,2016,8600.0
+Solar PV,All,Plastic,2017,8600.0
+Solar PV,All,Plastic,2018,8600.0
+Solar PV,All,Plastic,2019,8600.0
+Solar PV,All,Plastic,2020,8600.0
+Solar PV,All,Plastic,2021,8600.0
+Solar PV,All,Plastic,2022,8600.0
+Solar PV,All,Plastic,2023,8600.0
+Solar PV,All,Plastic,2024,8600.0
+Solar PV,All,Plastic,2025,8600.0
+Solar PV,All,Plastic,2026,8600.0
+Solar PV,All,Plastic,2027,8600.0
+Solar PV,All,Plastic,2028,8600.0
+Solar PV,All,Plastic,2029,8600.0
+Solar PV,All,Plastic,2030,8600.0
+Solar PV,All,Plastic,2031,8600.0
+Solar PV,All,Plastic,2032,8600.0
+Solar PV,All,Plastic,2033,8600.0
+Solar PV,All,Plastic,2034,8600.0
+Solar PV,All,Plastic,2035,8600.0
+Solar PV,All,Plastic,2036,8600.0
+Solar PV,All,Plastic,2037,8600.0
+Solar PV,All,Plastic,2038,8600.0
+Solar PV,All,Plastic,2039,8600.0
+Solar PV,All,Plastic,2040,8600.0
+Solar PV,All,Plastic,2041,8600.0
+Solar PV,All,Plastic,2042,8600.0
+Solar PV,All,Plastic,2043,8600.0
+Solar PV,All,Plastic,2044,8600.0
+Solar PV,All,Plastic,2045,8600.0
+Solar PV,All,Plastic,2046,8600.0
+Solar PV,All,Plastic,2047,8600.0
+Solar PV,All,Plastic,2048,8600.0
+Solar PV,All,Plastic,2049,8600.0
+Solar PV,All,Plastic,2050,8600.0
+Solar PV,All,Glass,2000,46400.0
+Solar PV,All,Glass,2001,46400.0
+Solar PV,All,Glass,2002,46400.0
+Solar PV,All,Glass,2003,46400.0
+Solar PV,All,Glass,2004,46400.0
+Solar PV,All,Glass,2005,46400.0
+Solar PV,All,Glass,2006,46400.0
+Solar PV,All,Glass,2007,46400.0
+Solar PV,All,Glass,2008,46400.0
+Solar PV,All,Glass,2009,46400.0
+Solar PV,All,Glass,2010,46400.0
+Solar PV,All,Glass,2011,46400.0
+Solar PV,All,Glass,2012,46400.0
+Solar PV,All,Glass,2013,46400.0
+Solar PV,All,Glass,2014,46400.0
+Solar PV,All,Glass,2015,46400.0
+Solar PV,All,Glass,2016,46400.0
+Solar PV,All,Glass,2017,46400.0
+Solar PV,All,Glass,2018,46400.0
+Solar PV,All,Glass,2019,46400.0
+Solar PV,All,Glass,2020,46400.0
+Solar PV,All,Glass,2021,46400.0
+Solar PV,All,Glass,2022,46400.0
+Solar PV,All,Glass,2023,46400.0
+Solar PV,All,Glass,2024,46400.0
+Solar PV,All,Glass,2025,46400.0
+Solar PV,All,Glass,2026,46400.0
+Solar PV,All,Glass,2027,46400.0
+Solar PV,All,Glass,2028,46400.0
+Solar PV,All,Glass,2029,46400.0
+Solar PV,All,Glass,2030,46400.0
+Solar PV,All,Glass,2031,46400.0
+Solar PV,All,Glass,2032,46400.0
+Solar PV,All,Glass,2033,46400.0
+Solar PV,All,Glass,2034,46400.0
+Solar PV,All,Glass,2035,46400.0
+Solar PV,All,Glass,2036,46400.0
+Solar PV,All,Glass,2037,46400.0
+Solar PV,All,Glass,2038,46400.0
+Solar PV,All,Glass,2039,46400.0
+Solar PV,All,Glass,2040,46400.0
+Solar PV,All,Glass,2041,46400.0
+Solar PV,All,Glass,2042,46400.0
+Solar PV,All,Glass,2043,46400.0
+Solar PV,All,Glass,2044,46400.0
+Solar PV,All,Glass,2045,46400.0
+Solar PV,All,Glass,2046,46400.0
+Solar PV,All,Glass,2047,46400.0
+Solar PV,All,Glass,2048,46400.0
+Solar PV,All,Glass,2049,46400.0
+Solar PV,All,Glass,2050,46400.0
+Solar PV,All,Al,2000,7500.0
+Solar PV,All,Al,2001,7500.0
+Solar PV,All,Al,2002,7500.0
+Solar PV,All,Al,2003,7500.0
+Solar PV,All,Al,2004,7500.0
+Solar PV,All,Al,2005,7500.0
+Solar PV,All,Al,2006,7500.0
+Solar PV,All,Al,2007,7500.0
+Solar PV,All,Al,2008,7500.0
+Solar PV,All,Al,2009,7500.0
+Solar PV,All,Al,2010,7500.0
+Solar PV,All,Al,2011,7500.0
+Solar PV,All,Al,2012,7500.0
+Solar PV,All,Al,2013,7500.0
+Solar PV,All,Al,2014,7500.0
+Solar PV,All,Al,2015,7500.0
+Solar PV,All,Al,2016,7500.0
+Solar PV,All,Al,2017,7500.0
+Solar PV,All,Al,2018,7500.0
+Solar PV,All,Al,2019,7500.0
+Solar PV,All,Al,2020,7500.0
+Solar PV,All,Al,2021,7500.0
+Solar PV,All,Al,2022,7500.0
+Solar PV,All,Al,2023,7500.0
+Solar PV,All,Al,2024,7500.0
+Solar PV,All,Al,2025,7500.0
+Solar PV,All,Al,2026,7500.0
+Solar PV,All,Al,2027,7500.0
+Solar PV,All,Al,2028,7500.0
+Solar PV,All,Al,2029,7500.0
+Solar PV,All,Al,2030,7500.0
+Solar PV,All,Al,2031,7500.0
+Solar PV,All,Al,2032,7500.0
+Solar PV,All,Al,2033,7500.0
+Solar PV,All,Al,2034,7500.0
+Solar PV,All,Al,2035,7500.0
+Solar PV,All,Al,2036,7500.0
+Solar PV,All,Al,2037,7500.0
+Solar PV,All,Al,2038,7500.0
+Solar PV,All,Al,2039,7500.0
+Solar PV,All,Al,2040,7500.0
+Solar PV,All,Al,2041,7500.0
+Solar PV,All,Al,2042,7500.0
+Solar PV,All,Al,2043,7500.0
+Solar PV,All,Al,2044,7500.0
+Solar PV,All,Al,2045,7500.0
+Solar PV,All,Al,2046,7500.0
+Solar PV,All,Al,2047,7500.0
+Solar PV,All,Al,2048,7500.0
+Solar PV,All,Al,2049,7500.0
+Solar PV,All,Al,2050,7500.0
+Solar PV,All,Cu,2000,4600.0
+Solar PV,All,Cu,2001,4600.0
+Solar PV,All,Cu,2002,4600.0
+Solar PV,All,Cu,2003,4600.0
+Solar PV,All,Cu,2004,4600.0
+Solar PV,All,Cu,2005,4600.0
+Solar PV,All,Cu,2006,4600.0
+Solar PV,All,Cu,2007,4600.0
+Solar PV,All,Cu,2008,4600.0
+Solar PV,All,Cu,2009,4600.0
+Solar PV,All,Cu,2010,4600.0
+Solar PV,All,Cu,2011,4600.0
+Solar PV,All,Cu,2012,4600.0
+Solar PV,All,Cu,2013,4600.0
+Solar PV,All,Cu,2014,4600.0
+Solar PV,All,Cu,2015,4600.0
+Solar PV,All,Cu,2016,4600.0
+Solar PV,All,Cu,2017,4600.0
+Solar PV,All,Cu,2018,4600.0
+Solar PV,All,Cu,2019,4600.0
+Solar PV,All,Cu,2020,4600.0
+Solar PV,All,Cu,2021,4600.0
+Solar PV,All,Cu,2022,4600.0
+Solar PV,All,Cu,2023,4600.0
+Solar PV,All,Cu,2024,4600.0
+Solar PV,All,Cu,2025,4600.0
+Solar PV,All,Cu,2026,4600.0
+Solar PV,All,Cu,2027,4600.0
+Solar PV,All,Cu,2028,4600.0
+Solar PV,All,Cu,2029,4600.0
+Solar PV,All,Cu,2030,4600.0
+Solar PV,All,Cu,2031,4600.0
+Solar PV,All,Cu,2032,4600.0
+Solar PV,All,Cu,2033,4600.0
+Solar PV,All,Cu,2034,4600.0
+Solar PV,All,Cu,2035,4600.0
+Solar PV,All,Cu,2036,4600.0
+Solar PV,All,Cu,2037,4600.0
+Solar PV,All,Cu,2038,4600.0
+Solar PV,All,Cu,2039,4600.0
+Solar PV,All,Cu,2040,4600.0
+Solar PV,All,Cu,2041,4600.0
+Solar PV,All,Cu,2042,4600.0
+Solar PV,All,Cu,2043,4600.0
+Solar PV,All,Cu,2044,4600.0
+Solar PV,All,Cu,2045,4600.0
+Solar PV,All,Cu,2046,4600.0
+Solar PV,All,Cu,2047,4600.0
+Solar PV,All,Cu,2048,4600.0
+Solar PV,All,Cu,2049,4600.0
+Solar PV,All,Cu,2050,4600.0
+Solar PV,c-Si,Si,2000,7000.0
+Solar PV,c-Si,Si,2001,7000.0
+Solar PV,c-Si,Si,2002,7000.0
+Solar PV,c-Si,Si,2003,7000.0
+Solar PV,c-Si,Si,2004,7000.0
+Solar PV,c-Si,Si,2005,7000.0
+Solar PV,c-Si,Si,2006,7000.0
+Solar PV,c-Si,Si,2007,7000.0
+Solar PV,c-Si,Si,2008,7000.0
+Solar PV,c-Si,Si,2009,7000.0
+Solar PV,c-Si,Si,2010,7000.0
+Solar PV,c-Si,Si,2011,6625.0
+Solar PV,c-Si,Si,2012,6250.0
+Solar PV,c-Si,Si,2013,5875.0
+Solar PV,c-Si,Si,2014,5500.0
+Solar PV,c-Si,Si,2015,5125.0
+Solar PV,c-Si,Si,2016,4750.0
+Solar PV,c-Si,Si,2017,4375.0
+Solar PV,c-Si,Si,2018,4000.0
+Solar PV,c-Si,Si,2019,3950.0
+Solar PV,c-Si,Si,2020,3900.0
+Solar PV,c-Si,Si,2021,3860.0
+Solar PV,c-Si,Si,2022,3820.0
+Solar PV,c-Si,Si,2023,3780.0
+Solar PV,c-Si,Si,2024,3740.0
+Solar PV,c-Si,Si,2025,3700.0
+Solar PV,c-Si,Si,2026,3660.0
+Solar PV,c-Si,Si,2027,3620.0
+Solar PV,c-Si,Si,2028,3580.0
+Solar PV,c-Si,Si,2029,3540.0
+Solar PV,c-Si,Si,2030,3500.0
+Solar PV,c-Si,Si,2031,3500.0
+Solar PV,c-Si,Si,2032,3500.0
+Solar PV,c-Si,Si,2033,3500.0
+Solar PV,c-Si,Si,2034,3500.0
+Solar PV,c-Si,Si,2035,3500.0
+Solar PV,c-Si,Si,2036,3500.0
+Solar PV,c-Si,Si,2037,3500.0
+Solar PV,c-Si,Si,2038,3500.0
+Solar PV,c-Si,Si,2039,3500.0
+Solar PV,c-Si,Si,2040,3500.0
+Solar PV,c-Si,Si,2041,3450.0
+Solar PV,c-Si,Si,2042,3400.0
+Solar PV,c-Si,Si,2043,3350.0
+Solar PV,c-Si,Si,2044,3300.0
+Solar PV,c-Si,Si,2045,3250.0
+Solar PV,c-Si,Si,2046,3200.0
+Solar PV,c-Si,Si,2047,3150.0
+Solar PV,c-Si,Si,2048,3100.0
+Solar PV,c-Si,Si,2049,3050.0
+Solar PV,c-Si,Si,2050,3000.0
+Solar PV,c-Si,Ag,2000,84.0
+Solar PV,c-Si,Ag,2001,84.0
+Solar PV,c-Si,Ag,2002,84.0
+Solar PV,c-Si,Ag,2003,84.0
+Solar PV,c-Si,Ag,2004,84.0
+Solar PV,c-Si,Ag,2005,84.0
+Solar PV,c-Si,Ag,2006,84.0
+Solar PV,c-Si,Ag,2007,84.0
+Solar PV,c-Si,Ag,2008,84.0
+Solar PV,c-Si,Ag,2009,84.0
+Solar PV,c-Si,Ag,2010,84.0
+Solar PV,c-Si,Ag,2011,76.0
+Solar PV,c-Si,Ag,2012,68.0
+Solar PV,c-Si,Ag,2013,60.0
+Solar PV,c-Si,Ag,2014,52.0
+Solar PV,c-Si,Ag,2015,44.0
+Solar PV,c-Si,Ag,2016,36.0
+Solar PV,c-Si,Ag,2017,28.0
+Solar PV,c-Si,Ag,2018,20.0
+Solar PV,c-Si,Ag,2019,19.0
+Solar PV,c-Si,Ag,2020,18.0
+Solar PV,c-Si,Ag,2021,17.3
+Solar PV,c-Si,Ag,2022,16.6
+Solar PV,c-Si,Ag,2023,15.9
+Solar PV,c-Si,Ag,2024,15.2
+Solar PV,c-Si,Ag,2025,14.5
+Solar PV,c-Si,Ag,2026,13.8
+Solar PV,c-Si,Ag,2027,13.100000000000001
+Solar PV,c-Si,Ag,2028,12.4
+Solar PV,c-Si,Ag,2029,11.7
+Solar PV,c-Si,Ag,2030,11.0
+Solar PV,c-Si,Ag,2031,10.5
+Solar PV,c-Si,Ag,2032,10.0
+Solar PV,c-Si,Ag,2033,9.5
+Solar PV,c-Si,Ag,2034,9.0
+Solar PV,c-Si,Ag,2035,8.5
+Solar PV,c-Si,Ag,2036,8.0
+Solar PV,c-Si,Ag,2037,7.5
+Solar PV,c-Si,Ag,2038,7.0
+Solar PV,c-Si,Ag,2039,6.5
+Solar PV,c-Si,Ag,2040,6.0
+Solar PV,c-Si,Ag,2041,5.9
+Solar PV,c-Si,Ag,2042,5.8
+Solar PV,c-Si,Ag,2043,5.7
+Solar PV,c-Si,Ag,2044,5.6
+Solar PV,c-Si,Ag,2045,5.5
+Solar PV,c-Si,Ag,2046,5.4
+Solar PV,c-Si,Ag,2047,5.3
+Solar PV,c-Si,Ag,2048,5.2
+Solar PV,c-Si,Ag,2049,5.1
+Solar PV,c-Si,Ag,2050,5.0
+Solar PV,CdTe,Cd,2000,116.0
+Solar PV,CdTe,Cd,2001,116.0
+Solar PV,CdTe,Cd,2002,116.0
+Solar PV,CdTe,Cd,2003,116.0
+Solar PV,CdTe,Cd,2004,116.0
+Solar PV,CdTe,Cd,2005,116.0
+Solar PV,CdTe,Cd,2006,116.0
+Solar PV,CdTe,Cd,2007,116.0
+Solar PV,CdTe,Cd,2008,116.0
+Solar PV,CdTe,Cd,2009,116.0
+Solar PV,CdTe,Cd,2010,116.0
+Solar PV,CdTe,Cd,2011,112.125
+Solar PV,CdTe,Cd,2012,108.25
+Solar PV,CdTe,Cd,2013,104.375
+Solar PV,CdTe,Cd,2014,100.5
+Solar PV,CdTe,Cd,2015,96.625
+Solar PV,CdTe,Cd,2016,92.75
+Solar PV,CdTe,Cd,2017,88.875
+Solar PV,CdTe,Cd,2018,85.0
+Solar PV,CdTe,Cd,2019,81.0
+Solar PV,CdTe,Cd,2020,77.0
+Solar PV,CdTe,Cd,2021,75.3
+Solar PV,CdTe,Cd,2022,73.6
+Solar PV,CdTe,Cd,2023,71.9
+Solar PV,CdTe,Cd,2024,70.2
+Solar PV,CdTe,Cd,2025,68.5
+Solar PV,CdTe,Cd,2026,66.8
+Solar PV,CdTe,Cd,2027,65.1
+Solar PV,CdTe,Cd,2028,63.4
+Solar PV,CdTe,Cd,2029,61.7
+Solar PV,CdTe,Cd,2030,60.0
+Solar PV,CdTe,Cd,2031,58.4
+Solar PV,CdTe,Cd,2032,56.8
+Solar PV,CdTe,Cd,2033,55.2
+Solar PV,CdTe,Cd,2034,53.6
+Solar PV,CdTe,Cd,2035,52.0
+Solar PV,CdTe,Cd,2036,50.4
+Solar PV,CdTe,Cd,2037,48.8
+Solar PV,CdTe,Cd,2038,47.2
+Solar PV,CdTe,Cd,2039,45.6
+Solar PV,CdTe,Cd,2040,44.0
+Solar PV,CdTe,Cd,2041,43.1
+Solar PV,CdTe,Cd,2042,42.2
+Solar PV,CdTe,Cd,2043,41.3
+Solar PV,CdTe,Cd,2044,40.4
+Solar PV,CdTe,Cd,2045,39.5
+Solar PV,CdTe,Cd,2046,38.6
+Solar PV,CdTe,Cd,2047,37.7
+Solar PV,CdTe,Cd,2048,36.8
+Solar PV,CdTe,Cd,2049,35.9
+Solar PV,CdTe,Cd,2050,35.0
+Solar PV,CdTe,Te,2000,132.0
+Solar PV,CdTe,Te,2001,132.0
+Solar PV,CdTe,Te,2002,132.0
+Solar PV,CdTe,Te,2003,132.0
+Solar PV,CdTe,Te,2004,132.0
+Solar PV,CdTe,Te,2005,132.0
+Solar PV,CdTe,Te,2006,132.0
+Solar PV,CdTe,Te,2007,132.0
+Solar PV,CdTe,Te,2008,132.0
+Solar PV,CdTe,Te,2009,132.0
+Solar PV,CdTe,Te,2010,132.0
+Solar PV,CdTe,Te,2011,127.375
+Solar PV,CdTe,Te,2012,122.75
+Solar PV,CdTe,Te,2013,118.125
+Solar PV,CdTe,Te,2014,113.5
+Solar PV,CdTe,Te,2015,108.875
+Solar PV,CdTe,Te,2016,104.25
+Solar PV,CdTe,Te,2017,99.625
+Solar PV,CdTe,Te,2018,95.0
+Solar PV,CdTe,Te,2019,91.0
+Solar PV,CdTe,Te,2020,87.0
+Solar PV,CdTe,Te,2021,85.3
+Solar PV,CdTe,Te,2022,83.6
+Solar PV,CdTe,Te,2023,81.9
+Solar PV,CdTe,Te,2024,80.2
+Solar PV,CdTe,Te,2025,78.5
+Solar PV,CdTe,Te,2026,76.8
+Solar PV,CdTe,Te,2027,75.1
+Solar PV,CdTe,Te,2028,73.4
+Solar PV,CdTe,Te,2029,71.7
+Solar PV,CdTe,Te,2030,70.0
+Solar PV,CdTe,Te,2031,68.0
+Solar PV,CdTe,Te,2032,66.0
+Solar PV,CdTe,Te,2033,64.0
+Solar PV,CdTe,Te,2034,62.0
+Solar PV,CdTe,Te,2035,60.0
+Solar PV,CdTe,Te,2036,58.0
+Solar PV,CdTe,Te,2037,56.0
+Solar PV,CdTe,Te,2038,54.0
+Solar PV,CdTe,Te,2039,52.0
+Solar PV,CdTe,Te,2040,50.0
+Solar PV,CdTe,Te,2041,49.0
+Solar PV,CdTe,Te,2042,48.0
+Solar PV,CdTe,Te,2043,47.0
+Solar PV,CdTe,Te,2044,46.0
+Solar PV,CdTe,Te,2045,45.0
+Solar PV,CdTe,Te,2046,44.0
+Solar PV,CdTe,Te,2047,43.0
+Solar PV,CdTe,Te,2048,42.0
+Solar PV,CdTe,Te,2049,41.0
+Solar PV,CdTe,Te,2050,40.0
+Solar PV,CIGS,Cu,2000,25.3
+Solar PV,CIGS,Cu,2001,25.3
+Solar PV,CIGS,Cu,2002,25.3
+Solar PV,CIGS,Cu,2003,25.3
+Solar PV,CIGS,Cu,2004,25.3
+Solar PV,CIGS,Cu,2005,25.3
+Solar PV,CIGS,Cu,2006,25.3
+Solar PV,CIGS,Cu,2007,25.3
+Solar PV,CIGS,Cu,2008,25.3
+Solar PV,CIGS,Cu,2009,25.3
+Solar PV,CIGS,Cu,2010,25.3
+Solar PV,CIGS,Cu,2011,25.1375
+Solar PV,CIGS,Cu,2012,24.975
+Solar PV,CIGS,Cu,2013,24.8125
+Solar PV,CIGS,Cu,2014,24.65
+Solar PV,CIGS,Cu,2015,24.4875
+Solar PV,CIGS,Cu,2016,24.325
+Solar PV,CIGS,Cu,2017,24.1625
+Solar PV,CIGS,Cu,2018,24.0
+Solar PV,CIGS,Cu,2019,23.5
+Solar PV,CIGS,Cu,2020,23.0
+Solar PV,CIGS,Cu,2021,22.45
+Solar PV,CIGS,Cu,2022,21.9
+Solar PV,CIGS,Cu,2023,21.35
+Solar PV,CIGS,Cu,2024,20.8
+Solar PV,CIGS,Cu,2025,20.25
+Solar PV,CIGS,Cu,2026,19.7
+Solar PV,CIGS,Cu,2027,19.15
+Solar PV,CIGS,Cu,2028,18.6
+Solar PV,CIGS,Cu,2029,18.05
+Solar PV,CIGS,Cu,2030,17.5
+Solar PV,CIGS,Cu,2031,17.37
+Solar PV,CIGS,Cu,2032,17.24
+Solar PV,CIGS,Cu,2033,17.11
+Solar PV,CIGS,Cu,2034,16.98
+Solar PV,CIGS,Cu,2035,16.85
+Solar PV,CIGS,Cu,2036,16.72
+Solar PV,CIGS,Cu,2037,16.59
+Solar PV,CIGS,Cu,2038,16.46
+Solar PV,CIGS,Cu,2039,16.33
+Solar PV,CIGS,Cu,2040,16.2
+Solar PV,CIGS,Cu,2041,16.08
+Solar PV,CIGS,Cu,2042,15.959999999999999
+Solar PV,CIGS,Cu,2043,15.84
+Solar PV,CIGS,Cu,2044,15.719999999999999
+Solar PV,CIGS,Cu,2045,15.6
+Solar PV,CIGS,Cu,2046,15.48
+Solar PV,CIGS,Cu,2047,15.36
+Solar PV,CIGS,Cu,2048,15.24
+Solar PV,CIGS,Cu,2049,15.12
+Solar PV,CIGS,Cu,2050,15.0
+Solar PV,CIGS,In,2000,43.0
+Solar PV,CIGS,In,2001,43.0
+Solar PV,CIGS,In,2002,43.0
+Solar PV,CIGS,In,2003,43.0
+Solar PV,CIGS,In,2004,43.0
+Solar PV,CIGS,In,2005,43.0
+Solar PV,CIGS,In,2006,43.0
+Solar PV,CIGS,In,2007,43.0
+Solar PV,CIGS,In,2008,43.0
+Solar PV,CIGS,In,2009,43.0
+Solar PV,CIGS,In,2010,43.0
+Solar PV,CIGS,In,2011,41.0
+Solar PV,CIGS,In,2012,39.0
+Solar PV,CIGS,In,2013,37.0
+Solar PV,CIGS,In,2014,35.0
+Solar PV,CIGS,In,2015,33.0
+Solar PV,CIGS,In,2016,31.0
+Solar PV,CIGS,In,2017,29.0
+Solar PV,CIGS,In,2018,27.0
+Solar PV,CIGS,In,2019,24.5
+Solar PV,CIGS,In,2020,22.0
+Solar PV,CIGS,In,2021,21.5
+Solar PV,CIGS,In,2022,21.0
+Solar PV,CIGS,In,2023,20.5
+Solar PV,CIGS,In,2024,20.0
+Solar PV,CIGS,In,2025,19.5
+Solar PV,CIGS,In,2026,19.0
+Solar PV,CIGS,In,2027,18.5
+Solar PV,CIGS,In,2028,18.0
+Solar PV,CIGS,In,2029,17.5
+Solar PV,CIGS,In,2030,17.0
+Solar PV,CIGS,In,2031,16.5
+Solar PV,CIGS,In,2032,16.0
+Solar PV,CIGS,In,2033,15.5
+Solar PV,CIGS,In,2034,15.0
+Solar PV,CIGS,In,2035,14.5
+Solar PV,CIGS,In,2036,14.0
+Solar PV,CIGS,In,2037,13.5
+Solar PV,CIGS,In,2038,13.0
+Solar PV,CIGS,In,2039,12.5
+Solar PV,CIGS,In,2040,12.0
+Solar PV,CIGS,In,2041,11.8
+Solar PV,CIGS,In,2042,11.6
+Solar PV,CIGS,In,2043,11.4
+Solar PV,CIGS,In,2044,11.2
+Solar PV,CIGS,In,2045,11.0
+Solar PV,CIGS,In,2046,10.8
+Solar PV,CIGS,In,2047,10.6
+Solar PV,CIGS,In,2048,10.4
+Solar PV,CIGS,In,2049,10.2
+Solar PV,CIGS,In,2050,10.0
+Solar PV,CIGS,Ga,2000,11.0
+Solar PV,CIGS,Ga,2001,11.0
+Solar PV,CIGS,Ga,2002,11.0
+Solar PV,CIGS,Ga,2003,11.0
+Solar PV,CIGS,Ga,2004,11.0
+Solar PV,CIGS,Ga,2005,11.0
+Solar PV,CIGS,Ga,2006,11.0
+Solar PV,CIGS,Ga,2007,11.0
+Solar PV,CIGS,Ga,2008,11.0
+Solar PV,CIGS,Ga,2009,11.0
+Solar PV,CIGS,Ga,2010,11.0
+Solar PV,CIGS,Ga,2011,10.5
+Solar PV,CIGS,Ga,2012,10.0
+Solar PV,CIGS,Ga,2013,9.5
+Solar PV,CIGS,Ga,2014,9.0
+Solar PV,CIGS,Ga,2015,8.5
+Solar PV,CIGS,Ga,2016,8.0
+Solar PV,CIGS,Ga,2017,7.5
+Solar PV,CIGS,Ga,2018,7.0
+Solar PV,CIGS,Ga,2019,6.5
+Solar PV,CIGS,Ga,2020,6.0
+Solar PV,CIGS,Ga,2021,5.85
+Solar PV,CIGS,Ga,2022,5.7
+Solar PV,CIGS,Ga,2023,5.55
+Solar PV,CIGS,Ga,2024,5.4
+Solar PV,CIGS,Ga,2025,5.25
+Solar PV,CIGS,Ga,2026,5.1
+Solar PV,CIGS,Ga,2027,4.95
+Solar PV,CIGS,Ga,2028,4.8
+Solar PV,CIGS,Ga,2029,4.65
+Solar PV,CIGS,Ga,2030,4.5
+Solar PV,CIGS,Ga,2031,4.35
+Solar PV,CIGS,Ga,2032,4.2
+Solar PV,CIGS,Ga,2033,4.05
+Solar PV,CIGS,Ga,2034,3.9
+Solar PV,CIGS,Ga,2035,3.75
+Solar PV,CIGS,Ga,2036,3.6
+Solar PV,CIGS,Ga,2037,3.45
+Solar PV,CIGS,Ga,2038,3.3
+Solar PV,CIGS,Ga,2039,3.1500000000000004
+Solar PV,CIGS,Ga,2040,3.0
+Solar PV,CIGS,Ga,2041,2.95
+Solar PV,CIGS,Ga,2042,2.9
+Solar PV,CIGS,Ga,2043,2.85
+Solar PV,CIGS,Ga,2044,2.8
+Solar PV,CIGS,Ga,2045,2.75
+Solar PV,CIGS,Ga,2046,2.7
+Solar PV,CIGS,Ga,2047,2.65
+Solar PV,CIGS,Ga,2048,2.6
+Solar PV,CIGS,Ga,2049,2.55
+Solar PV,CIGS,Ga,2050,2.5
+Solar PV,CIGS,Se,2000,107.0
+Solar PV,CIGS,Se,2001,107.0
+Solar PV,CIGS,Se,2002,107.0
+Solar PV,CIGS,Se,2003,107.0
+Solar PV,CIGS,Se,2004,107.0
+Solar PV,CIGS,Se,2005,107.0
+Solar PV,CIGS,Se,2006,107.0
+Solar PV,CIGS,Se,2007,107.0
+Solar PV,CIGS,Se,2008,107.0
+Solar PV,CIGS,Se,2009,107.0
+Solar PV,CIGS,Se,2010,107.0
+Solar PV,CIGS,Se,2011,101.125
+Solar PV,CIGS,Se,2012,95.25
+Solar PV,CIGS,Se,2013,89.375
+Solar PV,CIGS,Se,2014,83.5
+Solar PV,CIGS,Se,2015,77.625
+Solar PV,CIGS,Se,2016,71.75
+Solar PV,CIGS,Se,2017,65.875
+Solar PV,CIGS,Se,2018,60.0
+Solar PV,CIGS,Se,2019,55.5
+Solar PV,CIGS,Se,2020,51.0
+Solar PV,CIGS,Se,2021,49.9
+Solar PV,CIGS,Se,2022,48.8
+Solar PV,CIGS,Se,2023,47.7
+Solar PV,CIGS,Se,2024,46.6
+Solar PV,CIGS,Se,2025,45.5
+Solar PV,CIGS,Se,2026,44.4
+Solar PV,CIGS,Se,2027,43.3
+Solar PV,CIGS,Se,2028,42.2
+Solar PV,CIGS,Se,2029,41.1
+Solar PV,CIGS,Se,2030,40.0
+Solar PV,CIGS,Se,2031,38.5
+Solar PV,CIGS,Se,2032,37.0
+Solar PV,CIGS,Se,2033,35.5
+Solar PV,CIGS,Se,2034,34.0
+Solar PV,CIGS,Se,2035,32.5
+Solar PV,CIGS,Se,2036,31.0
+Solar PV,CIGS,Se,2037,29.5
+Solar PV,CIGS,Se,2038,28.0
+Solar PV,CIGS,Se,2039,26.5
+Solar PV,CIGS,Se,2040,25.0
+Solar PV,CIGS,Se,2041,24.5
+Solar PV,CIGS,Se,2042,24.0
+Solar PV,CIGS,Se,2043,23.5
+Solar PV,CIGS,Se,2044,23.0
+Solar PV,CIGS,Se,2045,22.5
+Solar PV,CIGS,Se,2046,22.0
+Solar PV,CIGS,Se,2047,21.5
+Solar PV,CIGS,Se,2048,21.0
+Solar PV,CIGS,Se,2049,20.5
+Solar PV,CIGS,Se,2050,20.0
+Solar PV,a-Si,Si,2000,163.0
+Solar PV,a-Si,Si,2001,163.0
+Solar PV,a-Si,Si,2002,163.0
+Solar PV,a-Si,Si,2003,163.0
+Solar PV,a-Si,Si,2004,163.0
+Solar PV,a-Si,Si,2005,163.0
+Solar PV,a-Si,Si,2006,163.0
+Solar PV,a-Si,Si,2007,163.0
+Solar PV,a-Si,Si,2008,163.0
+Solar PV,a-Si,Si,2009,163.0
+Solar PV,a-Si,Si,2010,163.0
+Solar PV,a-Si,Si,2011,161.375
+Solar PV,a-Si,Si,2012,159.75
+Solar PV,a-Si,Si,2013,158.125
+Solar PV,a-Si,Si,2014,156.5
+Solar PV,a-Si,Si,2015,154.875
+Solar PV,a-Si,Si,2016,153.25
+Solar PV,a-Si,Si,2017,151.625
+Solar PV,a-Si,Si,2018,150.0
+Solar PV,a-Si,Si,2019,147.5
+Solar PV,a-Si,Si,2020,145.0
+Solar PV,a-Si,Si,2021,143.5
+Solar PV,a-Si,Si,2022,142.0
+Solar PV,a-Si,Si,2023,140.5
+Solar PV,a-Si,Si,2024,139.0
+Solar PV,a-Si,Si,2025,137.5
+Solar PV,a-Si,Si,2026,136.0
+Solar PV,a-Si,Si,2027,134.5
+Solar PV,a-Si,Si,2028,133.0
+Solar PV,a-Si,Si,2029,131.5
+Solar PV,a-Si,Si,2030,130.0
+Solar PV,a-Si,Si,2031,129.0
+Solar PV,a-Si,Si,2032,128.0
+Solar PV,a-Si,Si,2033,127.0
+Solar PV,a-Si,Si,2034,126.0
+Solar PV,a-Si,Si,2035,125.0
+Solar PV,a-Si,Si,2036,124.0
+Solar PV,a-Si,Si,2037,123.0
+Solar PV,a-Si,Si,2038,122.0
+Solar PV,a-Si,Si,2039,121.0
+Solar PV,a-Si,Si,2040,120.0
+Solar PV,a-Si,Si,2041,119.0
+Solar PV,a-Si,Si,2042,118.0
+Solar PV,a-Si,Si,2043,117.0
+Solar PV,a-Si,Si,2044,116.0
+Solar PV,a-Si,Si,2045,115.0
+Solar PV,a-Si,Si,2046,114.0
+Solar PV,a-Si,Si,2047,113.0
+Solar PV,a-Si,Si,2048,112.0
+Solar PV,a-Si,Si,2049,111.0
+Solar PV,a-Si,Si,2050,110.0
+Solar PV,a-Si,Ge,2000,73.0
+Solar PV,a-Si,Ge,2001,73.0
+Solar PV,a-Si,Ge,2002,73.0
+Solar PV,a-Si,Ge,2003,73.0
+Solar PV,a-Si,Ge,2004,73.0
+Solar PV,a-Si,Ge,2005,73.0
+Solar PV,a-Si,Ge,2006,73.0
+Solar PV,a-Si,Ge,2007,73.0
+Solar PV,a-Si,Ge,2008,73.0
+Solar PV,a-Si,Ge,2009,73.0
+Solar PV,a-Si,Ge,2010,73.0
+Solar PV,a-Si,Ge,2011,69.875
+Solar PV,a-Si,Ge,2012,66.75
+Solar PV,a-Si,Ge,2013,63.625
+Solar PV,a-Si,Ge,2014,60.5
+Solar PV,a-Si,Ge,2015,57.375
+Solar PV,a-Si,Ge,2016,54.25
+Solar PV,a-Si,Ge,2017,51.125
+Solar PV,a-Si,Ge,2018,48.0
+Solar PV,a-Si,Ge,2019,48.0
+Solar PV,a-Si,Ge,2020,48.0
+Solar PV,a-Si,Ge,2021,46.4
+Solar PV,a-Si,Ge,2022,44.8
+Solar PV,a-Si,Ge,2023,43.2
+Solar PV,a-Si,Ge,2024,41.6
+Solar PV,a-Si,Ge,2025,40.0
+Solar PV,a-Si,Ge,2026,38.4
+Solar PV,a-Si,Ge,2027,36.8
+Solar PV,a-Si,Ge,2028,35.2
+Solar PV,a-Si,Ge,2029,33.6
+Solar PV,a-Si,Ge,2030,32.0
+Solar PV,a-Si,Ge,2031,31.2
+Solar PV,a-Si,Ge,2032,30.4
+Solar PV,a-Si,Ge,2033,29.6
+Solar PV,a-Si,Ge,2034,28.8
+Solar PV,a-Si,Ge,2035,28.0
+Solar PV,a-Si,Ge,2036,27.2
+Solar PV,a-Si,Ge,2037,26.4
+Solar PV,a-Si,Ge,2038,25.6
+Solar PV,a-Si,Ge,2039,24.8
+Solar PV,a-Si,Ge,2040,24.0
+Solar PV,a-Si,Ge,2041,23.6
+Solar PV,a-Si,Ge,2042,23.2
+Solar PV,a-Si,Ge,2043,22.8
+Solar PV,a-Si,Ge,2044,22.4
+Solar PV,a-Si,Ge,2045,22.0
+Solar PV,a-Si,Ge,2046,21.6
+Solar PV,a-Si,Ge,2047,21.2
+Solar PV,a-Si,Ge,2048,20.8
+Solar PV,a-Si,Ge,2049,20.4
+Solar PV,a-Si,Ge,2050,20.0
+Wind,DD-EESG,Concrete,2000,369000.0
+Wind,DD-EESG,Concrete,2001,369000.0
+Wind,DD-EESG,Concrete,2002,369000.0
+Wind,DD-EESG,Concrete,2003,369000.0
+Wind,DD-EESG,Concrete,2004,369000.0
+Wind,DD-EESG,Concrete,2005,369000.0
+Wind,DD-EESG,Concrete,2006,369000.0
+Wind,DD-EESG,Concrete,2007,369000.0
+Wind,DD-EESG,Concrete,2008,369000.0
+Wind,DD-EESG,Concrete,2009,369000.0
+Wind,DD-EESG,Concrete,2010,369000.0
+Wind,DD-EESG,Concrete,2011,369000.0
+Wind,DD-EESG,Concrete,2012,369000.0
+Wind,DD-EESG,Concrete,2013,369000.0
+Wind,DD-EESG,Concrete,2014,369000.0
+Wind,DD-EESG,Concrete,2015,369000.0
+Wind,DD-EESG,Concrete,2016,369000.0
+Wind,DD-EESG,Concrete,2017,369000.0
+Wind,DD-EESG,Concrete,2018,369000.0
+Wind,DD-EESG,Concrete,2019,369000.0
+Wind,DD-EESG,Concrete,2020,369000.0
+Wind,DD-EESG,Concrete,2021,369000.0
+Wind,DD-EESG,Concrete,2022,369000.0
+Wind,DD-EESG,Concrete,2023,369000.0
+Wind,DD-EESG,Concrete,2024,369000.0
+Wind,DD-EESG,Concrete,2025,369000.0
+Wind,DD-EESG,Concrete,2026,369000.0
+Wind,DD-EESG,Concrete,2027,369000.0
+Wind,DD-EESG,Concrete,2028,369000.0
+Wind,DD-EESG,Concrete,2029,369000.0
+Wind,DD-EESG,Concrete,2030,369000.0
+Wind,DD-EESG,Concrete,2031,369000.0
+Wind,DD-EESG,Concrete,2032,369000.0
+Wind,DD-EESG,Concrete,2033,369000.0
+Wind,DD-EESG,Concrete,2034,369000.0
+Wind,DD-EESG,Concrete,2035,369000.0
+Wind,DD-EESG,Concrete,2036,369000.0
+Wind,DD-EESG,Concrete,2037,369000.0
+Wind,DD-EESG,Concrete,2038,369000.0
+Wind,DD-EESG,Concrete,2039,369000.0
+Wind,DD-EESG,Concrete,2040,369000.0
+Wind,DD-EESG,Concrete,2041,369000.0
+Wind,DD-EESG,Concrete,2042,369000.0
+Wind,DD-EESG,Concrete,2043,369000.0
+Wind,DD-EESG,Concrete,2044,369000.0
+Wind,DD-EESG,Concrete,2045,369000.0
+Wind,DD-EESG,Concrete,2046,369000.0
+Wind,DD-EESG,Concrete,2047,369000.0
+Wind,DD-EESG,Concrete,2048,369000.0
+Wind,DD-EESG,Concrete,2049,369000.0
+Wind,DD-EESG,Concrete,2050,369000.0
+Wind,DD-EESG,Steel,2000,132000.0
+Wind,DD-EESG,Steel,2001,132000.0
+Wind,DD-EESG,Steel,2002,132000.0
+Wind,DD-EESG,Steel,2003,132000.0
+Wind,DD-EESG,Steel,2004,132000.0
+Wind,DD-EESG,Steel,2005,132000.0
+Wind,DD-EESG,Steel,2006,132000.0
+Wind,DD-EESG,Steel,2007,132000.0
+Wind,DD-EESG,Steel,2008,132000.0
+Wind,DD-EESG,Steel,2009,132000.0
+Wind,DD-EESG,Steel,2010,132000.0
+Wind,DD-EESG,Steel,2011,132000.0
+Wind,DD-EESG,Steel,2012,132000.0
+Wind,DD-EESG,Steel,2013,132000.0
+Wind,DD-EESG,Steel,2014,132000.0
+Wind,DD-EESG,Steel,2015,132000.0
+Wind,DD-EESG,Steel,2016,132000.0
+Wind,DD-EESG,Steel,2017,132000.0
+Wind,DD-EESG,Steel,2018,132000.0
+Wind,DD-EESG,Steel,2019,132000.0
+Wind,DD-EESG,Steel,2020,132000.0
+Wind,DD-EESG,Steel,2021,132000.0
+Wind,DD-EESG,Steel,2022,132000.0
+Wind,DD-EESG,Steel,2023,132000.0
+Wind,DD-EESG,Steel,2024,132000.0
+Wind,DD-EESG,Steel,2025,132000.0
+Wind,DD-EESG,Steel,2026,132000.0
+Wind,DD-EESG,Steel,2027,132000.0
+Wind,DD-EESG,Steel,2028,132000.0
+Wind,DD-EESG,Steel,2029,132000.0
+Wind,DD-EESG,Steel,2030,132000.0
+Wind,DD-EESG,Steel,2031,132000.0
+Wind,DD-EESG,Steel,2032,132000.0
+Wind,DD-EESG,Steel,2033,132000.0
+Wind,DD-EESG,Steel,2034,132000.0
+Wind,DD-EESG,Steel,2035,132000.0
+Wind,DD-EESG,Steel,2036,132000.0
+Wind,DD-EESG,Steel,2037,132000.0
+Wind,DD-EESG,Steel,2038,132000.0
+Wind,DD-EESG,Steel,2039,132000.0
+Wind,DD-EESG,Steel,2040,132000.0
+Wind,DD-EESG,Steel,2041,132000.0
+Wind,DD-EESG,Steel,2042,132000.0
+Wind,DD-EESG,Steel,2043,132000.0
+Wind,DD-EESG,Steel,2044,132000.0
+Wind,DD-EESG,Steel,2045,132000.0
+Wind,DD-EESG,Steel,2046,132000.0
+Wind,DD-EESG,Steel,2047,132000.0
+Wind,DD-EESG,Steel,2048,132000.0
+Wind,DD-EESG,Steel,2049,132000.0
+Wind,DD-EESG,Steel,2050,132000.0
+Wind,DD-EESG,Polymers,2000,4600.0
+Wind,DD-EESG,Polymers,2001,4600.0
+Wind,DD-EESG,Polymers,2002,4600.0
+Wind,DD-EESG,Polymers,2003,4600.0
+Wind,DD-EESG,Polymers,2004,4600.0
+Wind,DD-EESG,Polymers,2005,4600.0
+Wind,DD-EESG,Polymers,2006,4600.0
+Wind,DD-EESG,Polymers,2007,4600.0
+Wind,DD-EESG,Polymers,2008,4600.0
+Wind,DD-EESG,Polymers,2009,4600.0
+Wind,DD-EESG,Polymers,2010,4600.0
+Wind,DD-EESG,Polymers,2011,4600.0
+Wind,DD-EESG,Polymers,2012,4600.0
+Wind,DD-EESG,Polymers,2013,4600.0
+Wind,DD-EESG,Polymers,2014,4600.0
+Wind,DD-EESG,Polymers,2015,4600.0
+Wind,DD-EESG,Polymers,2016,4600.0
+Wind,DD-EESG,Polymers,2017,4600.0
+Wind,DD-EESG,Polymers,2018,4600.0
+Wind,DD-EESG,Polymers,2019,4600.0
+Wind,DD-EESG,Polymers,2020,4600.0
+Wind,DD-EESG,Polymers,2021,4600.0
+Wind,DD-EESG,Polymers,2022,4600.0
+Wind,DD-EESG,Polymers,2023,4600.0
+Wind,DD-EESG,Polymers,2024,4600.0
+Wind,DD-EESG,Polymers,2025,4600.0
+Wind,DD-EESG,Polymers,2026,4600.0
+Wind,DD-EESG,Polymers,2027,4600.0
+Wind,DD-EESG,Polymers,2028,4600.0
+Wind,DD-EESG,Polymers,2029,4600.0
+Wind,DD-EESG,Polymers,2030,4600.0
+Wind,DD-EESG,Polymers,2031,4600.0
+Wind,DD-EESG,Polymers,2032,4600.0
+Wind,DD-EESG,Polymers,2033,4600.0
+Wind,DD-EESG,Polymers,2034,4600.0
+Wind,DD-EESG,Polymers,2035,4600.0
+Wind,DD-EESG,Polymers,2036,4600.0
+Wind,DD-EESG,Polymers,2037,4600.0
+Wind,DD-EESG,Polymers,2038,4600.0
+Wind,DD-EESG,Polymers,2039,4600.0
+Wind,DD-EESG,Polymers,2040,4600.0
+Wind,DD-EESG,Polymers,2041,4600.0
+Wind,DD-EESG,Polymers,2042,4600.0
+Wind,DD-EESG,Polymers,2043,4600.0
+Wind,DD-EESG,Polymers,2044,4600.0
+Wind,DD-EESG,Polymers,2045,4600.0
+Wind,DD-EESG,Polymers,2046,4600.0
+Wind,DD-EESG,Polymers,2047,4600.0
+Wind,DD-EESG,Polymers,2048,4600.0
+Wind,DD-EESG,Polymers,2049,4600.0
+Wind,DD-EESG,Polymers,2050,4600.0
+Wind,DD-EESG,Glass/carbon composites,2000,8100.0
+Wind,DD-EESG,Glass/carbon composites,2001,8100.0
+Wind,DD-EESG,Glass/carbon composites,2002,8100.0
+Wind,DD-EESG,Glass/carbon composites,2003,8100.0
+Wind,DD-EESG,Glass/carbon composites,2004,8100.0
+Wind,DD-EESG,Glass/carbon composites,2005,8100.0
+Wind,DD-EESG,Glass/carbon composites,2006,8100.0
+Wind,DD-EESG,Glass/carbon composites,2007,8100.0
+Wind,DD-EESG,Glass/carbon composites,2008,8100.0
+Wind,DD-EESG,Glass/carbon composites,2009,8100.0
+Wind,DD-EESG,Glass/carbon composites,2010,8100.0
+Wind,DD-EESG,Glass/carbon composites,2011,8100.0
+Wind,DD-EESG,Glass/carbon composites,2012,8100.0
+Wind,DD-EESG,Glass/carbon composites,2013,8100.0
+Wind,DD-EESG,Glass/carbon composites,2014,8100.0
+Wind,DD-EESG,Glass/carbon composites,2015,8100.0
+Wind,DD-EESG,Glass/carbon composites,2016,8100.0
+Wind,DD-EESG,Glass/carbon composites,2017,8100.0
+Wind,DD-EESG,Glass/carbon composites,2018,8100.0
+Wind,DD-EESG,Glass/carbon composites,2019,8100.0
+Wind,DD-EESG,Glass/carbon composites,2020,8100.0
+Wind,DD-EESG,Glass/carbon composites,2021,8100.0
+Wind,DD-EESG,Glass/carbon composites,2022,8100.0
+Wind,DD-EESG,Glass/carbon composites,2023,8100.0
+Wind,DD-EESG,Glass/carbon composites,2024,8100.0
+Wind,DD-EESG,Glass/carbon composites,2025,8100.0
+Wind,DD-EESG,Glass/carbon composites,2026,8100.0
+Wind,DD-EESG,Glass/carbon composites,2027,8100.0
+Wind,DD-EESG,Glass/carbon composites,2028,8100.0
+Wind,DD-EESG,Glass/carbon composites,2029,8100.0
+Wind,DD-EESG,Glass/carbon composites,2030,8100.0
+Wind,DD-EESG,Glass/carbon composites,2031,8100.0
+Wind,DD-EESG,Glass/carbon composites,2032,8100.0
+Wind,DD-EESG,Glass/carbon composites,2033,8100.0
+Wind,DD-EESG,Glass/carbon composites,2034,8100.0
+Wind,DD-EESG,Glass/carbon composites,2035,8100.0
+Wind,DD-EESG,Glass/carbon composites,2036,8100.0
+Wind,DD-EESG,Glass/carbon composites,2037,8100.0
+Wind,DD-EESG,Glass/carbon composites,2038,8100.0
+Wind,DD-EESG,Glass/carbon composites,2039,8100.0
+Wind,DD-EESG,Glass/carbon composites,2040,8100.0
+Wind,DD-EESG,Glass/carbon composites,2041,8100.0
+Wind,DD-EESG,Glass/carbon composites,2042,8100.0
+Wind,DD-EESG,Glass/carbon composites,2043,8100.0
+Wind,DD-EESG,Glass/carbon composites,2044,8100.0
+Wind,DD-EESG,Glass/carbon composites,2045,8100.0
+Wind,DD-EESG,Glass/carbon composites,2046,8100.0
+Wind,DD-EESG,Glass/carbon composites,2047,8100.0
+Wind,DD-EESG,Glass/carbon composites,2048,8100.0
+Wind,DD-EESG,Glass/carbon composites,2049,8100.0
+Wind,DD-EESG,Glass/carbon composites,2050,8100.0
+Wind,DD-EESG,Al,2000,700.0
+Wind,DD-EESG,Al,2001,700.0
+Wind,DD-EESG,Al,2002,700.0
+Wind,DD-EESG,Al,2003,700.0
+Wind,DD-EESG,Al,2004,700.0
+Wind,DD-EESG,Al,2005,700.0
+Wind,DD-EESG,Al,2006,700.0
+Wind,DD-EESG,Al,2007,700.0
+Wind,DD-EESG,Al,2008,700.0
+Wind,DD-EESG,Al,2009,700.0
+Wind,DD-EESG,Al,2010,700.0
+Wind,DD-EESG,Al,2011,700.0
+Wind,DD-EESG,Al,2012,700.0
+Wind,DD-EESG,Al,2013,700.0
+Wind,DD-EESG,Al,2014,700.0
+Wind,DD-EESG,Al,2015,700.0
+Wind,DD-EESG,Al,2016,700.0
+Wind,DD-EESG,Al,2017,700.0
+Wind,DD-EESG,Al,2018,700.0
+Wind,DD-EESG,Al,2019,700.0
+Wind,DD-EESG,Al,2020,700.0
+Wind,DD-EESG,Al,2021,700.0
+Wind,DD-EESG,Al,2022,700.0
+Wind,DD-EESG,Al,2023,700.0
+Wind,DD-EESG,Al,2024,700.0
+Wind,DD-EESG,Al,2025,700.0
+Wind,DD-EESG,Al,2026,700.0
+Wind,DD-EESG,Al,2027,700.0
+Wind,DD-EESG,Al,2028,700.0
+Wind,DD-EESG,Al,2029,700.0
+Wind,DD-EESG,Al,2030,700.0
+Wind,DD-EESG,Al,2031,700.0
+Wind,DD-EESG,Al,2032,700.0
+Wind,DD-EESG,Al,2033,700.0
+Wind,DD-EESG,Al,2034,700.0
+Wind,DD-EESG,Al,2035,700.0
+Wind,DD-EESG,Al,2036,700.0
+Wind,DD-EESG,Al,2037,700.0
+Wind,DD-EESG,Al,2038,700.0
+Wind,DD-EESG,Al,2039,700.0
+Wind,DD-EESG,Al,2040,700.0
+Wind,DD-EESG,Al,2041,700.0
+Wind,DD-EESG,Al,2042,700.0
+Wind,DD-EESG,Al,2043,700.0
+Wind,DD-EESG,Al,2044,700.0
+Wind,DD-EESG,Al,2045,700.0
+Wind,DD-EESG,Al,2046,700.0
+Wind,DD-EESG,Al,2047,700.0
+Wind,DD-EESG,Al,2048,700.0
+Wind,DD-EESG,Al,2049,700.0
+Wind,DD-EESG,Al,2050,700.0
+Wind,DD-EESG,B,2000,0.0
+Wind,DD-EESG,B,2001,0.0
+Wind,DD-EESG,B,2002,0.0
+Wind,DD-EESG,B,2003,0.0
+Wind,DD-EESG,B,2004,0.0
+Wind,DD-EESG,B,2005,0.0
+Wind,DD-EESG,B,2006,0.0
+Wind,DD-EESG,B,2007,0.0
+Wind,DD-EESG,B,2008,0.0
+Wind,DD-EESG,B,2009,0.0
+Wind,DD-EESG,B,2010,0.0
+Wind,DD-EESG,B,2011,0.0
+Wind,DD-EESG,B,2012,0.0
+Wind,DD-EESG,B,2013,0.0
+Wind,DD-EESG,B,2014,0.0
+Wind,DD-EESG,B,2015,0.0
+Wind,DD-EESG,B,2016,0.0
+Wind,DD-EESG,B,2017,0.0
+Wind,DD-EESG,B,2018,0.0
+Wind,DD-EESG,B,2019,0.0
+Wind,DD-EESG,B,2020,0.0
+Wind,DD-EESG,B,2021,0.0
+Wind,DD-EESG,B,2022,0.0
+Wind,DD-EESG,B,2023,0.0
+Wind,DD-EESG,B,2024,0.0
+Wind,DD-EESG,B,2025,0.0
+Wind,DD-EESG,B,2026,0.0
+Wind,DD-EESG,B,2027,0.0
+Wind,DD-EESG,B,2028,0.0
+Wind,DD-EESG,B,2029,0.0
+Wind,DD-EESG,B,2030,0.0
+Wind,DD-EESG,B,2031,0.0
+Wind,DD-EESG,B,2032,0.0
+Wind,DD-EESG,B,2033,0.0
+Wind,DD-EESG,B,2034,0.0
+Wind,DD-EESG,B,2035,0.0
+Wind,DD-EESG,B,2036,0.0
+Wind,DD-EESG,B,2037,0.0
+Wind,DD-EESG,B,2038,0.0
+Wind,DD-EESG,B,2039,0.0
+Wind,DD-EESG,B,2040,0.0
+Wind,DD-EESG,B,2041,0.0
+Wind,DD-EESG,B,2042,0.0
+Wind,DD-EESG,B,2043,0.0
+Wind,DD-EESG,B,2044,0.0
+Wind,DD-EESG,B,2045,0.0
+Wind,DD-EESG,B,2046,0.0
+Wind,DD-EESG,B,2047,0.0
+Wind,DD-EESG,B,2048,0.0
+Wind,DD-EESG,B,2049,0.0
+Wind,DD-EESG,B,2050,0.0
+Wind,DD-EESG,Cr,2000,525.0
+Wind,DD-EESG,Cr,2001,525.0
+Wind,DD-EESG,Cr,2002,525.0
+Wind,DD-EESG,Cr,2003,525.0
+Wind,DD-EESG,Cr,2004,525.0
+Wind,DD-EESG,Cr,2005,525.0
+Wind,DD-EESG,Cr,2006,525.0
+Wind,DD-EESG,Cr,2007,525.0
+Wind,DD-EESG,Cr,2008,525.0
+Wind,DD-EESG,Cr,2009,525.0
+Wind,DD-EESG,Cr,2010,525.0
+Wind,DD-EESG,Cr,2011,525.0
+Wind,DD-EESG,Cr,2012,525.0
+Wind,DD-EESG,Cr,2013,525.0
+Wind,DD-EESG,Cr,2014,525.0
+Wind,DD-EESG,Cr,2015,525.0
+Wind,DD-EESG,Cr,2016,525.0
+Wind,DD-EESG,Cr,2017,525.0
+Wind,DD-EESG,Cr,2018,525.0
+Wind,DD-EESG,Cr,2019,525.0
+Wind,DD-EESG,Cr,2020,525.0
+Wind,DD-EESG,Cr,2021,525.0
+Wind,DD-EESG,Cr,2022,525.0
+Wind,DD-EESG,Cr,2023,525.0
+Wind,DD-EESG,Cr,2024,525.0
+Wind,DD-EESG,Cr,2025,525.0
+Wind,DD-EESG,Cr,2026,525.0
+Wind,DD-EESG,Cr,2027,525.0
+Wind,DD-EESG,Cr,2028,525.0
+Wind,DD-EESG,Cr,2029,525.0
+Wind,DD-EESG,Cr,2030,525.0
+Wind,DD-EESG,Cr,2031,525.0
+Wind,DD-EESG,Cr,2032,525.0
+Wind,DD-EESG,Cr,2033,525.0
+Wind,DD-EESG,Cr,2034,525.0
+Wind,DD-EESG,Cr,2035,525.0
+Wind,DD-EESG,Cr,2036,525.0
+Wind,DD-EESG,Cr,2037,525.0
+Wind,DD-EESG,Cr,2038,525.0
+Wind,DD-EESG,Cr,2039,525.0
+Wind,DD-EESG,Cr,2040,525.0
+Wind,DD-EESG,Cr,2041,525.0
+Wind,DD-EESG,Cr,2042,525.0
+Wind,DD-EESG,Cr,2043,525.0
+Wind,DD-EESG,Cr,2044,525.0
+Wind,DD-EESG,Cr,2045,525.0
+Wind,DD-EESG,Cr,2046,525.0
+Wind,DD-EESG,Cr,2047,525.0
+Wind,DD-EESG,Cr,2048,525.0
+Wind,DD-EESG,Cr,2049,525.0
+Wind,DD-EESG,Cr,2050,525.0
+Wind,DD-EESG,Cu,2000,5000.0
+Wind,DD-EESG,Cu,2001,5000.0
+Wind,DD-EESG,Cu,2002,5000.0
+Wind,DD-EESG,Cu,2003,5000.0
+Wind,DD-EESG,Cu,2004,5000.0
+Wind,DD-EESG,Cu,2005,5000.0
+Wind,DD-EESG,Cu,2006,5000.0
+Wind,DD-EESG,Cu,2007,5000.0
+Wind,DD-EESG,Cu,2008,5000.0
+Wind,DD-EESG,Cu,2009,5000.0
+Wind,DD-EESG,Cu,2010,5000.0
+Wind,DD-EESG,Cu,2011,5000.0
+Wind,DD-EESG,Cu,2012,5000.0
+Wind,DD-EESG,Cu,2013,5000.0
+Wind,DD-EESG,Cu,2014,5000.0
+Wind,DD-EESG,Cu,2015,5000.0
+Wind,DD-EESG,Cu,2016,5000.0
+Wind,DD-EESG,Cu,2017,5000.0
+Wind,DD-EESG,Cu,2018,5000.0
+Wind,DD-EESG,Cu,2019,5000.0
+Wind,DD-EESG,Cu,2020,5000.0
+Wind,DD-EESG,Cu,2021,5000.0
+Wind,DD-EESG,Cu,2022,5000.0
+Wind,DD-EESG,Cu,2023,5000.0
+Wind,DD-EESG,Cu,2024,5000.0
+Wind,DD-EESG,Cu,2025,5000.0
+Wind,DD-EESG,Cu,2026,5000.0
+Wind,DD-EESG,Cu,2027,5000.0
+Wind,DD-EESG,Cu,2028,5000.0
+Wind,DD-EESG,Cu,2029,5000.0
+Wind,DD-EESG,Cu,2030,5000.0
+Wind,DD-EESG,Cu,2031,5000.0
+Wind,DD-EESG,Cu,2032,5000.0
+Wind,DD-EESG,Cu,2033,5000.0
+Wind,DD-EESG,Cu,2034,5000.0
+Wind,DD-EESG,Cu,2035,5000.0
+Wind,DD-EESG,Cu,2036,5000.0
+Wind,DD-EESG,Cu,2037,5000.0
+Wind,DD-EESG,Cu,2038,5000.0
+Wind,DD-EESG,Cu,2039,5000.0
+Wind,DD-EESG,Cu,2040,5000.0
+Wind,DD-EESG,Cu,2041,5000.0
+Wind,DD-EESG,Cu,2042,5000.0
+Wind,DD-EESG,Cu,2043,5000.0
+Wind,DD-EESG,Cu,2044,5000.0
+Wind,DD-EESG,Cu,2045,5000.0
+Wind,DD-EESG,Cu,2046,5000.0
+Wind,DD-EESG,Cu,2047,5000.0
+Wind,DD-EESG,Cu,2048,5000.0
+Wind,DD-EESG,Cu,2049,5000.0
+Wind,DD-EESG,Cu,2050,5000.0
+Wind,DD-EESG,Dy,2000,6.0
+Wind,DD-EESG,Dy,2001,6.0
+Wind,DD-EESG,Dy,2002,6.0
+Wind,DD-EESG,Dy,2003,6.0
+Wind,DD-EESG,Dy,2004,6.0
+Wind,DD-EESG,Dy,2005,6.0
+Wind,DD-EESG,Dy,2006,6.0
+Wind,DD-EESG,Dy,2007,6.0
+Wind,DD-EESG,Dy,2008,6.0
+Wind,DD-EESG,Dy,2009,6.0
+Wind,DD-EESG,Dy,2010,6.0
+Wind,DD-EESG,Dy,2011,6.0
+Wind,DD-EESG,Dy,2012,6.0
+Wind,DD-EESG,Dy,2013,6.0
+Wind,DD-EESG,Dy,2014,6.0
+Wind,DD-EESG,Dy,2015,6.0
+Wind,DD-EESG,Dy,2016,6.0
+Wind,DD-EESG,Dy,2017,6.0
+Wind,DD-EESG,Dy,2018,6.0
+Wind,DD-EESG,Dy,2019,6.0
+Wind,DD-EESG,Dy,2020,6.0
+Wind,DD-EESG,Dy,2021,6.0
+Wind,DD-EESG,Dy,2022,6.0
+Wind,DD-EESG,Dy,2023,6.0
+Wind,DD-EESG,Dy,2024,6.0
+Wind,DD-EESG,Dy,2025,6.0
+Wind,DD-EESG,Dy,2026,6.0
+Wind,DD-EESG,Dy,2027,6.0
+Wind,DD-EESG,Dy,2028,6.0
+Wind,DD-EESG,Dy,2029,6.0
+Wind,DD-EESG,Dy,2030,6.0
+Wind,DD-EESG,Dy,2031,6.0
+Wind,DD-EESG,Dy,2032,6.0
+Wind,DD-EESG,Dy,2033,6.0
+Wind,DD-EESG,Dy,2034,6.0
+Wind,DD-EESG,Dy,2035,6.0
+Wind,DD-EESG,Dy,2036,6.0
+Wind,DD-EESG,Dy,2037,6.0
+Wind,DD-EESG,Dy,2038,6.0
+Wind,DD-EESG,Dy,2039,6.0
+Wind,DD-EESG,Dy,2040,6.0
+Wind,DD-EESG,Dy,2041,6.0
+Wind,DD-EESG,Dy,2042,6.0
+Wind,DD-EESG,Dy,2043,6.0
+Wind,DD-EESG,Dy,2044,6.0
+Wind,DD-EESG,Dy,2045,6.0
+Wind,DD-EESG,Dy,2046,6.0
+Wind,DD-EESG,Dy,2047,6.0
+Wind,DD-EESG,Dy,2048,6.0
+Wind,DD-EESG,Dy,2049,6.0
+Wind,DD-EESG,Dy,2050,6.0
+Wind,DD-EESG,Fe,2000,20100.0
+Wind,DD-EESG,Fe,2001,20100.0
+Wind,DD-EESG,Fe,2002,20100.0
+Wind,DD-EESG,Fe,2003,20100.0
+Wind,DD-EESG,Fe,2004,20100.0
+Wind,DD-EESG,Fe,2005,20100.0
+Wind,DD-EESG,Fe,2006,20100.0
+Wind,DD-EESG,Fe,2007,20100.0
+Wind,DD-EESG,Fe,2008,20100.0
+Wind,DD-EESG,Fe,2009,20100.0
+Wind,DD-EESG,Fe,2010,20100.0
+Wind,DD-EESG,Fe,2011,20100.0
+Wind,DD-EESG,Fe,2012,20100.0
+Wind,DD-EESG,Fe,2013,20100.0
+Wind,DD-EESG,Fe,2014,20100.0
+Wind,DD-EESG,Fe,2015,20100.0
+Wind,DD-EESG,Fe,2016,20100.0
+Wind,DD-EESG,Fe,2017,20100.0
+Wind,DD-EESG,Fe,2018,20100.0
+Wind,DD-EESG,Fe,2019,20100.0
+Wind,DD-EESG,Fe,2020,20100.0
+Wind,DD-EESG,Fe,2021,20100.0
+Wind,DD-EESG,Fe,2022,20100.0
+Wind,DD-EESG,Fe,2023,20100.0
+Wind,DD-EESG,Fe,2024,20100.0
+Wind,DD-EESG,Fe,2025,20100.0
+Wind,DD-EESG,Fe,2026,20100.0
+Wind,DD-EESG,Fe,2027,20100.0
+Wind,DD-EESG,Fe,2028,20100.0
+Wind,DD-EESG,Fe,2029,20100.0
+Wind,DD-EESG,Fe,2030,20100.0
+Wind,DD-EESG,Fe,2031,20100.0
+Wind,DD-EESG,Fe,2032,20100.0
+Wind,DD-EESG,Fe,2033,20100.0
+Wind,DD-EESG,Fe,2034,20100.0
+Wind,DD-EESG,Fe,2035,20100.0
+Wind,DD-EESG,Fe,2036,20100.0
+Wind,DD-EESG,Fe,2037,20100.0
+Wind,DD-EESG,Fe,2038,20100.0
+Wind,DD-EESG,Fe,2039,20100.0
+Wind,DD-EESG,Fe,2040,20100.0
+Wind,DD-EESG,Fe,2041,20100.0
+Wind,DD-EESG,Fe,2042,20100.0
+Wind,DD-EESG,Fe,2043,20100.0
+Wind,DD-EESG,Fe,2044,20100.0
+Wind,DD-EESG,Fe,2045,20100.0
+Wind,DD-EESG,Fe,2046,20100.0
+Wind,DD-EESG,Fe,2047,20100.0
+Wind,DD-EESG,Fe,2048,20100.0
+Wind,DD-EESG,Fe,2049,20100.0
+Wind,DD-EESG,Fe,2050,20100.0
+Wind,DD-EESG,Mn,2000,790.0
+Wind,DD-EESG,Mn,2001,790.0
+Wind,DD-EESG,Mn,2002,790.0
+Wind,DD-EESG,Mn,2003,790.0
+Wind,DD-EESG,Mn,2004,790.0
+Wind,DD-EESG,Mn,2005,790.0
+Wind,DD-EESG,Mn,2006,790.0
+Wind,DD-EESG,Mn,2007,790.0
+Wind,DD-EESG,Mn,2008,790.0
+Wind,DD-EESG,Mn,2009,790.0
+Wind,DD-EESG,Mn,2010,790.0
+Wind,DD-EESG,Mn,2011,790.0
+Wind,DD-EESG,Mn,2012,790.0
+Wind,DD-EESG,Mn,2013,790.0
+Wind,DD-EESG,Mn,2014,790.0
+Wind,DD-EESG,Mn,2015,790.0
+Wind,DD-EESG,Mn,2016,790.0
+Wind,DD-EESG,Mn,2017,790.0
+Wind,DD-EESG,Mn,2018,790.0
+Wind,DD-EESG,Mn,2019,790.0
+Wind,DD-EESG,Mn,2020,790.0
+Wind,DD-EESG,Mn,2021,790.0
+Wind,DD-EESG,Mn,2022,790.0
+Wind,DD-EESG,Mn,2023,790.0
+Wind,DD-EESG,Mn,2024,790.0
+Wind,DD-EESG,Mn,2025,790.0
+Wind,DD-EESG,Mn,2026,790.0
+Wind,DD-EESG,Mn,2027,790.0
+Wind,DD-EESG,Mn,2028,790.0
+Wind,DD-EESG,Mn,2029,790.0
+Wind,DD-EESG,Mn,2030,790.0
+Wind,DD-EESG,Mn,2031,790.0
+Wind,DD-EESG,Mn,2032,790.0
+Wind,DD-EESG,Mn,2033,790.0
+Wind,DD-EESG,Mn,2034,790.0
+Wind,DD-EESG,Mn,2035,790.0
+Wind,DD-EESG,Mn,2036,790.0
+Wind,DD-EESG,Mn,2037,790.0
+Wind,DD-EESG,Mn,2038,790.0
+Wind,DD-EESG,Mn,2039,790.0
+Wind,DD-EESG,Mn,2040,790.0
+Wind,DD-EESG,Mn,2041,790.0
+Wind,DD-EESG,Mn,2042,790.0
+Wind,DD-EESG,Mn,2043,790.0
+Wind,DD-EESG,Mn,2044,790.0
+Wind,DD-EESG,Mn,2045,790.0
+Wind,DD-EESG,Mn,2046,790.0
+Wind,DD-EESG,Mn,2047,790.0
+Wind,DD-EESG,Mn,2048,790.0
+Wind,DD-EESG,Mn,2049,790.0
+Wind,DD-EESG,Mn,2050,790.0
+Wind,DD-EESG,Mo,2000,109.0
+Wind,DD-EESG,Mo,2001,109.0
+Wind,DD-EESG,Mo,2002,109.0
+Wind,DD-EESG,Mo,2003,109.0
+Wind,DD-EESG,Mo,2004,109.0
+Wind,DD-EESG,Mo,2005,109.0
+Wind,DD-EESG,Mo,2006,109.0
+Wind,DD-EESG,Mo,2007,109.0
+Wind,DD-EESG,Mo,2008,109.0
+Wind,DD-EESG,Mo,2009,109.0
+Wind,DD-EESG,Mo,2010,109.0
+Wind,DD-EESG,Mo,2011,109.0
+Wind,DD-EESG,Mo,2012,109.0
+Wind,DD-EESG,Mo,2013,109.0
+Wind,DD-EESG,Mo,2014,109.0
+Wind,DD-EESG,Mo,2015,109.0
+Wind,DD-EESG,Mo,2016,109.0
+Wind,DD-EESG,Mo,2017,109.0
+Wind,DD-EESG,Mo,2018,109.0
+Wind,DD-EESG,Mo,2019,109.0
+Wind,DD-EESG,Mo,2020,109.0
+Wind,DD-EESG,Mo,2021,109.0
+Wind,DD-EESG,Mo,2022,109.0
+Wind,DD-EESG,Mo,2023,109.0
+Wind,DD-EESG,Mo,2024,109.0
+Wind,DD-EESG,Mo,2025,109.0
+Wind,DD-EESG,Mo,2026,109.0
+Wind,DD-EESG,Mo,2027,109.0
+Wind,DD-EESG,Mo,2028,109.0
+Wind,DD-EESG,Mo,2029,109.0
+Wind,DD-EESG,Mo,2030,109.0
+Wind,DD-EESG,Mo,2031,109.0
+Wind,DD-EESG,Mo,2032,109.0
+Wind,DD-EESG,Mo,2033,109.0
+Wind,DD-EESG,Mo,2034,109.0
+Wind,DD-EESG,Mo,2035,109.0
+Wind,DD-EESG,Mo,2036,109.0
+Wind,DD-EESG,Mo,2037,109.0
+Wind,DD-EESG,Mo,2038,109.0
+Wind,DD-EESG,Mo,2039,109.0
+Wind,DD-EESG,Mo,2040,109.0
+Wind,DD-EESG,Mo,2041,109.0
+Wind,DD-EESG,Mo,2042,109.0
+Wind,DD-EESG,Mo,2043,109.0
+Wind,DD-EESG,Mo,2044,109.0
+Wind,DD-EESG,Mo,2045,109.0
+Wind,DD-EESG,Mo,2046,109.0
+Wind,DD-EESG,Mo,2047,109.0
+Wind,DD-EESG,Mo,2048,109.0
+Wind,DD-EESG,Mo,2049,109.0
+Wind,DD-EESG,Mo,2050,109.0
+Wind,DD-EESG,Nd,2000,28.0
+Wind,DD-EESG,Nd,2001,28.0
+Wind,DD-EESG,Nd,2002,28.0
+Wind,DD-EESG,Nd,2003,28.0
+Wind,DD-EESG,Nd,2004,28.0
+Wind,DD-EESG,Nd,2005,28.0
+Wind,DD-EESG,Nd,2006,28.0
+Wind,DD-EESG,Nd,2007,28.0
+Wind,DD-EESG,Nd,2008,28.0
+Wind,DD-EESG,Nd,2009,28.0
+Wind,DD-EESG,Nd,2010,28.0
+Wind,DD-EESG,Nd,2011,28.0
+Wind,DD-EESG,Nd,2012,28.0
+Wind,DD-EESG,Nd,2013,28.0
+Wind,DD-EESG,Nd,2014,28.0
+Wind,DD-EESG,Nd,2015,28.0
+Wind,DD-EESG,Nd,2016,28.0
+Wind,DD-EESG,Nd,2017,28.0
+Wind,DD-EESG,Nd,2018,28.0
+Wind,DD-EESG,Nd,2019,28.0
+Wind,DD-EESG,Nd,2020,28.0
+Wind,DD-EESG,Nd,2021,28.0
+Wind,DD-EESG,Nd,2022,28.0
+Wind,DD-EESG,Nd,2023,28.0
+Wind,DD-EESG,Nd,2024,28.0
+Wind,DD-EESG,Nd,2025,28.0
+Wind,DD-EESG,Nd,2026,28.0
+Wind,DD-EESG,Nd,2027,28.0
+Wind,DD-EESG,Nd,2028,28.0
+Wind,DD-EESG,Nd,2029,28.0
+Wind,DD-EESG,Nd,2030,28.0
+Wind,DD-EESG,Nd,2031,28.0
+Wind,DD-EESG,Nd,2032,28.0
+Wind,DD-EESG,Nd,2033,28.0
+Wind,DD-EESG,Nd,2034,28.0
+Wind,DD-EESG,Nd,2035,28.0
+Wind,DD-EESG,Nd,2036,28.0
+Wind,DD-EESG,Nd,2037,28.0
+Wind,DD-EESG,Nd,2038,28.0
+Wind,DD-EESG,Nd,2039,28.0
+Wind,DD-EESG,Nd,2040,28.0
+Wind,DD-EESG,Nd,2041,28.0
+Wind,DD-EESG,Nd,2042,28.0
+Wind,DD-EESG,Nd,2043,28.0
+Wind,DD-EESG,Nd,2044,28.0
+Wind,DD-EESG,Nd,2045,28.0
+Wind,DD-EESG,Nd,2046,28.0
+Wind,DD-EESG,Nd,2047,28.0
+Wind,DD-EESG,Nd,2048,28.0
+Wind,DD-EESG,Nd,2049,28.0
+Wind,DD-EESG,Nd,2050,28.0
+Wind,DD-EESG,Ni,2000,340.0
+Wind,DD-EESG,Ni,2001,340.0
+Wind,DD-EESG,Ni,2002,340.0
+Wind,DD-EESG,Ni,2003,340.0
+Wind,DD-EESG,Ni,2004,340.0
+Wind,DD-EESG,Ni,2005,340.0
+Wind,DD-EESG,Ni,2006,340.0
+Wind,DD-EESG,Ni,2007,340.0
+Wind,DD-EESG,Ni,2008,340.0
+Wind,DD-EESG,Ni,2009,340.0
+Wind,DD-EESG,Ni,2010,340.0
+Wind,DD-EESG,Ni,2011,340.0
+Wind,DD-EESG,Ni,2012,340.0
+Wind,DD-EESG,Ni,2013,340.0
+Wind,DD-EESG,Ni,2014,340.0
+Wind,DD-EESG,Ni,2015,340.0
+Wind,DD-EESG,Ni,2016,340.0
+Wind,DD-EESG,Ni,2017,340.0
+Wind,DD-EESG,Ni,2018,340.0
+Wind,DD-EESG,Ni,2019,340.0
+Wind,DD-EESG,Ni,2020,340.0
+Wind,DD-EESG,Ni,2021,340.0
+Wind,DD-EESG,Ni,2022,340.0
+Wind,DD-EESG,Ni,2023,340.0
+Wind,DD-EESG,Ni,2024,340.0
+Wind,DD-EESG,Ni,2025,340.0
+Wind,DD-EESG,Ni,2026,340.0
+Wind,DD-EESG,Ni,2027,340.0
+Wind,DD-EESG,Ni,2028,340.0
+Wind,DD-EESG,Ni,2029,340.0
+Wind,DD-EESG,Ni,2030,340.0
+Wind,DD-EESG,Ni,2031,340.0
+Wind,DD-EESG,Ni,2032,340.0
+Wind,DD-EESG,Ni,2033,340.0
+Wind,DD-EESG,Ni,2034,340.0
+Wind,DD-EESG,Ni,2035,340.0
+Wind,DD-EESG,Ni,2036,340.0
+Wind,DD-EESG,Ni,2037,340.0
+Wind,DD-EESG,Ni,2038,340.0
+Wind,DD-EESG,Ni,2039,340.0
+Wind,DD-EESG,Ni,2040,340.0
+Wind,DD-EESG,Ni,2041,340.0
+Wind,DD-EESG,Ni,2042,340.0
+Wind,DD-EESG,Ni,2043,340.0
+Wind,DD-EESG,Ni,2044,340.0
+Wind,DD-EESG,Ni,2045,340.0
+Wind,DD-EESG,Ni,2046,340.0
+Wind,DD-EESG,Ni,2047,340.0
+Wind,DD-EESG,Ni,2048,340.0
+Wind,DD-EESG,Ni,2049,340.0
+Wind,DD-EESG,Ni,2050,340.0
+Wind,DD-EESG,Pr,2000,9.0
+Wind,DD-EESG,Pr,2001,9.0
+Wind,DD-EESG,Pr,2002,9.0
+Wind,DD-EESG,Pr,2003,9.0
+Wind,DD-EESG,Pr,2004,9.0
+Wind,DD-EESG,Pr,2005,9.0
+Wind,DD-EESG,Pr,2006,9.0
+Wind,DD-EESG,Pr,2007,9.0
+Wind,DD-EESG,Pr,2008,9.0
+Wind,DD-EESG,Pr,2009,9.0
+Wind,DD-EESG,Pr,2010,9.0
+Wind,DD-EESG,Pr,2011,9.0
+Wind,DD-EESG,Pr,2012,9.0
+Wind,DD-EESG,Pr,2013,9.0
+Wind,DD-EESG,Pr,2014,9.0
+Wind,DD-EESG,Pr,2015,9.0
+Wind,DD-EESG,Pr,2016,9.0
+Wind,DD-EESG,Pr,2017,9.0
+Wind,DD-EESG,Pr,2018,9.0
+Wind,DD-EESG,Pr,2019,9.0
+Wind,DD-EESG,Pr,2020,9.0
+Wind,DD-EESG,Pr,2021,9.0
+Wind,DD-EESG,Pr,2022,9.0
+Wind,DD-EESG,Pr,2023,9.0
+Wind,DD-EESG,Pr,2024,9.0
+Wind,DD-EESG,Pr,2025,9.0
+Wind,DD-EESG,Pr,2026,9.0
+Wind,DD-EESG,Pr,2027,9.0
+Wind,DD-EESG,Pr,2028,9.0
+Wind,DD-EESG,Pr,2029,9.0
+Wind,DD-EESG,Pr,2030,9.0
+Wind,DD-EESG,Pr,2031,9.0
+Wind,DD-EESG,Pr,2032,9.0
+Wind,DD-EESG,Pr,2033,9.0
+Wind,DD-EESG,Pr,2034,9.0
+Wind,DD-EESG,Pr,2035,9.0
+Wind,DD-EESG,Pr,2036,9.0
+Wind,DD-EESG,Pr,2037,9.0
+Wind,DD-EESG,Pr,2038,9.0
+Wind,DD-EESG,Pr,2039,9.0
+Wind,DD-EESG,Pr,2040,9.0
+Wind,DD-EESG,Pr,2041,9.0
+Wind,DD-EESG,Pr,2042,9.0
+Wind,DD-EESG,Pr,2043,9.0
+Wind,DD-EESG,Pr,2044,9.0
+Wind,DD-EESG,Pr,2045,9.0
+Wind,DD-EESG,Pr,2046,9.0
+Wind,DD-EESG,Pr,2047,9.0
+Wind,DD-EESG,Pr,2048,9.0
+Wind,DD-EESG,Pr,2049,9.0
+Wind,DD-EESG,Pr,2050,9.0
+Wind,DD-EESG,Tb,2000,1.0
+Wind,DD-EESG,Tb,2001,1.0
+Wind,DD-EESG,Tb,2002,1.0
+Wind,DD-EESG,Tb,2003,1.0
+Wind,DD-EESG,Tb,2004,1.0
+Wind,DD-EESG,Tb,2005,1.0
+Wind,DD-EESG,Tb,2006,1.0
+Wind,DD-EESG,Tb,2007,1.0
+Wind,DD-EESG,Tb,2008,1.0
+Wind,DD-EESG,Tb,2009,1.0
+Wind,DD-EESG,Tb,2010,1.0
+Wind,DD-EESG,Tb,2011,1.0
+Wind,DD-EESG,Tb,2012,1.0
+Wind,DD-EESG,Tb,2013,1.0
+Wind,DD-EESG,Tb,2014,1.0
+Wind,DD-EESG,Tb,2015,1.0
+Wind,DD-EESG,Tb,2016,1.0
+Wind,DD-EESG,Tb,2017,1.0
+Wind,DD-EESG,Tb,2018,1.0
+Wind,DD-EESG,Tb,2019,1.0
+Wind,DD-EESG,Tb,2020,1.0
+Wind,DD-EESG,Tb,2021,1.0
+Wind,DD-EESG,Tb,2022,1.0
+Wind,DD-EESG,Tb,2023,1.0
+Wind,DD-EESG,Tb,2024,1.0
+Wind,DD-EESG,Tb,2025,1.0
+Wind,DD-EESG,Tb,2026,1.0
+Wind,DD-EESG,Tb,2027,1.0
+Wind,DD-EESG,Tb,2028,1.0
+Wind,DD-EESG,Tb,2029,1.0
+Wind,DD-EESG,Tb,2030,1.0
+Wind,DD-EESG,Tb,2031,1.0
+Wind,DD-EESG,Tb,2032,1.0
+Wind,DD-EESG,Tb,2033,1.0
+Wind,DD-EESG,Tb,2034,1.0
+Wind,DD-EESG,Tb,2035,1.0
+Wind,DD-EESG,Tb,2036,1.0
+Wind,DD-EESG,Tb,2037,1.0
+Wind,DD-EESG,Tb,2038,1.0
+Wind,DD-EESG,Tb,2039,1.0
+Wind,DD-EESG,Tb,2040,1.0
+Wind,DD-EESG,Tb,2041,1.0
+Wind,DD-EESG,Tb,2042,1.0
+Wind,DD-EESG,Tb,2043,1.0
+Wind,DD-EESG,Tb,2044,1.0
+Wind,DD-EESG,Tb,2045,1.0
+Wind,DD-EESG,Tb,2046,1.0
+Wind,DD-EESG,Tb,2047,1.0
+Wind,DD-EESG,Tb,2048,1.0
+Wind,DD-EESG,Tb,2049,1.0
+Wind,DD-EESG,Tb,2050,1.0
+Wind,DD-EESG,Zn,2000,5500.0
+Wind,DD-EESG,Zn,2001,5500.0
+Wind,DD-EESG,Zn,2002,5500.0
+Wind,DD-EESG,Zn,2003,5500.0
+Wind,DD-EESG,Zn,2004,5500.0
+Wind,DD-EESG,Zn,2005,5500.0
+Wind,DD-EESG,Zn,2006,5500.0
+Wind,DD-EESG,Zn,2007,5500.0
+Wind,DD-EESG,Zn,2008,5500.0
+Wind,DD-EESG,Zn,2009,5500.0
+Wind,DD-EESG,Zn,2010,5500.0
+Wind,DD-EESG,Zn,2011,5500.0
+Wind,DD-EESG,Zn,2012,5500.0
+Wind,DD-EESG,Zn,2013,5500.0
+Wind,DD-EESG,Zn,2014,5500.0
+Wind,DD-EESG,Zn,2015,5500.0
+Wind,DD-EESG,Zn,2016,5500.0
+Wind,DD-EESG,Zn,2017,5500.0
+Wind,DD-EESG,Zn,2018,5500.0
+Wind,DD-EESG,Zn,2019,5500.0
+Wind,DD-EESG,Zn,2020,5500.0
+Wind,DD-EESG,Zn,2021,5500.0
+Wind,DD-EESG,Zn,2022,5500.0
+Wind,DD-EESG,Zn,2023,5500.0
+Wind,DD-EESG,Zn,2024,5500.0
+Wind,DD-EESG,Zn,2025,5500.0
+Wind,DD-EESG,Zn,2026,5500.0
+Wind,DD-EESG,Zn,2027,5500.0
+Wind,DD-EESG,Zn,2028,5500.0
+Wind,DD-EESG,Zn,2029,5500.0
+Wind,DD-EESG,Zn,2030,5500.0
+Wind,DD-EESG,Zn,2031,5500.0
+Wind,DD-EESG,Zn,2032,5500.0
+Wind,DD-EESG,Zn,2033,5500.0
+Wind,DD-EESG,Zn,2034,5500.0
+Wind,DD-EESG,Zn,2035,5500.0
+Wind,DD-EESG,Zn,2036,5500.0
+Wind,DD-EESG,Zn,2037,5500.0
+Wind,DD-EESG,Zn,2038,5500.0
+Wind,DD-EESG,Zn,2039,5500.0
+Wind,DD-EESG,Zn,2040,5500.0
+Wind,DD-EESG,Zn,2041,5500.0
+Wind,DD-EESG,Zn,2042,5500.0
+Wind,DD-EESG,Zn,2043,5500.0
+Wind,DD-EESG,Zn,2044,5500.0
+Wind,DD-EESG,Zn,2045,5500.0
+Wind,DD-EESG,Zn,2046,5500.0
+Wind,DD-EESG,Zn,2047,5500.0
+Wind,DD-EESG,Zn,2048,5500.0
+Wind,DD-EESG,Zn,2049,5500.0
+Wind,DD-EESG,Zn,2050,5500.0
+Wind,DD-PMSG,Concrete,2000,243000.0
+Wind,DD-PMSG,Concrete,2001,243000.0
+Wind,DD-PMSG,Concrete,2002,243000.0
+Wind,DD-PMSG,Concrete,2003,243000.0
+Wind,DD-PMSG,Concrete,2004,243000.0
+Wind,DD-PMSG,Concrete,2005,243000.0
+Wind,DD-PMSG,Concrete,2006,243000.0
+Wind,DD-PMSG,Concrete,2007,243000.0
+Wind,DD-PMSG,Concrete,2008,243000.0
+Wind,DD-PMSG,Concrete,2009,243000.0
+Wind,DD-PMSG,Concrete,2010,243000.0
+Wind,DD-PMSG,Concrete,2011,243000.0
+Wind,DD-PMSG,Concrete,2012,243000.0
+Wind,DD-PMSG,Concrete,2013,243000.0
+Wind,DD-PMSG,Concrete,2014,243000.0
+Wind,DD-PMSG,Concrete,2015,243000.0
+Wind,DD-PMSG,Concrete,2016,243000.0
+Wind,DD-PMSG,Concrete,2017,243000.0
+Wind,DD-PMSG,Concrete,2018,243000.0
+Wind,DD-PMSG,Concrete,2019,243000.0
+Wind,DD-PMSG,Concrete,2020,243000.0
+Wind,DD-PMSG,Concrete,2021,243000.0
+Wind,DD-PMSG,Concrete,2022,243000.0
+Wind,DD-PMSG,Concrete,2023,243000.0
+Wind,DD-PMSG,Concrete,2024,243000.0
+Wind,DD-PMSG,Concrete,2025,243000.0
+Wind,DD-PMSG,Concrete,2026,243000.0
+Wind,DD-PMSG,Concrete,2027,243000.0
+Wind,DD-PMSG,Concrete,2028,243000.0
+Wind,DD-PMSG,Concrete,2029,243000.0
+Wind,DD-PMSG,Concrete,2030,243000.0
+Wind,DD-PMSG,Concrete,2031,243000.0
+Wind,DD-PMSG,Concrete,2032,243000.0
+Wind,DD-PMSG,Concrete,2033,243000.0
+Wind,DD-PMSG,Concrete,2034,243000.0
+Wind,DD-PMSG,Concrete,2035,243000.0
+Wind,DD-PMSG,Concrete,2036,243000.0
+Wind,DD-PMSG,Concrete,2037,243000.0
+Wind,DD-PMSG,Concrete,2038,243000.0
+Wind,DD-PMSG,Concrete,2039,243000.0
+Wind,DD-PMSG,Concrete,2040,243000.0
+Wind,DD-PMSG,Concrete,2041,243000.0
+Wind,DD-PMSG,Concrete,2042,243000.0
+Wind,DD-PMSG,Concrete,2043,243000.0
+Wind,DD-PMSG,Concrete,2044,243000.0
+Wind,DD-PMSG,Concrete,2045,243000.0
+Wind,DD-PMSG,Concrete,2046,243000.0
+Wind,DD-PMSG,Concrete,2047,243000.0
+Wind,DD-PMSG,Concrete,2048,243000.0
+Wind,DD-PMSG,Concrete,2049,243000.0
+Wind,DD-PMSG,Concrete,2050,243000.0
+Wind,DD-PMSG,Steel,2000,119500.0
+Wind,DD-PMSG,Steel,2001,119500.0
+Wind,DD-PMSG,Steel,2002,119500.0
+Wind,DD-PMSG,Steel,2003,119500.0
+Wind,DD-PMSG,Steel,2004,119500.0
+Wind,DD-PMSG,Steel,2005,119500.0
+Wind,DD-PMSG,Steel,2006,119500.0
+Wind,DD-PMSG,Steel,2007,119500.0
+Wind,DD-PMSG,Steel,2008,119500.0
+Wind,DD-PMSG,Steel,2009,119500.0
+Wind,DD-PMSG,Steel,2010,119500.0
+Wind,DD-PMSG,Steel,2011,119500.0
+Wind,DD-PMSG,Steel,2012,119500.0
+Wind,DD-PMSG,Steel,2013,119500.0
+Wind,DD-PMSG,Steel,2014,119500.0
+Wind,DD-PMSG,Steel,2015,119500.0
+Wind,DD-PMSG,Steel,2016,119500.0
+Wind,DD-PMSG,Steel,2017,119500.0
+Wind,DD-PMSG,Steel,2018,119500.0
+Wind,DD-PMSG,Steel,2019,119500.0
+Wind,DD-PMSG,Steel,2020,119500.0
+Wind,DD-PMSG,Steel,2021,119500.0
+Wind,DD-PMSG,Steel,2022,119500.0
+Wind,DD-PMSG,Steel,2023,119500.0
+Wind,DD-PMSG,Steel,2024,119500.0
+Wind,DD-PMSG,Steel,2025,119500.0
+Wind,DD-PMSG,Steel,2026,119500.0
+Wind,DD-PMSG,Steel,2027,119500.0
+Wind,DD-PMSG,Steel,2028,119500.0
+Wind,DD-PMSG,Steel,2029,119500.0
+Wind,DD-PMSG,Steel,2030,119500.0
+Wind,DD-PMSG,Steel,2031,119500.0
+Wind,DD-PMSG,Steel,2032,119500.0
+Wind,DD-PMSG,Steel,2033,119500.0
+Wind,DD-PMSG,Steel,2034,119500.0
+Wind,DD-PMSG,Steel,2035,119500.0
+Wind,DD-PMSG,Steel,2036,119500.0
+Wind,DD-PMSG,Steel,2037,119500.0
+Wind,DD-PMSG,Steel,2038,119500.0
+Wind,DD-PMSG,Steel,2039,119500.0
+Wind,DD-PMSG,Steel,2040,119500.0
+Wind,DD-PMSG,Steel,2041,119500.0
+Wind,DD-PMSG,Steel,2042,119500.0
+Wind,DD-PMSG,Steel,2043,119500.0
+Wind,DD-PMSG,Steel,2044,119500.0
+Wind,DD-PMSG,Steel,2045,119500.0
+Wind,DD-PMSG,Steel,2046,119500.0
+Wind,DD-PMSG,Steel,2047,119500.0
+Wind,DD-PMSG,Steel,2048,119500.0
+Wind,DD-PMSG,Steel,2049,119500.0
+Wind,DD-PMSG,Steel,2050,119500.0
+Wind,DD-PMSG,Polymers,2000,4600.0
+Wind,DD-PMSG,Polymers,2001,4600.0
+Wind,DD-PMSG,Polymers,2002,4600.0
+Wind,DD-PMSG,Polymers,2003,4600.0
+Wind,DD-PMSG,Polymers,2004,4600.0
+Wind,DD-PMSG,Polymers,2005,4600.0
+Wind,DD-PMSG,Polymers,2006,4600.0
+Wind,DD-PMSG,Polymers,2007,4600.0
+Wind,DD-PMSG,Polymers,2008,4600.0
+Wind,DD-PMSG,Polymers,2009,4600.0
+Wind,DD-PMSG,Polymers,2010,4600.0
+Wind,DD-PMSG,Polymers,2011,4600.0
+Wind,DD-PMSG,Polymers,2012,4600.0
+Wind,DD-PMSG,Polymers,2013,4600.0
+Wind,DD-PMSG,Polymers,2014,4600.0
+Wind,DD-PMSG,Polymers,2015,4600.0
+Wind,DD-PMSG,Polymers,2016,4600.0
+Wind,DD-PMSG,Polymers,2017,4600.0
+Wind,DD-PMSG,Polymers,2018,4600.0
+Wind,DD-PMSG,Polymers,2019,4600.0
+Wind,DD-PMSG,Polymers,2020,4600.0
+Wind,DD-PMSG,Polymers,2021,4600.0
+Wind,DD-PMSG,Polymers,2022,4600.0
+Wind,DD-PMSG,Polymers,2023,4600.0
+Wind,DD-PMSG,Polymers,2024,4600.0
+Wind,DD-PMSG,Polymers,2025,4600.0
+Wind,DD-PMSG,Polymers,2026,4600.0
+Wind,DD-PMSG,Polymers,2027,4600.0
+Wind,DD-PMSG,Polymers,2028,4600.0
+Wind,DD-PMSG,Polymers,2029,4600.0
+Wind,DD-PMSG,Polymers,2030,4600.0
+Wind,DD-PMSG,Polymers,2031,4600.0
+Wind,DD-PMSG,Polymers,2032,4600.0
+Wind,DD-PMSG,Polymers,2033,4600.0
+Wind,DD-PMSG,Polymers,2034,4600.0
+Wind,DD-PMSG,Polymers,2035,4600.0
+Wind,DD-PMSG,Polymers,2036,4600.0
+Wind,DD-PMSG,Polymers,2037,4600.0
+Wind,DD-PMSG,Polymers,2038,4600.0
+Wind,DD-PMSG,Polymers,2039,4600.0
+Wind,DD-PMSG,Polymers,2040,4600.0
+Wind,DD-PMSG,Polymers,2041,4600.0
+Wind,DD-PMSG,Polymers,2042,4600.0
+Wind,DD-PMSG,Polymers,2043,4600.0
+Wind,DD-PMSG,Polymers,2044,4600.0
+Wind,DD-PMSG,Polymers,2045,4600.0
+Wind,DD-PMSG,Polymers,2046,4600.0
+Wind,DD-PMSG,Polymers,2047,4600.0
+Wind,DD-PMSG,Polymers,2048,4600.0
+Wind,DD-PMSG,Polymers,2049,4600.0
+Wind,DD-PMSG,Polymers,2050,4600.0
+Wind,DD-PMSG,Glass/carbon composites,2000,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2001,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2002,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2003,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2004,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2005,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2006,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2007,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2008,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2009,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2010,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2011,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2012,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2013,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2014,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2015,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2016,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2017,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2018,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2019,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2020,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2021,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2022,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2023,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2024,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2025,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2026,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2027,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2028,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2029,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2030,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2031,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2032,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2033,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2034,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2035,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2036,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2037,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2038,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2039,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2040,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2041,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2042,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2043,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2044,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2045,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2046,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2047,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2048,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2049,8100.0
+Wind,DD-PMSG,Glass/carbon composites,2050,8100.0
+Wind,DD-PMSG,Al,2000,500.0
+Wind,DD-PMSG,Al,2001,500.0
+Wind,DD-PMSG,Al,2002,500.0
+Wind,DD-PMSG,Al,2003,500.0
+Wind,DD-PMSG,Al,2004,500.0
+Wind,DD-PMSG,Al,2005,500.0
+Wind,DD-PMSG,Al,2006,500.0
+Wind,DD-PMSG,Al,2007,500.0
+Wind,DD-PMSG,Al,2008,500.0
+Wind,DD-PMSG,Al,2009,500.0
+Wind,DD-PMSG,Al,2010,500.0
+Wind,DD-PMSG,Al,2011,500.0
+Wind,DD-PMSG,Al,2012,500.0
+Wind,DD-PMSG,Al,2013,500.0
+Wind,DD-PMSG,Al,2014,500.0
+Wind,DD-PMSG,Al,2015,500.0
+Wind,DD-PMSG,Al,2016,500.0
+Wind,DD-PMSG,Al,2017,500.0
+Wind,DD-PMSG,Al,2018,500.0
+Wind,DD-PMSG,Al,2019,500.0
+Wind,DD-PMSG,Al,2020,500.0
+Wind,DD-PMSG,Al,2021,500.0
+Wind,DD-PMSG,Al,2022,500.0
+Wind,DD-PMSG,Al,2023,500.0
+Wind,DD-PMSG,Al,2024,500.0
+Wind,DD-PMSG,Al,2025,500.0
+Wind,DD-PMSG,Al,2026,500.0
+Wind,DD-PMSG,Al,2027,500.0
+Wind,DD-PMSG,Al,2028,500.0
+Wind,DD-PMSG,Al,2029,500.0
+Wind,DD-PMSG,Al,2030,500.0
+Wind,DD-PMSG,Al,2031,500.0
+Wind,DD-PMSG,Al,2032,500.0
+Wind,DD-PMSG,Al,2033,500.0
+Wind,DD-PMSG,Al,2034,500.0
+Wind,DD-PMSG,Al,2035,500.0
+Wind,DD-PMSG,Al,2036,500.0
+Wind,DD-PMSG,Al,2037,500.0
+Wind,DD-PMSG,Al,2038,500.0
+Wind,DD-PMSG,Al,2039,500.0
+Wind,DD-PMSG,Al,2040,500.0
+Wind,DD-PMSG,Al,2041,500.0
+Wind,DD-PMSG,Al,2042,500.0
+Wind,DD-PMSG,Al,2043,500.0
+Wind,DD-PMSG,Al,2044,500.0
+Wind,DD-PMSG,Al,2045,500.0
+Wind,DD-PMSG,Al,2046,500.0
+Wind,DD-PMSG,Al,2047,500.0
+Wind,DD-PMSG,Al,2048,500.0
+Wind,DD-PMSG,Al,2049,500.0
+Wind,DD-PMSG,Al,2050,500.0
+Wind,DD-PMSG,B,2000,6.0
+Wind,DD-PMSG,B,2001,6.0
+Wind,DD-PMSG,B,2002,6.0
+Wind,DD-PMSG,B,2003,6.0
+Wind,DD-PMSG,B,2004,6.0
+Wind,DD-PMSG,B,2005,6.0
+Wind,DD-PMSG,B,2006,6.0
+Wind,DD-PMSG,B,2007,6.0
+Wind,DD-PMSG,B,2008,6.0
+Wind,DD-PMSG,B,2009,6.0
+Wind,DD-PMSG,B,2010,6.0
+Wind,DD-PMSG,B,2011,6.0
+Wind,DD-PMSG,B,2012,6.0
+Wind,DD-PMSG,B,2013,6.0
+Wind,DD-PMSG,B,2014,6.0
+Wind,DD-PMSG,B,2015,6.0
+Wind,DD-PMSG,B,2016,6.0
+Wind,DD-PMSG,B,2017,6.0
+Wind,DD-PMSG,B,2018,6.0
+Wind,DD-PMSG,B,2019,6.0
+Wind,DD-PMSG,B,2020,6.0
+Wind,DD-PMSG,B,2021,6.0
+Wind,DD-PMSG,B,2022,6.0
+Wind,DD-PMSG,B,2023,6.0
+Wind,DD-PMSG,B,2024,6.0
+Wind,DD-PMSG,B,2025,6.0
+Wind,DD-PMSG,B,2026,6.0
+Wind,DD-PMSG,B,2027,6.0
+Wind,DD-PMSG,B,2028,6.0
+Wind,DD-PMSG,B,2029,6.0
+Wind,DD-PMSG,B,2030,6.0
+Wind,DD-PMSG,B,2031,6.0
+Wind,DD-PMSG,B,2032,6.0
+Wind,DD-PMSG,B,2033,6.0
+Wind,DD-PMSG,B,2034,6.0
+Wind,DD-PMSG,B,2035,6.0
+Wind,DD-PMSG,B,2036,6.0
+Wind,DD-PMSG,B,2037,6.0
+Wind,DD-PMSG,B,2038,6.0
+Wind,DD-PMSG,B,2039,6.0
+Wind,DD-PMSG,B,2040,6.0
+Wind,DD-PMSG,B,2041,6.0
+Wind,DD-PMSG,B,2042,6.0
+Wind,DD-PMSG,B,2043,6.0
+Wind,DD-PMSG,B,2044,6.0
+Wind,DD-PMSG,B,2045,6.0
+Wind,DD-PMSG,B,2046,6.0
+Wind,DD-PMSG,B,2047,6.0
+Wind,DD-PMSG,B,2048,6.0
+Wind,DD-PMSG,B,2049,6.0
+Wind,DD-PMSG,B,2050,6.0
+Wind,DD-PMSG,Cr,2000,525.0
+Wind,DD-PMSG,Cr,2001,525.0
+Wind,DD-PMSG,Cr,2002,525.0
+Wind,DD-PMSG,Cr,2003,525.0
+Wind,DD-PMSG,Cr,2004,525.0
+Wind,DD-PMSG,Cr,2005,525.0
+Wind,DD-PMSG,Cr,2006,525.0
+Wind,DD-PMSG,Cr,2007,525.0
+Wind,DD-PMSG,Cr,2008,525.0
+Wind,DD-PMSG,Cr,2009,525.0
+Wind,DD-PMSG,Cr,2010,525.0
+Wind,DD-PMSG,Cr,2011,525.0
+Wind,DD-PMSG,Cr,2012,525.0
+Wind,DD-PMSG,Cr,2013,525.0
+Wind,DD-PMSG,Cr,2014,525.0
+Wind,DD-PMSG,Cr,2015,525.0
+Wind,DD-PMSG,Cr,2016,525.0
+Wind,DD-PMSG,Cr,2017,525.0
+Wind,DD-PMSG,Cr,2018,525.0
+Wind,DD-PMSG,Cr,2019,525.0
+Wind,DD-PMSG,Cr,2020,525.0
+Wind,DD-PMSG,Cr,2021,525.0
+Wind,DD-PMSG,Cr,2022,525.0
+Wind,DD-PMSG,Cr,2023,525.0
+Wind,DD-PMSG,Cr,2024,525.0
+Wind,DD-PMSG,Cr,2025,525.0
+Wind,DD-PMSG,Cr,2026,525.0
+Wind,DD-PMSG,Cr,2027,525.0
+Wind,DD-PMSG,Cr,2028,525.0
+Wind,DD-PMSG,Cr,2029,525.0
+Wind,DD-PMSG,Cr,2030,525.0
+Wind,DD-PMSG,Cr,2031,525.0
+Wind,DD-PMSG,Cr,2032,525.0
+Wind,DD-PMSG,Cr,2033,525.0
+Wind,DD-PMSG,Cr,2034,525.0
+Wind,DD-PMSG,Cr,2035,525.0
+Wind,DD-PMSG,Cr,2036,525.0
+Wind,DD-PMSG,Cr,2037,525.0
+Wind,DD-PMSG,Cr,2038,525.0
+Wind,DD-PMSG,Cr,2039,525.0
+Wind,DD-PMSG,Cr,2040,525.0
+Wind,DD-PMSG,Cr,2041,525.0
+Wind,DD-PMSG,Cr,2042,525.0
+Wind,DD-PMSG,Cr,2043,525.0
+Wind,DD-PMSG,Cr,2044,525.0
+Wind,DD-PMSG,Cr,2045,525.0
+Wind,DD-PMSG,Cr,2046,525.0
+Wind,DD-PMSG,Cr,2047,525.0
+Wind,DD-PMSG,Cr,2048,525.0
+Wind,DD-PMSG,Cr,2049,525.0
+Wind,DD-PMSG,Cr,2050,525.0
+Wind,DD-PMSG,Cu,2000,3000.0
+Wind,DD-PMSG,Cu,2001,3000.0
+Wind,DD-PMSG,Cu,2002,3000.0
+Wind,DD-PMSG,Cu,2003,3000.0
+Wind,DD-PMSG,Cu,2004,3000.0
+Wind,DD-PMSG,Cu,2005,3000.0
+Wind,DD-PMSG,Cu,2006,3000.0
+Wind,DD-PMSG,Cu,2007,3000.0
+Wind,DD-PMSG,Cu,2008,3000.0
+Wind,DD-PMSG,Cu,2009,3000.0
+Wind,DD-PMSG,Cu,2010,3000.0
+Wind,DD-PMSG,Cu,2011,3000.0
+Wind,DD-PMSG,Cu,2012,3000.0
+Wind,DD-PMSG,Cu,2013,3000.0
+Wind,DD-PMSG,Cu,2014,3000.0
+Wind,DD-PMSG,Cu,2015,3000.0
+Wind,DD-PMSG,Cu,2016,3000.0
+Wind,DD-PMSG,Cu,2017,3000.0
+Wind,DD-PMSG,Cu,2018,3000.0
+Wind,DD-PMSG,Cu,2019,3000.0
+Wind,DD-PMSG,Cu,2020,3000.0
+Wind,DD-PMSG,Cu,2021,3000.0
+Wind,DD-PMSG,Cu,2022,3000.0
+Wind,DD-PMSG,Cu,2023,3000.0
+Wind,DD-PMSG,Cu,2024,3000.0
+Wind,DD-PMSG,Cu,2025,3000.0
+Wind,DD-PMSG,Cu,2026,3000.0
+Wind,DD-PMSG,Cu,2027,3000.0
+Wind,DD-PMSG,Cu,2028,3000.0
+Wind,DD-PMSG,Cu,2029,3000.0
+Wind,DD-PMSG,Cu,2030,3000.0
+Wind,DD-PMSG,Cu,2031,3000.0
+Wind,DD-PMSG,Cu,2032,3000.0
+Wind,DD-PMSG,Cu,2033,3000.0
+Wind,DD-PMSG,Cu,2034,3000.0
+Wind,DD-PMSG,Cu,2035,3000.0
+Wind,DD-PMSG,Cu,2036,3000.0
+Wind,DD-PMSG,Cu,2037,3000.0
+Wind,DD-PMSG,Cu,2038,3000.0
+Wind,DD-PMSG,Cu,2039,3000.0
+Wind,DD-PMSG,Cu,2040,3000.0
+Wind,DD-PMSG,Cu,2041,3000.0
+Wind,DD-PMSG,Cu,2042,3000.0
+Wind,DD-PMSG,Cu,2043,3000.0
+Wind,DD-PMSG,Cu,2044,3000.0
+Wind,DD-PMSG,Cu,2045,3000.0
+Wind,DD-PMSG,Cu,2046,3000.0
+Wind,DD-PMSG,Cu,2047,3000.0
+Wind,DD-PMSG,Cu,2048,3000.0
+Wind,DD-PMSG,Cu,2049,3000.0
+Wind,DD-PMSG,Cu,2050,3000.0
+Wind,DD-PMSG,Dy,2000,17.0
+Wind,DD-PMSG,Dy,2001,17.0
+Wind,DD-PMSG,Dy,2002,17.0
+Wind,DD-PMSG,Dy,2003,17.0
+Wind,DD-PMSG,Dy,2004,17.0
+Wind,DD-PMSG,Dy,2005,17.0
+Wind,DD-PMSG,Dy,2006,17.0
+Wind,DD-PMSG,Dy,2007,17.0
+Wind,DD-PMSG,Dy,2008,17.0
+Wind,DD-PMSG,Dy,2009,17.0
+Wind,DD-PMSG,Dy,2010,17.0
+Wind,DD-PMSG,Dy,2011,17.0
+Wind,DD-PMSG,Dy,2012,17.0
+Wind,DD-PMSG,Dy,2013,17.0
+Wind,DD-PMSG,Dy,2014,17.0
+Wind,DD-PMSG,Dy,2015,17.0
+Wind,DD-PMSG,Dy,2016,17.0
+Wind,DD-PMSG,Dy,2017,17.0
+Wind,DD-PMSG,Dy,2018,17.0
+Wind,DD-PMSG,Dy,2019,17.0
+Wind,DD-PMSG,Dy,2020,17.0
+Wind,DD-PMSG,Dy,2021,17.0
+Wind,DD-PMSG,Dy,2022,17.0
+Wind,DD-PMSG,Dy,2023,17.0
+Wind,DD-PMSG,Dy,2024,17.0
+Wind,DD-PMSG,Dy,2025,17.0
+Wind,DD-PMSG,Dy,2026,17.0
+Wind,DD-PMSG,Dy,2027,17.0
+Wind,DD-PMSG,Dy,2028,17.0
+Wind,DD-PMSG,Dy,2029,17.0
+Wind,DD-PMSG,Dy,2030,17.0
+Wind,DD-PMSG,Dy,2031,17.0
+Wind,DD-PMSG,Dy,2032,17.0
+Wind,DD-PMSG,Dy,2033,17.0
+Wind,DD-PMSG,Dy,2034,17.0
+Wind,DD-PMSG,Dy,2035,17.0
+Wind,DD-PMSG,Dy,2036,17.0
+Wind,DD-PMSG,Dy,2037,17.0
+Wind,DD-PMSG,Dy,2038,17.0
+Wind,DD-PMSG,Dy,2039,17.0
+Wind,DD-PMSG,Dy,2040,17.0
+Wind,DD-PMSG,Dy,2041,17.0
+Wind,DD-PMSG,Dy,2042,17.0
+Wind,DD-PMSG,Dy,2043,17.0
+Wind,DD-PMSG,Dy,2044,17.0
+Wind,DD-PMSG,Dy,2045,17.0
+Wind,DD-PMSG,Dy,2046,17.0
+Wind,DD-PMSG,Dy,2047,17.0
+Wind,DD-PMSG,Dy,2048,17.0
+Wind,DD-PMSG,Dy,2049,17.0
+Wind,DD-PMSG,Dy,2050,17.0
+Wind,DD-PMSG,Fe,2000,20100.0
+Wind,DD-PMSG,Fe,2001,20100.0
+Wind,DD-PMSG,Fe,2002,20100.0
+Wind,DD-PMSG,Fe,2003,20100.0
+Wind,DD-PMSG,Fe,2004,20100.0
+Wind,DD-PMSG,Fe,2005,20100.0
+Wind,DD-PMSG,Fe,2006,20100.0
+Wind,DD-PMSG,Fe,2007,20100.0
+Wind,DD-PMSG,Fe,2008,20100.0
+Wind,DD-PMSG,Fe,2009,20100.0
+Wind,DD-PMSG,Fe,2010,20100.0
+Wind,DD-PMSG,Fe,2011,20100.0
+Wind,DD-PMSG,Fe,2012,20100.0
+Wind,DD-PMSG,Fe,2013,20100.0
+Wind,DD-PMSG,Fe,2014,20100.0
+Wind,DD-PMSG,Fe,2015,20100.0
+Wind,DD-PMSG,Fe,2016,20100.0
+Wind,DD-PMSG,Fe,2017,20100.0
+Wind,DD-PMSG,Fe,2018,20100.0
+Wind,DD-PMSG,Fe,2019,20100.0
+Wind,DD-PMSG,Fe,2020,20100.0
+Wind,DD-PMSG,Fe,2021,20100.0
+Wind,DD-PMSG,Fe,2022,20100.0
+Wind,DD-PMSG,Fe,2023,20100.0
+Wind,DD-PMSG,Fe,2024,20100.0
+Wind,DD-PMSG,Fe,2025,20100.0
+Wind,DD-PMSG,Fe,2026,20100.0
+Wind,DD-PMSG,Fe,2027,20100.0
+Wind,DD-PMSG,Fe,2028,20100.0
+Wind,DD-PMSG,Fe,2029,20100.0
+Wind,DD-PMSG,Fe,2030,20100.0
+Wind,DD-PMSG,Fe,2031,20100.0
+Wind,DD-PMSG,Fe,2032,20100.0
+Wind,DD-PMSG,Fe,2033,20100.0
+Wind,DD-PMSG,Fe,2034,20100.0
+Wind,DD-PMSG,Fe,2035,20100.0
+Wind,DD-PMSG,Fe,2036,20100.0
+Wind,DD-PMSG,Fe,2037,20100.0
+Wind,DD-PMSG,Fe,2038,20100.0
+Wind,DD-PMSG,Fe,2039,20100.0
+Wind,DD-PMSG,Fe,2040,20100.0
+Wind,DD-PMSG,Fe,2041,20100.0
+Wind,DD-PMSG,Fe,2042,20100.0
+Wind,DD-PMSG,Fe,2043,20100.0
+Wind,DD-PMSG,Fe,2044,20100.0
+Wind,DD-PMSG,Fe,2045,20100.0
+Wind,DD-PMSG,Fe,2046,20100.0
+Wind,DD-PMSG,Fe,2047,20100.0
+Wind,DD-PMSG,Fe,2048,20100.0
+Wind,DD-PMSG,Fe,2049,20100.0
+Wind,DD-PMSG,Fe,2050,20100.0
+Wind,DD-PMSG,Mn,2000,790.0
+Wind,DD-PMSG,Mn,2001,790.0
+Wind,DD-PMSG,Mn,2002,790.0
+Wind,DD-PMSG,Mn,2003,790.0
+Wind,DD-PMSG,Mn,2004,790.0
+Wind,DD-PMSG,Mn,2005,790.0
+Wind,DD-PMSG,Mn,2006,790.0
+Wind,DD-PMSG,Mn,2007,790.0
+Wind,DD-PMSG,Mn,2008,790.0
+Wind,DD-PMSG,Mn,2009,790.0
+Wind,DD-PMSG,Mn,2010,790.0
+Wind,DD-PMSG,Mn,2011,790.0
+Wind,DD-PMSG,Mn,2012,790.0
+Wind,DD-PMSG,Mn,2013,790.0
+Wind,DD-PMSG,Mn,2014,790.0
+Wind,DD-PMSG,Mn,2015,790.0
+Wind,DD-PMSG,Mn,2016,790.0
+Wind,DD-PMSG,Mn,2017,790.0
+Wind,DD-PMSG,Mn,2018,790.0
+Wind,DD-PMSG,Mn,2019,790.0
+Wind,DD-PMSG,Mn,2020,790.0
+Wind,DD-PMSG,Mn,2021,790.0
+Wind,DD-PMSG,Mn,2022,790.0
+Wind,DD-PMSG,Mn,2023,790.0
+Wind,DD-PMSG,Mn,2024,790.0
+Wind,DD-PMSG,Mn,2025,790.0
+Wind,DD-PMSG,Mn,2026,790.0
+Wind,DD-PMSG,Mn,2027,790.0
+Wind,DD-PMSG,Mn,2028,790.0
+Wind,DD-PMSG,Mn,2029,790.0
+Wind,DD-PMSG,Mn,2030,790.0
+Wind,DD-PMSG,Mn,2031,790.0
+Wind,DD-PMSG,Mn,2032,790.0
+Wind,DD-PMSG,Mn,2033,790.0
+Wind,DD-PMSG,Mn,2034,790.0
+Wind,DD-PMSG,Mn,2035,790.0
+Wind,DD-PMSG,Mn,2036,790.0
+Wind,DD-PMSG,Mn,2037,790.0
+Wind,DD-PMSG,Mn,2038,790.0
+Wind,DD-PMSG,Mn,2039,790.0
+Wind,DD-PMSG,Mn,2040,790.0
+Wind,DD-PMSG,Mn,2041,790.0
+Wind,DD-PMSG,Mn,2042,790.0
+Wind,DD-PMSG,Mn,2043,790.0
+Wind,DD-PMSG,Mn,2044,790.0
+Wind,DD-PMSG,Mn,2045,790.0
+Wind,DD-PMSG,Mn,2046,790.0
+Wind,DD-PMSG,Mn,2047,790.0
+Wind,DD-PMSG,Mn,2048,790.0
+Wind,DD-PMSG,Mn,2049,790.0
+Wind,DD-PMSG,Mn,2050,790.0
+Wind,DD-PMSG,Mo,2000,109.0
+Wind,DD-PMSG,Mo,2001,109.0
+Wind,DD-PMSG,Mo,2002,109.0
+Wind,DD-PMSG,Mo,2003,109.0
+Wind,DD-PMSG,Mo,2004,109.0
+Wind,DD-PMSG,Mo,2005,109.0
+Wind,DD-PMSG,Mo,2006,109.0
+Wind,DD-PMSG,Mo,2007,109.0
+Wind,DD-PMSG,Mo,2008,109.0
+Wind,DD-PMSG,Mo,2009,109.0
+Wind,DD-PMSG,Mo,2010,109.0
+Wind,DD-PMSG,Mo,2011,109.0
+Wind,DD-PMSG,Mo,2012,109.0
+Wind,DD-PMSG,Mo,2013,109.0
+Wind,DD-PMSG,Mo,2014,109.0
+Wind,DD-PMSG,Mo,2015,109.0
+Wind,DD-PMSG,Mo,2016,109.0
+Wind,DD-PMSG,Mo,2017,109.0
+Wind,DD-PMSG,Mo,2018,109.0
+Wind,DD-PMSG,Mo,2019,109.0
+Wind,DD-PMSG,Mo,2020,109.0
+Wind,DD-PMSG,Mo,2021,109.0
+Wind,DD-PMSG,Mo,2022,109.0
+Wind,DD-PMSG,Mo,2023,109.0
+Wind,DD-PMSG,Mo,2024,109.0
+Wind,DD-PMSG,Mo,2025,109.0
+Wind,DD-PMSG,Mo,2026,109.0
+Wind,DD-PMSG,Mo,2027,109.0
+Wind,DD-PMSG,Mo,2028,109.0
+Wind,DD-PMSG,Mo,2029,109.0
+Wind,DD-PMSG,Mo,2030,109.0
+Wind,DD-PMSG,Mo,2031,109.0
+Wind,DD-PMSG,Mo,2032,109.0
+Wind,DD-PMSG,Mo,2033,109.0
+Wind,DD-PMSG,Mo,2034,109.0
+Wind,DD-PMSG,Mo,2035,109.0
+Wind,DD-PMSG,Mo,2036,109.0
+Wind,DD-PMSG,Mo,2037,109.0
+Wind,DD-PMSG,Mo,2038,109.0
+Wind,DD-PMSG,Mo,2039,109.0
+Wind,DD-PMSG,Mo,2040,109.0
+Wind,DD-PMSG,Mo,2041,109.0
+Wind,DD-PMSG,Mo,2042,109.0
+Wind,DD-PMSG,Mo,2043,109.0
+Wind,DD-PMSG,Mo,2044,109.0
+Wind,DD-PMSG,Mo,2045,109.0
+Wind,DD-PMSG,Mo,2046,109.0
+Wind,DD-PMSG,Mo,2047,109.0
+Wind,DD-PMSG,Mo,2048,109.0
+Wind,DD-PMSG,Mo,2049,109.0
+Wind,DD-PMSG,Mo,2050,109.0
+Wind,DD-PMSG,Nd,2000,180.0
+Wind,DD-PMSG,Nd,2001,180.0
+Wind,DD-PMSG,Nd,2002,180.0
+Wind,DD-PMSG,Nd,2003,180.0
+Wind,DD-PMSG,Nd,2004,180.0
+Wind,DD-PMSG,Nd,2005,180.0
+Wind,DD-PMSG,Nd,2006,180.0
+Wind,DD-PMSG,Nd,2007,180.0
+Wind,DD-PMSG,Nd,2008,180.0
+Wind,DD-PMSG,Nd,2009,180.0
+Wind,DD-PMSG,Nd,2010,180.0
+Wind,DD-PMSG,Nd,2011,180.0
+Wind,DD-PMSG,Nd,2012,180.0
+Wind,DD-PMSG,Nd,2013,180.0
+Wind,DD-PMSG,Nd,2014,180.0
+Wind,DD-PMSG,Nd,2015,180.0
+Wind,DD-PMSG,Nd,2016,180.0
+Wind,DD-PMSG,Nd,2017,180.0
+Wind,DD-PMSG,Nd,2018,180.0
+Wind,DD-PMSG,Nd,2019,180.0
+Wind,DD-PMSG,Nd,2020,180.0
+Wind,DD-PMSG,Nd,2021,180.0
+Wind,DD-PMSG,Nd,2022,180.0
+Wind,DD-PMSG,Nd,2023,180.0
+Wind,DD-PMSG,Nd,2024,180.0
+Wind,DD-PMSG,Nd,2025,180.0
+Wind,DD-PMSG,Nd,2026,180.0
+Wind,DD-PMSG,Nd,2027,180.0
+Wind,DD-PMSG,Nd,2028,180.0
+Wind,DD-PMSG,Nd,2029,180.0
+Wind,DD-PMSG,Nd,2030,180.0
+Wind,DD-PMSG,Nd,2031,180.0
+Wind,DD-PMSG,Nd,2032,180.0
+Wind,DD-PMSG,Nd,2033,180.0
+Wind,DD-PMSG,Nd,2034,180.0
+Wind,DD-PMSG,Nd,2035,180.0
+Wind,DD-PMSG,Nd,2036,180.0
+Wind,DD-PMSG,Nd,2037,180.0
+Wind,DD-PMSG,Nd,2038,180.0
+Wind,DD-PMSG,Nd,2039,180.0
+Wind,DD-PMSG,Nd,2040,180.0
+Wind,DD-PMSG,Nd,2041,180.0
+Wind,DD-PMSG,Nd,2042,180.0
+Wind,DD-PMSG,Nd,2043,180.0
+Wind,DD-PMSG,Nd,2044,180.0
+Wind,DD-PMSG,Nd,2045,180.0
+Wind,DD-PMSG,Nd,2046,180.0
+Wind,DD-PMSG,Nd,2047,180.0
+Wind,DD-PMSG,Nd,2048,180.0
+Wind,DD-PMSG,Nd,2049,180.0
+Wind,DD-PMSG,Nd,2050,180.0
+Wind,DD-PMSG,Ni,2000,240.0
+Wind,DD-PMSG,Ni,2001,240.0
+Wind,DD-PMSG,Ni,2002,240.0
+Wind,DD-PMSG,Ni,2003,240.0
+Wind,DD-PMSG,Ni,2004,240.0
+Wind,DD-PMSG,Ni,2005,240.0
+Wind,DD-PMSG,Ni,2006,240.0
+Wind,DD-PMSG,Ni,2007,240.0
+Wind,DD-PMSG,Ni,2008,240.0
+Wind,DD-PMSG,Ni,2009,240.0
+Wind,DD-PMSG,Ni,2010,240.0
+Wind,DD-PMSG,Ni,2011,240.0
+Wind,DD-PMSG,Ni,2012,240.0
+Wind,DD-PMSG,Ni,2013,240.0
+Wind,DD-PMSG,Ni,2014,240.0
+Wind,DD-PMSG,Ni,2015,240.0
+Wind,DD-PMSG,Ni,2016,240.0
+Wind,DD-PMSG,Ni,2017,240.0
+Wind,DD-PMSG,Ni,2018,240.0
+Wind,DD-PMSG,Ni,2019,240.0
+Wind,DD-PMSG,Ni,2020,240.0
+Wind,DD-PMSG,Ni,2021,240.0
+Wind,DD-PMSG,Ni,2022,240.0
+Wind,DD-PMSG,Ni,2023,240.0
+Wind,DD-PMSG,Ni,2024,240.0
+Wind,DD-PMSG,Ni,2025,240.0
+Wind,DD-PMSG,Ni,2026,240.0
+Wind,DD-PMSG,Ni,2027,240.0
+Wind,DD-PMSG,Ni,2028,240.0
+Wind,DD-PMSG,Ni,2029,240.0
+Wind,DD-PMSG,Ni,2030,240.0
+Wind,DD-PMSG,Ni,2031,240.0
+Wind,DD-PMSG,Ni,2032,240.0
+Wind,DD-PMSG,Ni,2033,240.0
+Wind,DD-PMSG,Ni,2034,240.0
+Wind,DD-PMSG,Ni,2035,240.0
+Wind,DD-PMSG,Ni,2036,240.0
+Wind,DD-PMSG,Ni,2037,240.0
+Wind,DD-PMSG,Ni,2038,240.0
+Wind,DD-PMSG,Ni,2039,240.0
+Wind,DD-PMSG,Ni,2040,240.0
+Wind,DD-PMSG,Ni,2041,240.0
+Wind,DD-PMSG,Ni,2042,240.0
+Wind,DD-PMSG,Ni,2043,240.0
+Wind,DD-PMSG,Ni,2044,240.0
+Wind,DD-PMSG,Ni,2045,240.0
+Wind,DD-PMSG,Ni,2046,240.0
+Wind,DD-PMSG,Ni,2047,240.0
+Wind,DD-PMSG,Ni,2048,240.0
+Wind,DD-PMSG,Ni,2049,240.0
+Wind,DD-PMSG,Ni,2050,240.0
+Wind,DD-PMSG,Pr,2000,35.0
+Wind,DD-PMSG,Pr,2001,35.0
+Wind,DD-PMSG,Pr,2002,35.0
+Wind,DD-PMSG,Pr,2003,35.0
+Wind,DD-PMSG,Pr,2004,35.0
+Wind,DD-PMSG,Pr,2005,35.0
+Wind,DD-PMSG,Pr,2006,35.0
+Wind,DD-PMSG,Pr,2007,35.0
+Wind,DD-PMSG,Pr,2008,35.0
+Wind,DD-PMSG,Pr,2009,35.0
+Wind,DD-PMSG,Pr,2010,35.0
+Wind,DD-PMSG,Pr,2011,35.0
+Wind,DD-PMSG,Pr,2012,35.0
+Wind,DD-PMSG,Pr,2013,35.0
+Wind,DD-PMSG,Pr,2014,35.0
+Wind,DD-PMSG,Pr,2015,35.0
+Wind,DD-PMSG,Pr,2016,35.0
+Wind,DD-PMSG,Pr,2017,35.0
+Wind,DD-PMSG,Pr,2018,35.0
+Wind,DD-PMSG,Pr,2019,35.0
+Wind,DD-PMSG,Pr,2020,35.0
+Wind,DD-PMSG,Pr,2021,35.0
+Wind,DD-PMSG,Pr,2022,35.0
+Wind,DD-PMSG,Pr,2023,35.0
+Wind,DD-PMSG,Pr,2024,35.0
+Wind,DD-PMSG,Pr,2025,35.0
+Wind,DD-PMSG,Pr,2026,35.0
+Wind,DD-PMSG,Pr,2027,35.0
+Wind,DD-PMSG,Pr,2028,35.0
+Wind,DD-PMSG,Pr,2029,35.0
+Wind,DD-PMSG,Pr,2030,35.0
+Wind,DD-PMSG,Pr,2031,35.0
+Wind,DD-PMSG,Pr,2032,35.0
+Wind,DD-PMSG,Pr,2033,35.0
+Wind,DD-PMSG,Pr,2034,35.0
+Wind,DD-PMSG,Pr,2035,35.0
+Wind,DD-PMSG,Pr,2036,35.0
+Wind,DD-PMSG,Pr,2037,35.0
+Wind,DD-PMSG,Pr,2038,35.0
+Wind,DD-PMSG,Pr,2039,35.0
+Wind,DD-PMSG,Pr,2040,35.0
+Wind,DD-PMSG,Pr,2041,35.0
+Wind,DD-PMSG,Pr,2042,35.0
+Wind,DD-PMSG,Pr,2043,35.0
+Wind,DD-PMSG,Pr,2044,35.0
+Wind,DD-PMSG,Pr,2045,35.0
+Wind,DD-PMSG,Pr,2046,35.0
+Wind,DD-PMSG,Pr,2047,35.0
+Wind,DD-PMSG,Pr,2048,35.0
+Wind,DD-PMSG,Pr,2049,35.0
+Wind,DD-PMSG,Pr,2050,35.0
+Wind,DD-PMSG,Tb,2000,7.0
+Wind,DD-PMSG,Tb,2001,7.0
+Wind,DD-PMSG,Tb,2002,7.0
+Wind,DD-PMSG,Tb,2003,7.0
+Wind,DD-PMSG,Tb,2004,7.0
+Wind,DD-PMSG,Tb,2005,7.0
+Wind,DD-PMSG,Tb,2006,7.0
+Wind,DD-PMSG,Tb,2007,7.0
+Wind,DD-PMSG,Tb,2008,7.0
+Wind,DD-PMSG,Tb,2009,7.0
+Wind,DD-PMSG,Tb,2010,7.0
+Wind,DD-PMSG,Tb,2011,7.0
+Wind,DD-PMSG,Tb,2012,7.0
+Wind,DD-PMSG,Tb,2013,7.0
+Wind,DD-PMSG,Tb,2014,7.0
+Wind,DD-PMSG,Tb,2015,7.0
+Wind,DD-PMSG,Tb,2016,7.0
+Wind,DD-PMSG,Tb,2017,7.0
+Wind,DD-PMSG,Tb,2018,7.0
+Wind,DD-PMSG,Tb,2019,7.0
+Wind,DD-PMSG,Tb,2020,7.0
+Wind,DD-PMSG,Tb,2021,7.0
+Wind,DD-PMSG,Tb,2022,7.0
+Wind,DD-PMSG,Tb,2023,7.0
+Wind,DD-PMSG,Tb,2024,7.0
+Wind,DD-PMSG,Tb,2025,7.0
+Wind,DD-PMSG,Tb,2026,7.0
+Wind,DD-PMSG,Tb,2027,7.0
+Wind,DD-PMSG,Tb,2028,7.0
+Wind,DD-PMSG,Tb,2029,7.0
+Wind,DD-PMSG,Tb,2030,7.0
+Wind,DD-PMSG,Tb,2031,7.0
+Wind,DD-PMSG,Tb,2032,7.0
+Wind,DD-PMSG,Tb,2033,7.0
+Wind,DD-PMSG,Tb,2034,7.0
+Wind,DD-PMSG,Tb,2035,7.0
+Wind,DD-PMSG,Tb,2036,7.0
+Wind,DD-PMSG,Tb,2037,7.0
+Wind,DD-PMSG,Tb,2038,7.0
+Wind,DD-PMSG,Tb,2039,7.0
+Wind,DD-PMSG,Tb,2040,7.0
+Wind,DD-PMSG,Tb,2041,7.0
+Wind,DD-PMSG,Tb,2042,7.0
+Wind,DD-PMSG,Tb,2043,7.0
+Wind,DD-PMSG,Tb,2044,7.0
+Wind,DD-PMSG,Tb,2045,7.0
+Wind,DD-PMSG,Tb,2046,7.0
+Wind,DD-PMSG,Tb,2047,7.0
+Wind,DD-PMSG,Tb,2048,7.0
+Wind,DD-PMSG,Tb,2049,7.0
+Wind,DD-PMSG,Tb,2050,7.0
+Wind,DD-PMSG,Zn,2000,5500.0
+Wind,DD-PMSG,Zn,2001,5500.0
+Wind,DD-PMSG,Zn,2002,5500.0
+Wind,DD-PMSG,Zn,2003,5500.0
+Wind,DD-PMSG,Zn,2004,5500.0
+Wind,DD-PMSG,Zn,2005,5500.0
+Wind,DD-PMSG,Zn,2006,5500.0
+Wind,DD-PMSG,Zn,2007,5500.0
+Wind,DD-PMSG,Zn,2008,5500.0
+Wind,DD-PMSG,Zn,2009,5500.0
+Wind,DD-PMSG,Zn,2010,5500.0
+Wind,DD-PMSG,Zn,2011,5500.0
+Wind,DD-PMSG,Zn,2012,5500.0
+Wind,DD-PMSG,Zn,2013,5500.0
+Wind,DD-PMSG,Zn,2014,5500.0
+Wind,DD-PMSG,Zn,2015,5500.0
+Wind,DD-PMSG,Zn,2016,5500.0
+Wind,DD-PMSG,Zn,2017,5500.0
+Wind,DD-PMSG,Zn,2018,5500.0
+Wind,DD-PMSG,Zn,2019,5500.0
+Wind,DD-PMSG,Zn,2020,5500.0
+Wind,DD-PMSG,Zn,2021,5500.0
+Wind,DD-PMSG,Zn,2022,5500.0
+Wind,DD-PMSG,Zn,2023,5500.0
+Wind,DD-PMSG,Zn,2024,5500.0
+Wind,DD-PMSG,Zn,2025,5500.0
+Wind,DD-PMSG,Zn,2026,5500.0
+Wind,DD-PMSG,Zn,2027,5500.0
+Wind,DD-PMSG,Zn,2028,5500.0
+Wind,DD-PMSG,Zn,2029,5500.0
+Wind,DD-PMSG,Zn,2030,5500.0
+Wind,DD-PMSG,Zn,2031,5500.0
+Wind,DD-PMSG,Zn,2032,5500.0
+Wind,DD-PMSG,Zn,2033,5500.0
+Wind,DD-PMSG,Zn,2034,5500.0
+Wind,DD-PMSG,Zn,2035,5500.0
+Wind,DD-PMSG,Zn,2036,5500.0
+Wind,DD-PMSG,Zn,2037,5500.0
+Wind,DD-PMSG,Zn,2038,5500.0
+Wind,DD-PMSG,Zn,2039,5500.0
+Wind,DD-PMSG,Zn,2040,5500.0
+Wind,DD-PMSG,Zn,2041,5500.0
+Wind,DD-PMSG,Zn,2042,5500.0
+Wind,DD-PMSG,Zn,2043,5500.0
+Wind,DD-PMSG,Zn,2044,5500.0
+Wind,DD-PMSG,Zn,2045,5500.0
+Wind,DD-PMSG,Zn,2046,5500.0
+Wind,DD-PMSG,Zn,2047,5500.0
+Wind,DD-PMSG,Zn,2048,5500.0
+Wind,DD-PMSG,Zn,2049,5500.0
+Wind,DD-PMSG,Zn,2050,5500.0
+Wind,GB-PMSG,Concrete,2000,413000.0
+Wind,GB-PMSG,Concrete,2001,413000.0
+Wind,GB-PMSG,Concrete,2002,413000.0
+Wind,GB-PMSG,Concrete,2003,413000.0
+Wind,GB-PMSG,Concrete,2004,413000.0
+Wind,GB-PMSG,Concrete,2005,413000.0
+Wind,GB-PMSG,Concrete,2006,413000.0
+Wind,GB-PMSG,Concrete,2007,413000.0
+Wind,GB-PMSG,Concrete,2008,413000.0
+Wind,GB-PMSG,Concrete,2009,413000.0
+Wind,GB-PMSG,Concrete,2010,413000.0
+Wind,GB-PMSG,Concrete,2011,413000.0
+Wind,GB-PMSG,Concrete,2012,413000.0
+Wind,GB-PMSG,Concrete,2013,413000.0
+Wind,GB-PMSG,Concrete,2014,413000.0
+Wind,GB-PMSG,Concrete,2015,413000.0
+Wind,GB-PMSG,Concrete,2016,413000.0
+Wind,GB-PMSG,Concrete,2017,413000.0
+Wind,GB-PMSG,Concrete,2018,413000.0
+Wind,GB-PMSG,Concrete,2019,413000.0
+Wind,GB-PMSG,Concrete,2020,413000.0
+Wind,GB-PMSG,Concrete,2021,413000.0
+Wind,GB-PMSG,Concrete,2022,413000.0
+Wind,GB-PMSG,Concrete,2023,413000.0
+Wind,GB-PMSG,Concrete,2024,413000.0
+Wind,GB-PMSG,Concrete,2025,413000.0
+Wind,GB-PMSG,Concrete,2026,413000.0
+Wind,GB-PMSG,Concrete,2027,413000.0
+Wind,GB-PMSG,Concrete,2028,413000.0
+Wind,GB-PMSG,Concrete,2029,413000.0
+Wind,GB-PMSG,Concrete,2030,413000.0
+Wind,GB-PMSG,Concrete,2031,413000.0
+Wind,GB-PMSG,Concrete,2032,413000.0
+Wind,GB-PMSG,Concrete,2033,413000.0
+Wind,GB-PMSG,Concrete,2034,413000.0
+Wind,GB-PMSG,Concrete,2035,413000.0
+Wind,GB-PMSG,Concrete,2036,413000.0
+Wind,GB-PMSG,Concrete,2037,413000.0
+Wind,GB-PMSG,Concrete,2038,413000.0
+Wind,GB-PMSG,Concrete,2039,413000.0
+Wind,GB-PMSG,Concrete,2040,413000.0
+Wind,GB-PMSG,Concrete,2041,413000.0
+Wind,GB-PMSG,Concrete,2042,413000.0
+Wind,GB-PMSG,Concrete,2043,413000.0
+Wind,GB-PMSG,Concrete,2044,413000.0
+Wind,GB-PMSG,Concrete,2045,413000.0
+Wind,GB-PMSG,Concrete,2046,413000.0
+Wind,GB-PMSG,Concrete,2047,413000.0
+Wind,GB-PMSG,Concrete,2048,413000.0
+Wind,GB-PMSG,Concrete,2049,413000.0
+Wind,GB-PMSG,Concrete,2050,413000.0
+Wind,GB-PMSG,Steel,2000,107000.0
+Wind,GB-PMSG,Steel,2001,107000.0
+Wind,GB-PMSG,Steel,2002,107000.0
+Wind,GB-PMSG,Steel,2003,107000.0
+Wind,GB-PMSG,Steel,2004,107000.0
+Wind,GB-PMSG,Steel,2005,107000.0
+Wind,GB-PMSG,Steel,2006,107000.0
+Wind,GB-PMSG,Steel,2007,107000.0
+Wind,GB-PMSG,Steel,2008,107000.0
+Wind,GB-PMSG,Steel,2009,107000.0
+Wind,GB-PMSG,Steel,2010,107000.0
+Wind,GB-PMSG,Steel,2011,107000.0
+Wind,GB-PMSG,Steel,2012,107000.0
+Wind,GB-PMSG,Steel,2013,107000.0
+Wind,GB-PMSG,Steel,2014,107000.0
+Wind,GB-PMSG,Steel,2015,107000.0
+Wind,GB-PMSG,Steel,2016,107000.0
+Wind,GB-PMSG,Steel,2017,107000.0
+Wind,GB-PMSG,Steel,2018,107000.0
+Wind,GB-PMSG,Steel,2019,107000.0
+Wind,GB-PMSG,Steel,2020,107000.0
+Wind,GB-PMSG,Steel,2021,107000.0
+Wind,GB-PMSG,Steel,2022,107000.0
+Wind,GB-PMSG,Steel,2023,107000.0
+Wind,GB-PMSG,Steel,2024,107000.0
+Wind,GB-PMSG,Steel,2025,107000.0
+Wind,GB-PMSG,Steel,2026,107000.0
+Wind,GB-PMSG,Steel,2027,107000.0
+Wind,GB-PMSG,Steel,2028,107000.0
+Wind,GB-PMSG,Steel,2029,107000.0
+Wind,GB-PMSG,Steel,2030,107000.0
+Wind,GB-PMSG,Steel,2031,107000.0
+Wind,GB-PMSG,Steel,2032,107000.0
+Wind,GB-PMSG,Steel,2033,107000.0
+Wind,GB-PMSG,Steel,2034,107000.0
+Wind,GB-PMSG,Steel,2035,107000.0
+Wind,GB-PMSG,Steel,2036,107000.0
+Wind,GB-PMSG,Steel,2037,107000.0
+Wind,GB-PMSG,Steel,2038,107000.0
+Wind,GB-PMSG,Steel,2039,107000.0
+Wind,GB-PMSG,Steel,2040,107000.0
+Wind,GB-PMSG,Steel,2041,107000.0
+Wind,GB-PMSG,Steel,2042,107000.0
+Wind,GB-PMSG,Steel,2043,107000.0
+Wind,GB-PMSG,Steel,2044,107000.0
+Wind,GB-PMSG,Steel,2045,107000.0
+Wind,GB-PMSG,Steel,2046,107000.0
+Wind,GB-PMSG,Steel,2047,107000.0
+Wind,GB-PMSG,Steel,2048,107000.0
+Wind,GB-PMSG,Steel,2049,107000.0
+Wind,GB-PMSG,Steel,2050,107000.0
+Wind,GB-PMSG,Polymers,2000,4600.0
+Wind,GB-PMSG,Polymers,2001,4600.0
+Wind,GB-PMSG,Polymers,2002,4600.0
+Wind,GB-PMSG,Polymers,2003,4600.0
+Wind,GB-PMSG,Polymers,2004,4600.0
+Wind,GB-PMSG,Polymers,2005,4600.0
+Wind,GB-PMSG,Polymers,2006,4600.0
+Wind,GB-PMSG,Polymers,2007,4600.0
+Wind,GB-PMSG,Polymers,2008,4600.0
+Wind,GB-PMSG,Polymers,2009,4600.0
+Wind,GB-PMSG,Polymers,2010,4600.0
+Wind,GB-PMSG,Polymers,2011,4600.0
+Wind,GB-PMSG,Polymers,2012,4600.0
+Wind,GB-PMSG,Polymers,2013,4600.0
+Wind,GB-PMSG,Polymers,2014,4600.0
+Wind,GB-PMSG,Polymers,2015,4600.0
+Wind,GB-PMSG,Polymers,2016,4600.0
+Wind,GB-PMSG,Polymers,2017,4600.0
+Wind,GB-PMSG,Polymers,2018,4600.0
+Wind,GB-PMSG,Polymers,2019,4600.0
+Wind,GB-PMSG,Polymers,2020,4600.0
+Wind,GB-PMSG,Polymers,2021,4600.0
+Wind,GB-PMSG,Polymers,2022,4600.0
+Wind,GB-PMSG,Polymers,2023,4600.0
+Wind,GB-PMSG,Polymers,2024,4600.0
+Wind,GB-PMSG,Polymers,2025,4600.0
+Wind,GB-PMSG,Polymers,2026,4600.0
+Wind,GB-PMSG,Polymers,2027,4600.0
+Wind,GB-PMSG,Polymers,2028,4600.0
+Wind,GB-PMSG,Polymers,2029,4600.0
+Wind,GB-PMSG,Polymers,2030,4600.0
+Wind,GB-PMSG,Polymers,2031,4600.0
+Wind,GB-PMSG,Polymers,2032,4600.0
+Wind,GB-PMSG,Polymers,2033,4600.0
+Wind,GB-PMSG,Polymers,2034,4600.0
+Wind,GB-PMSG,Polymers,2035,4600.0
+Wind,GB-PMSG,Polymers,2036,4600.0
+Wind,GB-PMSG,Polymers,2037,4600.0
+Wind,GB-PMSG,Polymers,2038,4600.0
+Wind,GB-PMSG,Polymers,2039,4600.0
+Wind,GB-PMSG,Polymers,2040,4600.0
+Wind,GB-PMSG,Polymers,2041,4600.0
+Wind,GB-PMSG,Polymers,2042,4600.0
+Wind,GB-PMSG,Polymers,2043,4600.0
+Wind,GB-PMSG,Polymers,2044,4600.0
+Wind,GB-PMSG,Polymers,2045,4600.0
+Wind,GB-PMSG,Polymers,2046,4600.0
+Wind,GB-PMSG,Polymers,2047,4600.0
+Wind,GB-PMSG,Polymers,2048,4600.0
+Wind,GB-PMSG,Polymers,2049,4600.0
+Wind,GB-PMSG,Polymers,2050,4600.0
+Wind,GB-PMSG,Glass/carbon composites,2000,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2001,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2002,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2003,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2004,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2005,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2006,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2007,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2008,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2009,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2010,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2011,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2012,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2013,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2014,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2015,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2016,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2017,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2018,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2019,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2020,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2021,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2022,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2023,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2024,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2025,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2026,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2027,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2028,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2029,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2030,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2031,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2032,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2033,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2034,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2035,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2036,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2037,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2038,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2039,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2040,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2041,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2042,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2043,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2044,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2045,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2046,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2047,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2048,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2049,8400.0
+Wind,GB-PMSG,Glass/carbon composites,2050,8400.0
+Wind,GB-PMSG,Al,2000,1600.0
+Wind,GB-PMSG,Al,2001,1600.0
+Wind,GB-PMSG,Al,2002,1600.0
+Wind,GB-PMSG,Al,2003,1600.0
+Wind,GB-PMSG,Al,2004,1600.0
+Wind,GB-PMSG,Al,2005,1600.0
+Wind,GB-PMSG,Al,2006,1600.0
+Wind,GB-PMSG,Al,2007,1600.0
+Wind,GB-PMSG,Al,2008,1600.0
+Wind,GB-PMSG,Al,2009,1600.0
+Wind,GB-PMSG,Al,2010,1600.0
+Wind,GB-PMSG,Al,2011,1600.0
+Wind,GB-PMSG,Al,2012,1600.0
+Wind,GB-PMSG,Al,2013,1600.0
+Wind,GB-PMSG,Al,2014,1600.0
+Wind,GB-PMSG,Al,2015,1600.0
+Wind,GB-PMSG,Al,2016,1600.0
+Wind,GB-PMSG,Al,2017,1600.0
+Wind,GB-PMSG,Al,2018,1600.0
+Wind,GB-PMSG,Al,2019,1600.0
+Wind,GB-PMSG,Al,2020,1600.0
+Wind,GB-PMSG,Al,2021,1600.0
+Wind,GB-PMSG,Al,2022,1600.0
+Wind,GB-PMSG,Al,2023,1600.0
+Wind,GB-PMSG,Al,2024,1600.0
+Wind,GB-PMSG,Al,2025,1600.0
+Wind,GB-PMSG,Al,2026,1600.0
+Wind,GB-PMSG,Al,2027,1600.0
+Wind,GB-PMSG,Al,2028,1600.0
+Wind,GB-PMSG,Al,2029,1600.0
+Wind,GB-PMSG,Al,2030,1600.0
+Wind,GB-PMSG,Al,2031,1600.0
+Wind,GB-PMSG,Al,2032,1600.0
+Wind,GB-PMSG,Al,2033,1600.0
+Wind,GB-PMSG,Al,2034,1600.0
+Wind,GB-PMSG,Al,2035,1600.0
+Wind,GB-PMSG,Al,2036,1600.0
+Wind,GB-PMSG,Al,2037,1600.0
+Wind,GB-PMSG,Al,2038,1600.0
+Wind,GB-PMSG,Al,2039,1600.0
+Wind,GB-PMSG,Al,2040,1600.0
+Wind,GB-PMSG,Al,2041,1600.0
+Wind,GB-PMSG,Al,2042,1600.0
+Wind,GB-PMSG,Al,2043,1600.0
+Wind,GB-PMSG,Al,2044,1600.0
+Wind,GB-PMSG,Al,2045,1600.0
+Wind,GB-PMSG,Al,2046,1600.0
+Wind,GB-PMSG,Al,2047,1600.0
+Wind,GB-PMSG,Al,2048,1600.0
+Wind,GB-PMSG,Al,2049,1600.0
+Wind,GB-PMSG,Al,2050,1600.0
+Wind,GB-PMSG,B,2000,1.0
+Wind,GB-PMSG,B,2001,1.0
+Wind,GB-PMSG,B,2002,1.0
+Wind,GB-PMSG,B,2003,1.0
+Wind,GB-PMSG,B,2004,1.0
+Wind,GB-PMSG,B,2005,1.0
+Wind,GB-PMSG,B,2006,1.0
+Wind,GB-PMSG,B,2007,1.0
+Wind,GB-PMSG,B,2008,1.0
+Wind,GB-PMSG,B,2009,1.0
+Wind,GB-PMSG,B,2010,1.0
+Wind,GB-PMSG,B,2011,1.0
+Wind,GB-PMSG,B,2012,1.0
+Wind,GB-PMSG,B,2013,1.0
+Wind,GB-PMSG,B,2014,1.0
+Wind,GB-PMSG,B,2015,1.0
+Wind,GB-PMSG,B,2016,1.0
+Wind,GB-PMSG,B,2017,1.0
+Wind,GB-PMSG,B,2018,1.0
+Wind,GB-PMSG,B,2019,1.0
+Wind,GB-PMSG,B,2020,1.0
+Wind,GB-PMSG,B,2021,1.0
+Wind,GB-PMSG,B,2022,1.0
+Wind,GB-PMSG,B,2023,1.0
+Wind,GB-PMSG,B,2024,1.0
+Wind,GB-PMSG,B,2025,1.0
+Wind,GB-PMSG,B,2026,1.0
+Wind,GB-PMSG,B,2027,1.0
+Wind,GB-PMSG,B,2028,1.0
+Wind,GB-PMSG,B,2029,1.0
+Wind,GB-PMSG,B,2030,1.0
+Wind,GB-PMSG,B,2031,1.0
+Wind,GB-PMSG,B,2032,1.0
+Wind,GB-PMSG,B,2033,1.0
+Wind,GB-PMSG,B,2034,1.0
+Wind,GB-PMSG,B,2035,1.0
+Wind,GB-PMSG,B,2036,1.0
+Wind,GB-PMSG,B,2037,1.0
+Wind,GB-PMSG,B,2038,1.0
+Wind,GB-PMSG,B,2039,1.0
+Wind,GB-PMSG,B,2040,1.0
+Wind,GB-PMSG,B,2041,1.0
+Wind,GB-PMSG,B,2042,1.0
+Wind,GB-PMSG,B,2043,1.0
+Wind,GB-PMSG,B,2044,1.0
+Wind,GB-PMSG,B,2045,1.0
+Wind,GB-PMSG,B,2046,1.0
+Wind,GB-PMSG,B,2047,1.0
+Wind,GB-PMSG,B,2048,1.0
+Wind,GB-PMSG,B,2049,1.0
+Wind,GB-PMSG,B,2050,1.0
+Wind,GB-PMSG,Cr,2000,580.0
+Wind,GB-PMSG,Cr,2001,580.0
+Wind,GB-PMSG,Cr,2002,580.0
+Wind,GB-PMSG,Cr,2003,580.0
+Wind,GB-PMSG,Cr,2004,580.0
+Wind,GB-PMSG,Cr,2005,580.0
+Wind,GB-PMSG,Cr,2006,580.0
+Wind,GB-PMSG,Cr,2007,580.0
+Wind,GB-PMSG,Cr,2008,580.0
+Wind,GB-PMSG,Cr,2009,580.0
+Wind,GB-PMSG,Cr,2010,580.0
+Wind,GB-PMSG,Cr,2011,580.0
+Wind,GB-PMSG,Cr,2012,580.0
+Wind,GB-PMSG,Cr,2013,580.0
+Wind,GB-PMSG,Cr,2014,580.0
+Wind,GB-PMSG,Cr,2015,580.0
+Wind,GB-PMSG,Cr,2016,580.0
+Wind,GB-PMSG,Cr,2017,580.0
+Wind,GB-PMSG,Cr,2018,580.0
+Wind,GB-PMSG,Cr,2019,580.0
+Wind,GB-PMSG,Cr,2020,580.0
+Wind,GB-PMSG,Cr,2021,580.0
+Wind,GB-PMSG,Cr,2022,580.0
+Wind,GB-PMSG,Cr,2023,580.0
+Wind,GB-PMSG,Cr,2024,580.0
+Wind,GB-PMSG,Cr,2025,580.0
+Wind,GB-PMSG,Cr,2026,580.0
+Wind,GB-PMSG,Cr,2027,580.0
+Wind,GB-PMSG,Cr,2028,580.0
+Wind,GB-PMSG,Cr,2029,580.0
+Wind,GB-PMSG,Cr,2030,580.0
+Wind,GB-PMSG,Cr,2031,580.0
+Wind,GB-PMSG,Cr,2032,580.0
+Wind,GB-PMSG,Cr,2033,580.0
+Wind,GB-PMSG,Cr,2034,580.0
+Wind,GB-PMSG,Cr,2035,580.0
+Wind,GB-PMSG,Cr,2036,580.0
+Wind,GB-PMSG,Cr,2037,580.0
+Wind,GB-PMSG,Cr,2038,580.0
+Wind,GB-PMSG,Cr,2039,580.0
+Wind,GB-PMSG,Cr,2040,580.0
+Wind,GB-PMSG,Cr,2041,580.0
+Wind,GB-PMSG,Cr,2042,580.0
+Wind,GB-PMSG,Cr,2043,580.0
+Wind,GB-PMSG,Cr,2044,580.0
+Wind,GB-PMSG,Cr,2045,580.0
+Wind,GB-PMSG,Cr,2046,580.0
+Wind,GB-PMSG,Cr,2047,580.0
+Wind,GB-PMSG,Cr,2048,580.0
+Wind,GB-PMSG,Cr,2049,580.0
+Wind,GB-PMSG,Cr,2050,580.0
+Wind,GB-PMSG,Cu,2000,950.0
+Wind,GB-PMSG,Cu,2001,950.0
+Wind,GB-PMSG,Cu,2002,950.0
+Wind,GB-PMSG,Cu,2003,950.0
+Wind,GB-PMSG,Cu,2004,950.0
+Wind,GB-PMSG,Cu,2005,950.0
+Wind,GB-PMSG,Cu,2006,950.0
+Wind,GB-PMSG,Cu,2007,950.0
+Wind,GB-PMSG,Cu,2008,950.0
+Wind,GB-PMSG,Cu,2009,950.0
+Wind,GB-PMSG,Cu,2010,950.0
+Wind,GB-PMSG,Cu,2011,950.0
+Wind,GB-PMSG,Cu,2012,950.0
+Wind,GB-PMSG,Cu,2013,950.0
+Wind,GB-PMSG,Cu,2014,950.0
+Wind,GB-PMSG,Cu,2015,950.0
+Wind,GB-PMSG,Cu,2016,950.0
+Wind,GB-PMSG,Cu,2017,950.0
+Wind,GB-PMSG,Cu,2018,950.0
+Wind,GB-PMSG,Cu,2019,950.0
+Wind,GB-PMSG,Cu,2020,950.0
+Wind,GB-PMSG,Cu,2021,950.0
+Wind,GB-PMSG,Cu,2022,950.0
+Wind,GB-PMSG,Cu,2023,950.0
+Wind,GB-PMSG,Cu,2024,950.0
+Wind,GB-PMSG,Cu,2025,950.0
+Wind,GB-PMSG,Cu,2026,950.0
+Wind,GB-PMSG,Cu,2027,950.0
+Wind,GB-PMSG,Cu,2028,950.0
+Wind,GB-PMSG,Cu,2029,950.0
+Wind,GB-PMSG,Cu,2030,950.0
+Wind,GB-PMSG,Cu,2031,950.0
+Wind,GB-PMSG,Cu,2032,950.0
+Wind,GB-PMSG,Cu,2033,950.0
+Wind,GB-PMSG,Cu,2034,950.0
+Wind,GB-PMSG,Cu,2035,950.0
+Wind,GB-PMSG,Cu,2036,950.0
+Wind,GB-PMSG,Cu,2037,950.0
+Wind,GB-PMSG,Cu,2038,950.0
+Wind,GB-PMSG,Cu,2039,950.0
+Wind,GB-PMSG,Cu,2040,950.0
+Wind,GB-PMSG,Cu,2041,950.0
+Wind,GB-PMSG,Cu,2042,950.0
+Wind,GB-PMSG,Cu,2043,950.0
+Wind,GB-PMSG,Cu,2044,950.0
+Wind,GB-PMSG,Cu,2045,950.0
+Wind,GB-PMSG,Cu,2046,950.0
+Wind,GB-PMSG,Cu,2047,950.0
+Wind,GB-PMSG,Cu,2048,950.0
+Wind,GB-PMSG,Cu,2049,950.0
+Wind,GB-PMSG,Cu,2050,950.0
+Wind,GB-PMSG,Dy,2000,6.0
+Wind,GB-PMSG,Dy,2001,6.0
+Wind,GB-PMSG,Dy,2002,6.0
+Wind,GB-PMSG,Dy,2003,6.0
+Wind,GB-PMSG,Dy,2004,6.0
+Wind,GB-PMSG,Dy,2005,6.0
+Wind,GB-PMSG,Dy,2006,6.0
+Wind,GB-PMSG,Dy,2007,6.0
+Wind,GB-PMSG,Dy,2008,6.0
+Wind,GB-PMSG,Dy,2009,6.0
+Wind,GB-PMSG,Dy,2010,6.0
+Wind,GB-PMSG,Dy,2011,6.0
+Wind,GB-PMSG,Dy,2012,6.0
+Wind,GB-PMSG,Dy,2013,6.0
+Wind,GB-PMSG,Dy,2014,6.0
+Wind,GB-PMSG,Dy,2015,6.0
+Wind,GB-PMSG,Dy,2016,6.0
+Wind,GB-PMSG,Dy,2017,6.0
+Wind,GB-PMSG,Dy,2018,6.0
+Wind,GB-PMSG,Dy,2019,6.0
+Wind,GB-PMSG,Dy,2020,6.0
+Wind,GB-PMSG,Dy,2021,6.0
+Wind,GB-PMSG,Dy,2022,6.0
+Wind,GB-PMSG,Dy,2023,6.0
+Wind,GB-PMSG,Dy,2024,6.0
+Wind,GB-PMSG,Dy,2025,6.0
+Wind,GB-PMSG,Dy,2026,6.0
+Wind,GB-PMSG,Dy,2027,6.0
+Wind,GB-PMSG,Dy,2028,6.0
+Wind,GB-PMSG,Dy,2029,6.0
+Wind,GB-PMSG,Dy,2030,6.0
+Wind,GB-PMSG,Dy,2031,6.0
+Wind,GB-PMSG,Dy,2032,6.0
+Wind,GB-PMSG,Dy,2033,6.0
+Wind,GB-PMSG,Dy,2034,6.0
+Wind,GB-PMSG,Dy,2035,6.0
+Wind,GB-PMSG,Dy,2036,6.0
+Wind,GB-PMSG,Dy,2037,6.0
+Wind,GB-PMSG,Dy,2038,6.0
+Wind,GB-PMSG,Dy,2039,6.0
+Wind,GB-PMSG,Dy,2040,6.0
+Wind,GB-PMSG,Dy,2041,6.0
+Wind,GB-PMSG,Dy,2042,6.0
+Wind,GB-PMSG,Dy,2043,6.0
+Wind,GB-PMSG,Dy,2044,6.0
+Wind,GB-PMSG,Dy,2045,6.0
+Wind,GB-PMSG,Dy,2046,6.0
+Wind,GB-PMSG,Dy,2047,6.0
+Wind,GB-PMSG,Dy,2048,6.0
+Wind,GB-PMSG,Dy,2049,6.0
+Wind,GB-PMSG,Dy,2050,6.0
+Wind,GB-PMSG,Fe,2000,20800.0
+Wind,GB-PMSG,Fe,2001,20800.0
+Wind,GB-PMSG,Fe,2002,20800.0
+Wind,GB-PMSG,Fe,2003,20800.0
+Wind,GB-PMSG,Fe,2004,20800.0
+Wind,GB-PMSG,Fe,2005,20800.0
+Wind,GB-PMSG,Fe,2006,20800.0
+Wind,GB-PMSG,Fe,2007,20800.0
+Wind,GB-PMSG,Fe,2008,20800.0
+Wind,GB-PMSG,Fe,2009,20800.0
+Wind,GB-PMSG,Fe,2010,20800.0
+Wind,GB-PMSG,Fe,2011,20800.0
+Wind,GB-PMSG,Fe,2012,20800.0
+Wind,GB-PMSG,Fe,2013,20800.0
+Wind,GB-PMSG,Fe,2014,20800.0
+Wind,GB-PMSG,Fe,2015,20800.0
+Wind,GB-PMSG,Fe,2016,20800.0
+Wind,GB-PMSG,Fe,2017,20800.0
+Wind,GB-PMSG,Fe,2018,20800.0
+Wind,GB-PMSG,Fe,2019,20800.0
+Wind,GB-PMSG,Fe,2020,20800.0
+Wind,GB-PMSG,Fe,2021,20800.0
+Wind,GB-PMSG,Fe,2022,20800.0
+Wind,GB-PMSG,Fe,2023,20800.0
+Wind,GB-PMSG,Fe,2024,20800.0
+Wind,GB-PMSG,Fe,2025,20800.0
+Wind,GB-PMSG,Fe,2026,20800.0
+Wind,GB-PMSG,Fe,2027,20800.0
+Wind,GB-PMSG,Fe,2028,20800.0
+Wind,GB-PMSG,Fe,2029,20800.0
+Wind,GB-PMSG,Fe,2030,20800.0
+Wind,GB-PMSG,Fe,2031,20800.0
+Wind,GB-PMSG,Fe,2032,20800.0
+Wind,GB-PMSG,Fe,2033,20800.0
+Wind,GB-PMSG,Fe,2034,20800.0
+Wind,GB-PMSG,Fe,2035,20800.0
+Wind,GB-PMSG,Fe,2036,20800.0
+Wind,GB-PMSG,Fe,2037,20800.0
+Wind,GB-PMSG,Fe,2038,20800.0
+Wind,GB-PMSG,Fe,2039,20800.0
+Wind,GB-PMSG,Fe,2040,20800.0
+Wind,GB-PMSG,Fe,2041,20800.0
+Wind,GB-PMSG,Fe,2042,20800.0
+Wind,GB-PMSG,Fe,2043,20800.0
+Wind,GB-PMSG,Fe,2044,20800.0
+Wind,GB-PMSG,Fe,2045,20800.0
+Wind,GB-PMSG,Fe,2046,20800.0
+Wind,GB-PMSG,Fe,2047,20800.0
+Wind,GB-PMSG,Fe,2048,20800.0
+Wind,GB-PMSG,Fe,2049,20800.0
+Wind,GB-PMSG,Fe,2050,20800.0
+Wind,GB-PMSG,Mn,2000,800.0
+Wind,GB-PMSG,Mn,2001,800.0
+Wind,GB-PMSG,Mn,2002,800.0
+Wind,GB-PMSG,Mn,2003,800.0
+Wind,GB-PMSG,Mn,2004,800.0
+Wind,GB-PMSG,Mn,2005,800.0
+Wind,GB-PMSG,Mn,2006,800.0
+Wind,GB-PMSG,Mn,2007,800.0
+Wind,GB-PMSG,Mn,2008,800.0
+Wind,GB-PMSG,Mn,2009,800.0
+Wind,GB-PMSG,Mn,2010,800.0
+Wind,GB-PMSG,Mn,2011,800.0
+Wind,GB-PMSG,Mn,2012,800.0
+Wind,GB-PMSG,Mn,2013,800.0
+Wind,GB-PMSG,Mn,2014,800.0
+Wind,GB-PMSG,Mn,2015,800.0
+Wind,GB-PMSG,Mn,2016,800.0
+Wind,GB-PMSG,Mn,2017,800.0
+Wind,GB-PMSG,Mn,2018,800.0
+Wind,GB-PMSG,Mn,2019,800.0
+Wind,GB-PMSG,Mn,2020,800.0
+Wind,GB-PMSG,Mn,2021,800.0
+Wind,GB-PMSG,Mn,2022,800.0
+Wind,GB-PMSG,Mn,2023,800.0
+Wind,GB-PMSG,Mn,2024,800.0
+Wind,GB-PMSG,Mn,2025,800.0
+Wind,GB-PMSG,Mn,2026,800.0
+Wind,GB-PMSG,Mn,2027,800.0
+Wind,GB-PMSG,Mn,2028,800.0
+Wind,GB-PMSG,Mn,2029,800.0
+Wind,GB-PMSG,Mn,2030,800.0
+Wind,GB-PMSG,Mn,2031,800.0
+Wind,GB-PMSG,Mn,2032,800.0
+Wind,GB-PMSG,Mn,2033,800.0
+Wind,GB-PMSG,Mn,2034,800.0
+Wind,GB-PMSG,Mn,2035,800.0
+Wind,GB-PMSG,Mn,2036,800.0
+Wind,GB-PMSG,Mn,2037,800.0
+Wind,GB-PMSG,Mn,2038,800.0
+Wind,GB-PMSG,Mn,2039,800.0
+Wind,GB-PMSG,Mn,2040,800.0
+Wind,GB-PMSG,Mn,2041,800.0
+Wind,GB-PMSG,Mn,2042,800.0
+Wind,GB-PMSG,Mn,2043,800.0
+Wind,GB-PMSG,Mn,2044,800.0
+Wind,GB-PMSG,Mn,2045,800.0
+Wind,GB-PMSG,Mn,2046,800.0
+Wind,GB-PMSG,Mn,2047,800.0
+Wind,GB-PMSG,Mn,2048,800.0
+Wind,GB-PMSG,Mn,2049,800.0
+Wind,GB-PMSG,Mn,2050,800.0
+Wind,GB-PMSG,Mo,2000,119.0
+Wind,GB-PMSG,Mo,2001,119.0
+Wind,GB-PMSG,Mo,2002,119.0
+Wind,GB-PMSG,Mo,2003,119.0
+Wind,GB-PMSG,Mo,2004,119.0
+Wind,GB-PMSG,Mo,2005,119.0
+Wind,GB-PMSG,Mo,2006,119.0
+Wind,GB-PMSG,Mo,2007,119.0
+Wind,GB-PMSG,Mo,2008,119.0
+Wind,GB-PMSG,Mo,2009,119.0
+Wind,GB-PMSG,Mo,2010,119.0
+Wind,GB-PMSG,Mo,2011,119.0
+Wind,GB-PMSG,Mo,2012,119.0
+Wind,GB-PMSG,Mo,2013,119.0
+Wind,GB-PMSG,Mo,2014,119.0
+Wind,GB-PMSG,Mo,2015,119.0
+Wind,GB-PMSG,Mo,2016,119.0
+Wind,GB-PMSG,Mo,2017,119.0
+Wind,GB-PMSG,Mo,2018,119.0
+Wind,GB-PMSG,Mo,2019,119.0
+Wind,GB-PMSG,Mo,2020,119.0
+Wind,GB-PMSG,Mo,2021,119.0
+Wind,GB-PMSG,Mo,2022,119.0
+Wind,GB-PMSG,Mo,2023,119.0
+Wind,GB-PMSG,Mo,2024,119.0
+Wind,GB-PMSG,Mo,2025,119.0
+Wind,GB-PMSG,Mo,2026,119.0
+Wind,GB-PMSG,Mo,2027,119.0
+Wind,GB-PMSG,Mo,2028,119.0
+Wind,GB-PMSG,Mo,2029,119.0
+Wind,GB-PMSG,Mo,2030,119.0
+Wind,GB-PMSG,Mo,2031,119.0
+Wind,GB-PMSG,Mo,2032,119.0
+Wind,GB-PMSG,Mo,2033,119.0
+Wind,GB-PMSG,Mo,2034,119.0
+Wind,GB-PMSG,Mo,2035,119.0
+Wind,GB-PMSG,Mo,2036,119.0
+Wind,GB-PMSG,Mo,2037,119.0
+Wind,GB-PMSG,Mo,2038,119.0
+Wind,GB-PMSG,Mo,2039,119.0
+Wind,GB-PMSG,Mo,2040,119.0
+Wind,GB-PMSG,Mo,2041,119.0
+Wind,GB-PMSG,Mo,2042,119.0
+Wind,GB-PMSG,Mo,2043,119.0
+Wind,GB-PMSG,Mo,2044,119.0
+Wind,GB-PMSG,Mo,2045,119.0
+Wind,GB-PMSG,Mo,2046,119.0
+Wind,GB-PMSG,Mo,2047,119.0
+Wind,GB-PMSG,Mo,2048,119.0
+Wind,GB-PMSG,Mo,2049,119.0
+Wind,GB-PMSG,Mo,2050,119.0
+Wind,GB-PMSG,Nd,2000,51.0
+Wind,GB-PMSG,Nd,2001,51.0
+Wind,GB-PMSG,Nd,2002,51.0
+Wind,GB-PMSG,Nd,2003,51.0
+Wind,GB-PMSG,Nd,2004,51.0
+Wind,GB-PMSG,Nd,2005,51.0
+Wind,GB-PMSG,Nd,2006,51.0
+Wind,GB-PMSG,Nd,2007,51.0
+Wind,GB-PMSG,Nd,2008,51.0
+Wind,GB-PMSG,Nd,2009,51.0
+Wind,GB-PMSG,Nd,2010,51.0
+Wind,GB-PMSG,Nd,2011,51.0
+Wind,GB-PMSG,Nd,2012,51.0
+Wind,GB-PMSG,Nd,2013,51.0
+Wind,GB-PMSG,Nd,2014,51.0
+Wind,GB-PMSG,Nd,2015,51.0
+Wind,GB-PMSG,Nd,2016,51.0
+Wind,GB-PMSG,Nd,2017,51.0
+Wind,GB-PMSG,Nd,2018,51.0
+Wind,GB-PMSG,Nd,2019,51.0
+Wind,GB-PMSG,Nd,2020,51.0
+Wind,GB-PMSG,Nd,2021,51.0
+Wind,GB-PMSG,Nd,2022,51.0
+Wind,GB-PMSG,Nd,2023,51.0
+Wind,GB-PMSG,Nd,2024,51.0
+Wind,GB-PMSG,Nd,2025,51.0
+Wind,GB-PMSG,Nd,2026,51.0
+Wind,GB-PMSG,Nd,2027,51.0
+Wind,GB-PMSG,Nd,2028,51.0
+Wind,GB-PMSG,Nd,2029,51.0
+Wind,GB-PMSG,Nd,2030,51.0
+Wind,GB-PMSG,Nd,2031,51.0
+Wind,GB-PMSG,Nd,2032,51.0
+Wind,GB-PMSG,Nd,2033,51.0
+Wind,GB-PMSG,Nd,2034,51.0
+Wind,GB-PMSG,Nd,2035,51.0
+Wind,GB-PMSG,Nd,2036,51.0
+Wind,GB-PMSG,Nd,2037,51.0
+Wind,GB-PMSG,Nd,2038,51.0
+Wind,GB-PMSG,Nd,2039,51.0
+Wind,GB-PMSG,Nd,2040,51.0
+Wind,GB-PMSG,Nd,2041,51.0
+Wind,GB-PMSG,Nd,2042,51.0
+Wind,GB-PMSG,Nd,2043,51.0
+Wind,GB-PMSG,Nd,2044,51.0
+Wind,GB-PMSG,Nd,2045,51.0
+Wind,GB-PMSG,Nd,2046,51.0
+Wind,GB-PMSG,Nd,2047,51.0
+Wind,GB-PMSG,Nd,2048,51.0
+Wind,GB-PMSG,Nd,2049,51.0
+Wind,GB-PMSG,Nd,2050,51.0
+Wind,GB-PMSG,Ni,2000,440.0
+Wind,GB-PMSG,Ni,2001,440.0
+Wind,GB-PMSG,Ni,2002,440.0
+Wind,GB-PMSG,Ni,2003,440.0
+Wind,GB-PMSG,Ni,2004,440.0
+Wind,GB-PMSG,Ni,2005,440.0
+Wind,GB-PMSG,Ni,2006,440.0
+Wind,GB-PMSG,Ni,2007,440.0
+Wind,GB-PMSG,Ni,2008,440.0
+Wind,GB-PMSG,Ni,2009,440.0
+Wind,GB-PMSG,Ni,2010,440.0
+Wind,GB-PMSG,Ni,2011,440.0
+Wind,GB-PMSG,Ni,2012,440.0
+Wind,GB-PMSG,Ni,2013,440.0
+Wind,GB-PMSG,Ni,2014,440.0
+Wind,GB-PMSG,Ni,2015,440.0
+Wind,GB-PMSG,Ni,2016,440.0
+Wind,GB-PMSG,Ni,2017,440.0
+Wind,GB-PMSG,Ni,2018,440.0
+Wind,GB-PMSG,Ni,2019,440.0
+Wind,GB-PMSG,Ni,2020,440.0
+Wind,GB-PMSG,Ni,2021,440.0
+Wind,GB-PMSG,Ni,2022,440.0
+Wind,GB-PMSG,Ni,2023,440.0
+Wind,GB-PMSG,Ni,2024,440.0
+Wind,GB-PMSG,Ni,2025,440.0
+Wind,GB-PMSG,Ni,2026,440.0
+Wind,GB-PMSG,Ni,2027,440.0
+Wind,GB-PMSG,Ni,2028,440.0
+Wind,GB-PMSG,Ni,2029,440.0
+Wind,GB-PMSG,Ni,2030,440.0
+Wind,GB-PMSG,Ni,2031,440.0
+Wind,GB-PMSG,Ni,2032,440.0
+Wind,GB-PMSG,Ni,2033,440.0
+Wind,GB-PMSG,Ni,2034,440.0
+Wind,GB-PMSG,Ni,2035,440.0
+Wind,GB-PMSG,Ni,2036,440.0
+Wind,GB-PMSG,Ni,2037,440.0
+Wind,GB-PMSG,Ni,2038,440.0
+Wind,GB-PMSG,Ni,2039,440.0
+Wind,GB-PMSG,Ni,2040,440.0
+Wind,GB-PMSG,Ni,2041,440.0
+Wind,GB-PMSG,Ni,2042,440.0
+Wind,GB-PMSG,Ni,2043,440.0
+Wind,GB-PMSG,Ni,2044,440.0
+Wind,GB-PMSG,Ni,2045,440.0
+Wind,GB-PMSG,Ni,2046,440.0
+Wind,GB-PMSG,Ni,2047,440.0
+Wind,GB-PMSG,Ni,2048,440.0
+Wind,GB-PMSG,Ni,2049,440.0
+Wind,GB-PMSG,Ni,2050,440.0
+Wind,GB-PMSG,Pr,2000,4.0
+Wind,GB-PMSG,Pr,2001,4.0
+Wind,GB-PMSG,Pr,2002,4.0
+Wind,GB-PMSG,Pr,2003,4.0
+Wind,GB-PMSG,Pr,2004,4.0
+Wind,GB-PMSG,Pr,2005,4.0
+Wind,GB-PMSG,Pr,2006,4.0
+Wind,GB-PMSG,Pr,2007,4.0
+Wind,GB-PMSG,Pr,2008,4.0
+Wind,GB-PMSG,Pr,2009,4.0
+Wind,GB-PMSG,Pr,2010,4.0
+Wind,GB-PMSG,Pr,2011,4.0
+Wind,GB-PMSG,Pr,2012,4.0
+Wind,GB-PMSG,Pr,2013,4.0
+Wind,GB-PMSG,Pr,2014,4.0
+Wind,GB-PMSG,Pr,2015,4.0
+Wind,GB-PMSG,Pr,2016,4.0
+Wind,GB-PMSG,Pr,2017,4.0
+Wind,GB-PMSG,Pr,2018,4.0
+Wind,GB-PMSG,Pr,2019,4.0
+Wind,GB-PMSG,Pr,2020,4.0
+Wind,GB-PMSG,Pr,2021,4.0
+Wind,GB-PMSG,Pr,2022,4.0
+Wind,GB-PMSG,Pr,2023,4.0
+Wind,GB-PMSG,Pr,2024,4.0
+Wind,GB-PMSG,Pr,2025,4.0
+Wind,GB-PMSG,Pr,2026,4.0
+Wind,GB-PMSG,Pr,2027,4.0
+Wind,GB-PMSG,Pr,2028,4.0
+Wind,GB-PMSG,Pr,2029,4.0
+Wind,GB-PMSG,Pr,2030,4.0
+Wind,GB-PMSG,Pr,2031,4.0
+Wind,GB-PMSG,Pr,2032,4.0
+Wind,GB-PMSG,Pr,2033,4.0
+Wind,GB-PMSG,Pr,2034,4.0
+Wind,GB-PMSG,Pr,2035,4.0
+Wind,GB-PMSG,Pr,2036,4.0
+Wind,GB-PMSG,Pr,2037,4.0
+Wind,GB-PMSG,Pr,2038,4.0
+Wind,GB-PMSG,Pr,2039,4.0
+Wind,GB-PMSG,Pr,2040,4.0
+Wind,GB-PMSG,Pr,2041,4.0
+Wind,GB-PMSG,Pr,2042,4.0
+Wind,GB-PMSG,Pr,2043,4.0
+Wind,GB-PMSG,Pr,2044,4.0
+Wind,GB-PMSG,Pr,2045,4.0
+Wind,GB-PMSG,Pr,2046,4.0
+Wind,GB-PMSG,Pr,2047,4.0
+Wind,GB-PMSG,Pr,2048,4.0
+Wind,GB-PMSG,Pr,2049,4.0
+Wind,GB-PMSG,Pr,2050,4.0
+Wind,GB-PMSG,Tb,2000,1.0
+Wind,GB-PMSG,Tb,2001,1.0
+Wind,GB-PMSG,Tb,2002,1.0
+Wind,GB-PMSG,Tb,2003,1.0
+Wind,GB-PMSG,Tb,2004,1.0
+Wind,GB-PMSG,Tb,2005,1.0
+Wind,GB-PMSG,Tb,2006,1.0
+Wind,GB-PMSG,Tb,2007,1.0
+Wind,GB-PMSG,Tb,2008,1.0
+Wind,GB-PMSG,Tb,2009,1.0
+Wind,GB-PMSG,Tb,2010,1.0
+Wind,GB-PMSG,Tb,2011,1.0
+Wind,GB-PMSG,Tb,2012,1.0
+Wind,GB-PMSG,Tb,2013,1.0
+Wind,GB-PMSG,Tb,2014,1.0
+Wind,GB-PMSG,Tb,2015,1.0
+Wind,GB-PMSG,Tb,2016,1.0
+Wind,GB-PMSG,Tb,2017,1.0
+Wind,GB-PMSG,Tb,2018,1.0
+Wind,GB-PMSG,Tb,2019,1.0
+Wind,GB-PMSG,Tb,2020,1.0
+Wind,GB-PMSG,Tb,2021,1.0
+Wind,GB-PMSG,Tb,2022,1.0
+Wind,GB-PMSG,Tb,2023,1.0
+Wind,GB-PMSG,Tb,2024,1.0
+Wind,GB-PMSG,Tb,2025,1.0
+Wind,GB-PMSG,Tb,2026,1.0
+Wind,GB-PMSG,Tb,2027,1.0
+Wind,GB-PMSG,Tb,2028,1.0
+Wind,GB-PMSG,Tb,2029,1.0
+Wind,GB-PMSG,Tb,2030,1.0
+Wind,GB-PMSG,Tb,2031,1.0
+Wind,GB-PMSG,Tb,2032,1.0
+Wind,GB-PMSG,Tb,2033,1.0
+Wind,GB-PMSG,Tb,2034,1.0
+Wind,GB-PMSG,Tb,2035,1.0
+Wind,GB-PMSG,Tb,2036,1.0
+Wind,GB-PMSG,Tb,2037,1.0
+Wind,GB-PMSG,Tb,2038,1.0
+Wind,GB-PMSG,Tb,2039,1.0
+Wind,GB-PMSG,Tb,2040,1.0
+Wind,GB-PMSG,Tb,2041,1.0
+Wind,GB-PMSG,Tb,2042,1.0
+Wind,GB-PMSG,Tb,2043,1.0
+Wind,GB-PMSG,Tb,2044,1.0
+Wind,GB-PMSG,Tb,2045,1.0
+Wind,GB-PMSG,Tb,2046,1.0
+Wind,GB-PMSG,Tb,2047,1.0
+Wind,GB-PMSG,Tb,2048,1.0
+Wind,GB-PMSG,Tb,2049,1.0
+Wind,GB-PMSG,Tb,2050,1.0
+Wind,GB-PMSG,Zn,2000,5500.0
+Wind,GB-PMSG,Zn,2001,5500.0
+Wind,GB-PMSG,Zn,2002,5500.0
+Wind,GB-PMSG,Zn,2003,5500.0
+Wind,GB-PMSG,Zn,2004,5500.0
+Wind,GB-PMSG,Zn,2005,5500.0
+Wind,GB-PMSG,Zn,2006,5500.0
+Wind,GB-PMSG,Zn,2007,5500.0
+Wind,GB-PMSG,Zn,2008,5500.0
+Wind,GB-PMSG,Zn,2009,5500.0
+Wind,GB-PMSG,Zn,2010,5500.0
+Wind,GB-PMSG,Zn,2011,5500.0
+Wind,GB-PMSG,Zn,2012,5500.0
+Wind,GB-PMSG,Zn,2013,5500.0
+Wind,GB-PMSG,Zn,2014,5500.0
+Wind,GB-PMSG,Zn,2015,5500.0
+Wind,GB-PMSG,Zn,2016,5500.0
+Wind,GB-PMSG,Zn,2017,5500.0
+Wind,GB-PMSG,Zn,2018,5500.0
+Wind,GB-PMSG,Zn,2019,5500.0
+Wind,GB-PMSG,Zn,2020,5500.0
+Wind,GB-PMSG,Zn,2021,5500.0
+Wind,GB-PMSG,Zn,2022,5500.0
+Wind,GB-PMSG,Zn,2023,5500.0
+Wind,GB-PMSG,Zn,2024,5500.0
+Wind,GB-PMSG,Zn,2025,5500.0
+Wind,GB-PMSG,Zn,2026,5500.0
+Wind,GB-PMSG,Zn,2027,5500.0
+Wind,GB-PMSG,Zn,2028,5500.0
+Wind,GB-PMSG,Zn,2029,5500.0
+Wind,GB-PMSG,Zn,2030,5500.0
+Wind,GB-PMSG,Zn,2031,5500.0
+Wind,GB-PMSG,Zn,2032,5500.0
+Wind,GB-PMSG,Zn,2033,5500.0
+Wind,GB-PMSG,Zn,2034,5500.0
+Wind,GB-PMSG,Zn,2035,5500.0
+Wind,GB-PMSG,Zn,2036,5500.0
+Wind,GB-PMSG,Zn,2037,5500.0
+Wind,GB-PMSG,Zn,2038,5500.0
+Wind,GB-PMSG,Zn,2039,5500.0
+Wind,GB-PMSG,Zn,2040,5500.0
+Wind,GB-PMSG,Zn,2041,5500.0
+Wind,GB-PMSG,Zn,2042,5500.0
+Wind,GB-PMSG,Zn,2043,5500.0
+Wind,GB-PMSG,Zn,2044,5500.0
+Wind,GB-PMSG,Zn,2045,5500.0
+Wind,GB-PMSG,Zn,2046,5500.0
+Wind,GB-PMSG,Zn,2047,5500.0
+Wind,GB-PMSG,Zn,2048,5500.0
+Wind,GB-PMSG,Zn,2049,5500.0
+Wind,GB-PMSG,Zn,2050,5500.0
+Wind,GB-DFIG,Concrete,2000,355000.0
+Wind,GB-DFIG,Concrete,2001,355000.0
+Wind,GB-DFIG,Concrete,2002,355000.0
+Wind,GB-DFIG,Concrete,2003,355000.0
+Wind,GB-DFIG,Concrete,2004,355000.0
+Wind,GB-DFIG,Concrete,2005,355000.0
+Wind,GB-DFIG,Concrete,2006,355000.0
+Wind,GB-DFIG,Concrete,2007,355000.0
+Wind,GB-DFIG,Concrete,2008,355000.0
+Wind,GB-DFIG,Concrete,2009,355000.0
+Wind,GB-DFIG,Concrete,2010,355000.0
+Wind,GB-DFIG,Concrete,2011,355000.0
+Wind,GB-DFIG,Concrete,2012,355000.0
+Wind,GB-DFIG,Concrete,2013,355000.0
+Wind,GB-DFIG,Concrete,2014,355000.0
+Wind,GB-DFIG,Concrete,2015,355000.0
+Wind,GB-DFIG,Concrete,2016,355000.0
+Wind,GB-DFIG,Concrete,2017,355000.0
+Wind,GB-DFIG,Concrete,2018,355000.0
+Wind,GB-DFIG,Concrete,2019,355000.0
+Wind,GB-DFIG,Concrete,2020,355000.0
+Wind,GB-DFIG,Concrete,2021,355000.0
+Wind,GB-DFIG,Concrete,2022,355000.0
+Wind,GB-DFIG,Concrete,2023,355000.0
+Wind,GB-DFIG,Concrete,2024,355000.0
+Wind,GB-DFIG,Concrete,2025,355000.0
+Wind,GB-DFIG,Concrete,2026,355000.0
+Wind,GB-DFIG,Concrete,2027,355000.0
+Wind,GB-DFIG,Concrete,2028,355000.0
+Wind,GB-DFIG,Concrete,2029,355000.0
+Wind,GB-DFIG,Concrete,2030,355000.0
+Wind,GB-DFIG,Concrete,2031,355000.0
+Wind,GB-DFIG,Concrete,2032,355000.0
+Wind,GB-DFIG,Concrete,2033,355000.0
+Wind,GB-DFIG,Concrete,2034,355000.0
+Wind,GB-DFIG,Concrete,2035,355000.0
+Wind,GB-DFIG,Concrete,2036,355000.0
+Wind,GB-DFIG,Concrete,2037,355000.0
+Wind,GB-DFIG,Concrete,2038,355000.0
+Wind,GB-DFIG,Concrete,2039,355000.0
+Wind,GB-DFIG,Concrete,2040,355000.0
+Wind,GB-DFIG,Concrete,2041,355000.0
+Wind,GB-DFIG,Concrete,2042,355000.0
+Wind,GB-DFIG,Concrete,2043,355000.0
+Wind,GB-DFIG,Concrete,2044,355000.0
+Wind,GB-DFIG,Concrete,2045,355000.0
+Wind,GB-DFIG,Concrete,2046,355000.0
+Wind,GB-DFIG,Concrete,2047,355000.0
+Wind,GB-DFIG,Concrete,2048,355000.0
+Wind,GB-DFIG,Concrete,2049,355000.0
+Wind,GB-DFIG,Concrete,2050,355000.0
+Wind,GB-DFIG,Steel,2000,113000.0
+Wind,GB-DFIG,Steel,2001,113000.0
+Wind,GB-DFIG,Steel,2002,113000.0
+Wind,GB-DFIG,Steel,2003,113000.0
+Wind,GB-DFIG,Steel,2004,113000.0
+Wind,GB-DFIG,Steel,2005,113000.0
+Wind,GB-DFIG,Steel,2006,113000.0
+Wind,GB-DFIG,Steel,2007,113000.0
+Wind,GB-DFIG,Steel,2008,113000.0
+Wind,GB-DFIG,Steel,2009,113000.0
+Wind,GB-DFIG,Steel,2010,113000.0
+Wind,GB-DFIG,Steel,2011,113000.0
+Wind,GB-DFIG,Steel,2012,113000.0
+Wind,GB-DFIG,Steel,2013,113000.0
+Wind,GB-DFIG,Steel,2014,113000.0
+Wind,GB-DFIG,Steel,2015,113000.0
+Wind,GB-DFIG,Steel,2016,113000.0
+Wind,GB-DFIG,Steel,2017,113000.0
+Wind,GB-DFIG,Steel,2018,113000.0
+Wind,GB-DFIG,Steel,2019,113000.0
+Wind,GB-DFIG,Steel,2020,113000.0
+Wind,GB-DFIG,Steel,2021,113000.0
+Wind,GB-DFIG,Steel,2022,113000.0
+Wind,GB-DFIG,Steel,2023,113000.0
+Wind,GB-DFIG,Steel,2024,113000.0
+Wind,GB-DFIG,Steel,2025,113000.0
+Wind,GB-DFIG,Steel,2026,113000.0
+Wind,GB-DFIG,Steel,2027,113000.0
+Wind,GB-DFIG,Steel,2028,113000.0
+Wind,GB-DFIG,Steel,2029,113000.0
+Wind,GB-DFIG,Steel,2030,113000.0
+Wind,GB-DFIG,Steel,2031,113000.0
+Wind,GB-DFIG,Steel,2032,113000.0
+Wind,GB-DFIG,Steel,2033,113000.0
+Wind,GB-DFIG,Steel,2034,113000.0
+Wind,GB-DFIG,Steel,2035,113000.0
+Wind,GB-DFIG,Steel,2036,113000.0
+Wind,GB-DFIG,Steel,2037,113000.0
+Wind,GB-DFIG,Steel,2038,113000.0
+Wind,GB-DFIG,Steel,2039,113000.0
+Wind,GB-DFIG,Steel,2040,113000.0
+Wind,GB-DFIG,Steel,2041,113000.0
+Wind,GB-DFIG,Steel,2042,113000.0
+Wind,GB-DFIG,Steel,2043,113000.0
+Wind,GB-DFIG,Steel,2044,113000.0
+Wind,GB-DFIG,Steel,2045,113000.0
+Wind,GB-DFIG,Steel,2046,113000.0
+Wind,GB-DFIG,Steel,2047,113000.0
+Wind,GB-DFIG,Steel,2048,113000.0
+Wind,GB-DFIG,Steel,2049,113000.0
+Wind,GB-DFIG,Steel,2050,113000.0
+Wind,GB-DFIG,Polymers,2000,4600.0
+Wind,GB-DFIG,Polymers,2001,4600.0
+Wind,GB-DFIG,Polymers,2002,4600.0
+Wind,GB-DFIG,Polymers,2003,4600.0
+Wind,GB-DFIG,Polymers,2004,4600.0
+Wind,GB-DFIG,Polymers,2005,4600.0
+Wind,GB-DFIG,Polymers,2006,4600.0
+Wind,GB-DFIG,Polymers,2007,4600.0
+Wind,GB-DFIG,Polymers,2008,4600.0
+Wind,GB-DFIG,Polymers,2009,4600.0
+Wind,GB-DFIG,Polymers,2010,4600.0
+Wind,GB-DFIG,Polymers,2011,4600.0
+Wind,GB-DFIG,Polymers,2012,4600.0
+Wind,GB-DFIG,Polymers,2013,4600.0
+Wind,GB-DFIG,Polymers,2014,4600.0
+Wind,GB-DFIG,Polymers,2015,4600.0
+Wind,GB-DFIG,Polymers,2016,4600.0
+Wind,GB-DFIG,Polymers,2017,4600.0
+Wind,GB-DFIG,Polymers,2018,4600.0
+Wind,GB-DFIG,Polymers,2019,4600.0
+Wind,GB-DFIG,Polymers,2020,4600.0
+Wind,GB-DFIG,Polymers,2021,4600.0
+Wind,GB-DFIG,Polymers,2022,4600.0
+Wind,GB-DFIG,Polymers,2023,4600.0
+Wind,GB-DFIG,Polymers,2024,4600.0
+Wind,GB-DFIG,Polymers,2025,4600.0
+Wind,GB-DFIG,Polymers,2026,4600.0
+Wind,GB-DFIG,Polymers,2027,4600.0
+Wind,GB-DFIG,Polymers,2028,4600.0
+Wind,GB-DFIG,Polymers,2029,4600.0
+Wind,GB-DFIG,Polymers,2030,4600.0
+Wind,GB-DFIG,Polymers,2031,4600.0
+Wind,GB-DFIG,Polymers,2032,4600.0
+Wind,GB-DFIG,Polymers,2033,4600.0
+Wind,GB-DFIG,Polymers,2034,4600.0
+Wind,GB-DFIG,Polymers,2035,4600.0
+Wind,GB-DFIG,Polymers,2036,4600.0
+Wind,GB-DFIG,Polymers,2037,4600.0
+Wind,GB-DFIG,Polymers,2038,4600.0
+Wind,GB-DFIG,Polymers,2039,4600.0
+Wind,GB-DFIG,Polymers,2040,4600.0
+Wind,GB-DFIG,Polymers,2041,4600.0
+Wind,GB-DFIG,Polymers,2042,4600.0
+Wind,GB-DFIG,Polymers,2043,4600.0
+Wind,GB-DFIG,Polymers,2044,4600.0
+Wind,GB-DFIG,Polymers,2045,4600.0
+Wind,GB-DFIG,Polymers,2046,4600.0
+Wind,GB-DFIG,Polymers,2047,4600.0
+Wind,GB-DFIG,Polymers,2048,4600.0
+Wind,GB-DFIG,Polymers,2049,4600.0
+Wind,GB-DFIG,Polymers,2050,4600.0
+Wind,GB-DFIG,Glass/carbon composites,2000,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2001,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2002,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2003,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2004,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2005,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2006,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2007,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2008,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2009,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2010,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2011,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2012,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2013,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2014,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2015,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2016,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2017,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2018,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2019,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2020,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2021,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2022,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2023,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2024,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2025,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2026,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2027,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2028,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2029,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2030,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2031,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2032,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2033,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2034,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2035,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2036,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2037,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2038,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2039,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2040,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2041,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2042,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2043,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2044,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2045,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2046,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2047,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2048,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2049,7700.0
+Wind,GB-DFIG,Glass/carbon composites,2050,7700.0
+Wind,GB-DFIG,Al,2000,1400.0
+Wind,GB-DFIG,Al,2001,1400.0
+Wind,GB-DFIG,Al,2002,1400.0
+Wind,GB-DFIG,Al,2003,1400.0
+Wind,GB-DFIG,Al,2004,1400.0
+Wind,GB-DFIG,Al,2005,1400.0
+Wind,GB-DFIG,Al,2006,1400.0
+Wind,GB-DFIG,Al,2007,1400.0
+Wind,GB-DFIG,Al,2008,1400.0
+Wind,GB-DFIG,Al,2009,1400.0
+Wind,GB-DFIG,Al,2010,1400.0
+Wind,GB-DFIG,Al,2011,1400.0
+Wind,GB-DFIG,Al,2012,1400.0
+Wind,GB-DFIG,Al,2013,1400.0
+Wind,GB-DFIG,Al,2014,1400.0
+Wind,GB-DFIG,Al,2015,1400.0
+Wind,GB-DFIG,Al,2016,1400.0
+Wind,GB-DFIG,Al,2017,1400.0
+Wind,GB-DFIG,Al,2018,1400.0
+Wind,GB-DFIG,Al,2019,1400.0
+Wind,GB-DFIG,Al,2020,1400.0
+Wind,GB-DFIG,Al,2021,1400.0
+Wind,GB-DFIG,Al,2022,1400.0
+Wind,GB-DFIG,Al,2023,1400.0
+Wind,GB-DFIG,Al,2024,1400.0
+Wind,GB-DFIG,Al,2025,1400.0
+Wind,GB-DFIG,Al,2026,1400.0
+Wind,GB-DFIG,Al,2027,1400.0
+Wind,GB-DFIG,Al,2028,1400.0
+Wind,GB-DFIG,Al,2029,1400.0
+Wind,GB-DFIG,Al,2030,1400.0
+Wind,GB-DFIG,Al,2031,1400.0
+Wind,GB-DFIG,Al,2032,1400.0
+Wind,GB-DFIG,Al,2033,1400.0
+Wind,GB-DFIG,Al,2034,1400.0
+Wind,GB-DFIG,Al,2035,1400.0
+Wind,GB-DFIG,Al,2036,1400.0
+Wind,GB-DFIG,Al,2037,1400.0
+Wind,GB-DFIG,Al,2038,1400.0
+Wind,GB-DFIG,Al,2039,1400.0
+Wind,GB-DFIG,Al,2040,1400.0
+Wind,GB-DFIG,Al,2041,1400.0
+Wind,GB-DFIG,Al,2042,1400.0
+Wind,GB-DFIG,Al,2043,1400.0
+Wind,GB-DFIG,Al,2044,1400.0
+Wind,GB-DFIG,Al,2045,1400.0
+Wind,GB-DFIG,Al,2046,1400.0
+Wind,GB-DFIG,Al,2047,1400.0
+Wind,GB-DFIG,Al,2048,1400.0
+Wind,GB-DFIG,Al,2049,1400.0
+Wind,GB-DFIG,Al,2050,1400.0
+Wind,GB-DFIG,B,2000,0.0
+Wind,GB-DFIG,B,2001,0.0
+Wind,GB-DFIG,B,2002,0.0
+Wind,GB-DFIG,B,2003,0.0
+Wind,GB-DFIG,B,2004,0.0
+Wind,GB-DFIG,B,2005,0.0
+Wind,GB-DFIG,B,2006,0.0
+Wind,GB-DFIG,B,2007,0.0
+Wind,GB-DFIG,B,2008,0.0
+Wind,GB-DFIG,B,2009,0.0
+Wind,GB-DFIG,B,2010,0.0
+Wind,GB-DFIG,B,2011,0.0
+Wind,GB-DFIG,B,2012,0.0
+Wind,GB-DFIG,B,2013,0.0
+Wind,GB-DFIG,B,2014,0.0
+Wind,GB-DFIG,B,2015,0.0
+Wind,GB-DFIG,B,2016,0.0
+Wind,GB-DFIG,B,2017,0.0
+Wind,GB-DFIG,B,2018,0.0
+Wind,GB-DFIG,B,2019,0.0
+Wind,GB-DFIG,B,2020,0.0
+Wind,GB-DFIG,B,2021,0.0
+Wind,GB-DFIG,B,2022,0.0
+Wind,GB-DFIG,B,2023,0.0
+Wind,GB-DFIG,B,2024,0.0
+Wind,GB-DFIG,B,2025,0.0
+Wind,GB-DFIG,B,2026,0.0
+Wind,GB-DFIG,B,2027,0.0
+Wind,GB-DFIG,B,2028,0.0
+Wind,GB-DFIG,B,2029,0.0
+Wind,GB-DFIG,B,2030,0.0
+Wind,GB-DFIG,B,2031,0.0
+Wind,GB-DFIG,B,2032,0.0
+Wind,GB-DFIG,B,2033,0.0
+Wind,GB-DFIG,B,2034,0.0
+Wind,GB-DFIG,B,2035,0.0
+Wind,GB-DFIG,B,2036,0.0
+Wind,GB-DFIG,B,2037,0.0
+Wind,GB-DFIG,B,2038,0.0
+Wind,GB-DFIG,B,2039,0.0
+Wind,GB-DFIG,B,2040,0.0
+Wind,GB-DFIG,B,2041,0.0
+Wind,GB-DFIG,B,2042,0.0
+Wind,GB-DFIG,B,2043,0.0
+Wind,GB-DFIG,B,2044,0.0
+Wind,GB-DFIG,B,2045,0.0
+Wind,GB-DFIG,B,2046,0.0
+Wind,GB-DFIG,B,2047,0.0
+Wind,GB-DFIG,B,2048,0.0
+Wind,GB-DFIG,B,2049,0.0
+Wind,GB-DFIG,B,2050,0.0
+Wind,GB-DFIG,Cr,2000,470.0
+Wind,GB-DFIG,Cr,2001,470.0
+Wind,GB-DFIG,Cr,2002,470.0
+Wind,GB-DFIG,Cr,2003,470.0
+Wind,GB-DFIG,Cr,2004,470.0
+Wind,GB-DFIG,Cr,2005,470.0
+Wind,GB-DFIG,Cr,2006,470.0
+Wind,GB-DFIG,Cr,2007,470.0
+Wind,GB-DFIG,Cr,2008,470.0
+Wind,GB-DFIG,Cr,2009,470.0
+Wind,GB-DFIG,Cr,2010,470.0
+Wind,GB-DFIG,Cr,2011,470.0
+Wind,GB-DFIG,Cr,2012,470.0
+Wind,GB-DFIG,Cr,2013,470.0
+Wind,GB-DFIG,Cr,2014,470.0
+Wind,GB-DFIG,Cr,2015,470.0
+Wind,GB-DFIG,Cr,2016,470.0
+Wind,GB-DFIG,Cr,2017,470.0
+Wind,GB-DFIG,Cr,2018,470.0
+Wind,GB-DFIG,Cr,2019,470.0
+Wind,GB-DFIG,Cr,2020,470.0
+Wind,GB-DFIG,Cr,2021,470.0
+Wind,GB-DFIG,Cr,2022,470.0
+Wind,GB-DFIG,Cr,2023,470.0
+Wind,GB-DFIG,Cr,2024,470.0
+Wind,GB-DFIG,Cr,2025,470.0
+Wind,GB-DFIG,Cr,2026,470.0
+Wind,GB-DFIG,Cr,2027,470.0
+Wind,GB-DFIG,Cr,2028,470.0
+Wind,GB-DFIG,Cr,2029,470.0
+Wind,GB-DFIG,Cr,2030,470.0
+Wind,GB-DFIG,Cr,2031,470.0
+Wind,GB-DFIG,Cr,2032,470.0
+Wind,GB-DFIG,Cr,2033,470.0
+Wind,GB-DFIG,Cr,2034,470.0
+Wind,GB-DFIG,Cr,2035,470.0
+Wind,GB-DFIG,Cr,2036,470.0
+Wind,GB-DFIG,Cr,2037,470.0
+Wind,GB-DFIG,Cr,2038,470.0
+Wind,GB-DFIG,Cr,2039,470.0
+Wind,GB-DFIG,Cr,2040,470.0
+Wind,GB-DFIG,Cr,2041,470.0
+Wind,GB-DFIG,Cr,2042,470.0
+Wind,GB-DFIG,Cr,2043,470.0
+Wind,GB-DFIG,Cr,2044,470.0
+Wind,GB-DFIG,Cr,2045,470.0
+Wind,GB-DFIG,Cr,2046,470.0
+Wind,GB-DFIG,Cr,2047,470.0
+Wind,GB-DFIG,Cr,2048,470.0
+Wind,GB-DFIG,Cr,2049,470.0
+Wind,GB-DFIG,Cr,2050,470.0
+Wind,GB-DFIG,Cu,2000,1400.0
+Wind,GB-DFIG,Cu,2001,1400.0
+Wind,GB-DFIG,Cu,2002,1400.0
+Wind,GB-DFIG,Cu,2003,1400.0
+Wind,GB-DFIG,Cu,2004,1400.0
+Wind,GB-DFIG,Cu,2005,1400.0
+Wind,GB-DFIG,Cu,2006,1400.0
+Wind,GB-DFIG,Cu,2007,1400.0
+Wind,GB-DFIG,Cu,2008,1400.0
+Wind,GB-DFIG,Cu,2009,1400.0
+Wind,GB-DFIG,Cu,2010,1400.0
+Wind,GB-DFIG,Cu,2011,1400.0
+Wind,GB-DFIG,Cu,2012,1400.0
+Wind,GB-DFIG,Cu,2013,1400.0
+Wind,GB-DFIG,Cu,2014,1400.0
+Wind,GB-DFIG,Cu,2015,1400.0
+Wind,GB-DFIG,Cu,2016,1400.0
+Wind,GB-DFIG,Cu,2017,1400.0
+Wind,GB-DFIG,Cu,2018,1400.0
+Wind,GB-DFIG,Cu,2019,1400.0
+Wind,GB-DFIG,Cu,2020,1400.0
+Wind,GB-DFIG,Cu,2021,1400.0
+Wind,GB-DFIG,Cu,2022,1400.0
+Wind,GB-DFIG,Cu,2023,1400.0
+Wind,GB-DFIG,Cu,2024,1400.0
+Wind,GB-DFIG,Cu,2025,1400.0
+Wind,GB-DFIG,Cu,2026,1400.0
+Wind,GB-DFIG,Cu,2027,1400.0
+Wind,GB-DFIG,Cu,2028,1400.0
+Wind,GB-DFIG,Cu,2029,1400.0
+Wind,GB-DFIG,Cu,2030,1400.0
+Wind,GB-DFIG,Cu,2031,1400.0
+Wind,GB-DFIG,Cu,2032,1400.0
+Wind,GB-DFIG,Cu,2033,1400.0
+Wind,GB-DFIG,Cu,2034,1400.0
+Wind,GB-DFIG,Cu,2035,1400.0
+Wind,GB-DFIG,Cu,2036,1400.0
+Wind,GB-DFIG,Cu,2037,1400.0
+Wind,GB-DFIG,Cu,2038,1400.0
+Wind,GB-DFIG,Cu,2039,1400.0
+Wind,GB-DFIG,Cu,2040,1400.0
+Wind,GB-DFIG,Cu,2041,1400.0
+Wind,GB-DFIG,Cu,2042,1400.0
+Wind,GB-DFIG,Cu,2043,1400.0
+Wind,GB-DFIG,Cu,2044,1400.0
+Wind,GB-DFIG,Cu,2045,1400.0
+Wind,GB-DFIG,Cu,2046,1400.0
+Wind,GB-DFIG,Cu,2047,1400.0
+Wind,GB-DFIG,Cu,2048,1400.0
+Wind,GB-DFIG,Cu,2049,1400.0
+Wind,GB-DFIG,Cu,2050,1400.0
+Wind,GB-DFIG,Dy,2000,2.0
+Wind,GB-DFIG,Dy,2001,2.0
+Wind,GB-DFIG,Dy,2002,2.0
+Wind,GB-DFIG,Dy,2003,2.0
+Wind,GB-DFIG,Dy,2004,2.0
+Wind,GB-DFIG,Dy,2005,2.0
+Wind,GB-DFIG,Dy,2006,2.0
+Wind,GB-DFIG,Dy,2007,2.0
+Wind,GB-DFIG,Dy,2008,2.0
+Wind,GB-DFIG,Dy,2009,2.0
+Wind,GB-DFIG,Dy,2010,2.0
+Wind,GB-DFIG,Dy,2011,2.0
+Wind,GB-DFIG,Dy,2012,2.0
+Wind,GB-DFIG,Dy,2013,2.0
+Wind,GB-DFIG,Dy,2014,2.0
+Wind,GB-DFIG,Dy,2015,2.0
+Wind,GB-DFIG,Dy,2016,2.0
+Wind,GB-DFIG,Dy,2017,2.0
+Wind,GB-DFIG,Dy,2018,2.0
+Wind,GB-DFIG,Dy,2019,2.0
+Wind,GB-DFIG,Dy,2020,2.0
+Wind,GB-DFIG,Dy,2021,2.0
+Wind,GB-DFIG,Dy,2022,2.0
+Wind,GB-DFIG,Dy,2023,2.0
+Wind,GB-DFIG,Dy,2024,2.0
+Wind,GB-DFIG,Dy,2025,2.0
+Wind,GB-DFIG,Dy,2026,2.0
+Wind,GB-DFIG,Dy,2027,2.0
+Wind,GB-DFIG,Dy,2028,2.0
+Wind,GB-DFIG,Dy,2029,2.0
+Wind,GB-DFIG,Dy,2030,2.0
+Wind,GB-DFIG,Dy,2031,2.0
+Wind,GB-DFIG,Dy,2032,2.0
+Wind,GB-DFIG,Dy,2033,2.0
+Wind,GB-DFIG,Dy,2034,2.0
+Wind,GB-DFIG,Dy,2035,2.0
+Wind,GB-DFIG,Dy,2036,2.0
+Wind,GB-DFIG,Dy,2037,2.0
+Wind,GB-DFIG,Dy,2038,2.0
+Wind,GB-DFIG,Dy,2039,2.0
+Wind,GB-DFIG,Dy,2040,2.0
+Wind,GB-DFIG,Dy,2041,2.0
+Wind,GB-DFIG,Dy,2042,2.0
+Wind,GB-DFIG,Dy,2043,2.0
+Wind,GB-DFIG,Dy,2044,2.0
+Wind,GB-DFIG,Dy,2045,2.0
+Wind,GB-DFIG,Dy,2046,2.0
+Wind,GB-DFIG,Dy,2047,2.0
+Wind,GB-DFIG,Dy,2048,2.0
+Wind,GB-DFIG,Dy,2049,2.0
+Wind,GB-DFIG,Dy,2050,2.0
+Wind,GB-DFIG,Fe,2000,18000.0
+Wind,GB-DFIG,Fe,2001,18000.0
+Wind,GB-DFIG,Fe,2002,18000.0
+Wind,GB-DFIG,Fe,2003,18000.0
+Wind,GB-DFIG,Fe,2004,18000.0
+Wind,GB-DFIG,Fe,2005,18000.0
+Wind,GB-DFIG,Fe,2006,18000.0
+Wind,GB-DFIG,Fe,2007,18000.0
+Wind,GB-DFIG,Fe,2008,18000.0
+Wind,GB-DFIG,Fe,2009,18000.0
+Wind,GB-DFIG,Fe,2010,18000.0
+Wind,GB-DFIG,Fe,2011,18000.0
+Wind,GB-DFIG,Fe,2012,18000.0
+Wind,GB-DFIG,Fe,2013,18000.0
+Wind,GB-DFIG,Fe,2014,18000.0
+Wind,GB-DFIG,Fe,2015,18000.0
+Wind,GB-DFIG,Fe,2016,18000.0
+Wind,GB-DFIG,Fe,2017,18000.0
+Wind,GB-DFIG,Fe,2018,18000.0
+Wind,GB-DFIG,Fe,2019,18000.0
+Wind,GB-DFIG,Fe,2020,18000.0
+Wind,GB-DFIG,Fe,2021,18000.0
+Wind,GB-DFIG,Fe,2022,18000.0
+Wind,GB-DFIG,Fe,2023,18000.0
+Wind,GB-DFIG,Fe,2024,18000.0
+Wind,GB-DFIG,Fe,2025,18000.0
+Wind,GB-DFIG,Fe,2026,18000.0
+Wind,GB-DFIG,Fe,2027,18000.0
+Wind,GB-DFIG,Fe,2028,18000.0
+Wind,GB-DFIG,Fe,2029,18000.0
+Wind,GB-DFIG,Fe,2030,18000.0
+Wind,GB-DFIG,Fe,2031,18000.0
+Wind,GB-DFIG,Fe,2032,18000.0
+Wind,GB-DFIG,Fe,2033,18000.0
+Wind,GB-DFIG,Fe,2034,18000.0
+Wind,GB-DFIG,Fe,2035,18000.0
+Wind,GB-DFIG,Fe,2036,18000.0
+Wind,GB-DFIG,Fe,2037,18000.0
+Wind,GB-DFIG,Fe,2038,18000.0
+Wind,GB-DFIG,Fe,2039,18000.0
+Wind,GB-DFIG,Fe,2040,18000.0
+Wind,GB-DFIG,Fe,2041,18000.0
+Wind,GB-DFIG,Fe,2042,18000.0
+Wind,GB-DFIG,Fe,2043,18000.0
+Wind,GB-DFIG,Fe,2044,18000.0
+Wind,GB-DFIG,Fe,2045,18000.0
+Wind,GB-DFIG,Fe,2046,18000.0
+Wind,GB-DFIG,Fe,2047,18000.0
+Wind,GB-DFIG,Fe,2048,18000.0
+Wind,GB-DFIG,Fe,2049,18000.0
+Wind,GB-DFIG,Fe,2050,18000.0
+Wind,GB-DFIG,Mn,2000,780.0
+Wind,GB-DFIG,Mn,2001,780.0
+Wind,GB-DFIG,Mn,2002,780.0
+Wind,GB-DFIG,Mn,2003,780.0
+Wind,GB-DFIG,Mn,2004,780.0
+Wind,GB-DFIG,Mn,2005,780.0
+Wind,GB-DFIG,Mn,2006,780.0
+Wind,GB-DFIG,Mn,2007,780.0
+Wind,GB-DFIG,Mn,2008,780.0
+Wind,GB-DFIG,Mn,2009,780.0
+Wind,GB-DFIG,Mn,2010,780.0
+Wind,GB-DFIG,Mn,2011,780.0
+Wind,GB-DFIG,Mn,2012,780.0
+Wind,GB-DFIG,Mn,2013,780.0
+Wind,GB-DFIG,Mn,2014,780.0
+Wind,GB-DFIG,Mn,2015,780.0
+Wind,GB-DFIG,Mn,2016,780.0
+Wind,GB-DFIG,Mn,2017,780.0
+Wind,GB-DFIG,Mn,2018,780.0
+Wind,GB-DFIG,Mn,2019,780.0
+Wind,GB-DFIG,Mn,2020,780.0
+Wind,GB-DFIG,Mn,2021,780.0
+Wind,GB-DFIG,Mn,2022,780.0
+Wind,GB-DFIG,Mn,2023,780.0
+Wind,GB-DFIG,Mn,2024,780.0
+Wind,GB-DFIG,Mn,2025,780.0
+Wind,GB-DFIG,Mn,2026,780.0
+Wind,GB-DFIG,Mn,2027,780.0
+Wind,GB-DFIG,Mn,2028,780.0
+Wind,GB-DFIG,Mn,2029,780.0
+Wind,GB-DFIG,Mn,2030,780.0
+Wind,GB-DFIG,Mn,2031,780.0
+Wind,GB-DFIG,Mn,2032,780.0
+Wind,GB-DFIG,Mn,2033,780.0
+Wind,GB-DFIG,Mn,2034,780.0
+Wind,GB-DFIG,Mn,2035,780.0
+Wind,GB-DFIG,Mn,2036,780.0
+Wind,GB-DFIG,Mn,2037,780.0
+Wind,GB-DFIG,Mn,2038,780.0
+Wind,GB-DFIG,Mn,2039,780.0
+Wind,GB-DFIG,Mn,2040,780.0
+Wind,GB-DFIG,Mn,2041,780.0
+Wind,GB-DFIG,Mn,2042,780.0
+Wind,GB-DFIG,Mn,2043,780.0
+Wind,GB-DFIG,Mn,2044,780.0
+Wind,GB-DFIG,Mn,2045,780.0
+Wind,GB-DFIG,Mn,2046,780.0
+Wind,GB-DFIG,Mn,2047,780.0
+Wind,GB-DFIG,Mn,2048,780.0
+Wind,GB-DFIG,Mn,2049,780.0
+Wind,GB-DFIG,Mn,2050,780.0
+Wind,GB-DFIG,Mo,2000,99.0
+Wind,GB-DFIG,Mo,2001,99.0
+Wind,GB-DFIG,Mo,2002,99.0
+Wind,GB-DFIG,Mo,2003,99.0
+Wind,GB-DFIG,Mo,2004,99.0
+Wind,GB-DFIG,Mo,2005,99.0
+Wind,GB-DFIG,Mo,2006,99.0
+Wind,GB-DFIG,Mo,2007,99.0
+Wind,GB-DFIG,Mo,2008,99.0
+Wind,GB-DFIG,Mo,2009,99.0
+Wind,GB-DFIG,Mo,2010,99.0
+Wind,GB-DFIG,Mo,2011,99.0
+Wind,GB-DFIG,Mo,2012,99.0
+Wind,GB-DFIG,Mo,2013,99.0
+Wind,GB-DFIG,Mo,2014,99.0
+Wind,GB-DFIG,Mo,2015,99.0
+Wind,GB-DFIG,Mo,2016,99.0
+Wind,GB-DFIG,Mo,2017,99.0
+Wind,GB-DFIG,Mo,2018,99.0
+Wind,GB-DFIG,Mo,2019,99.0
+Wind,GB-DFIG,Mo,2020,99.0
+Wind,GB-DFIG,Mo,2021,99.0
+Wind,GB-DFIG,Mo,2022,99.0
+Wind,GB-DFIG,Mo,2023,99.0
+Wind,GB-DFIG,Mo,2024,99.0
+Wind,GB-DFIG,Mo,2025,99.0
+Wind,GB-DFIG,Mo,2026,99.0
+Wind,GB-DFIG,Mo,2027,99.0
+Wind,GB-DFIG,Mo,2028,99.0
+Wind,GB-DFIG,Mo,2029,99.0
+Wind,GB-DFIG,Mo,2030,99.0
+Wind,GB-DFIG,Mo,2031,99.0
+Wind,GB-DFIG,Mo,2032,99.0
+Wind,GB-DFIG,Mo,2033,99.0
+Wind,GB-DFIG,Mo,2034,99.0
+Wind,GB-DFIG,Mo,2035,99.0
+Wind,GB-DFIG,Mo,2036,99.0
+Wind,GB-DFIG,Mo,2037,99.0
+Wind,GB-DFIG,Mo,2038,99.0
+Wind,GB-DFIG,Mo,2039,99.0
+Wind,GB-DFIG,Mo,2040,99.0
+Wind,GB-DFIG,Mo,2041,99.0
+Wind,GB-DFIG,Mo,2042,99.0
+Wind,GB-DFIG,Mo,2043,99.0
+Wind,GB-DFIG,Mo,2044,99.0
+Wind,GB-DFIG,Mo,2045,99.0
+Wind,GB-DFIG,Mo,2046,99.0
+Wind,GB-DFIG,Mo,2047,99.0
+Wind,GB-DFIG,Mo,2048,99.0
+Wind,GB-DFIG,Mo,2049,99.0
+Wind,GB-DFIG,Mo,2050,99.0
+Wind,GB-DFIG,Nd,2000,12.0
+Wind,GB-DFIG,Nd,2001,12.0
+Wind,GB-DFIG,Nd,2002,12.0
+Wind,GB-DFIG,Nd,2003,12.0
+Wind,GB-DFIG,Nd,2004,12.0
+Wind,GB-DFIG,Nd,2005,12.0
+Wind,GB-DFIG,Nd,2006,12.0
+Wind,GB-DFIG,Nd,2007,12.0
+Wind,GB-DFIG,Nd,2008,12.0
+Wind,GB-DFIG,Nd,2009,12.0
+Wind,GB-DFIG,Nd,2010,12.0
+Wind,GB-DFIG,Nd,2011,12.0
+Wind,GB-DFIG,Nd,2012,12.0
+Wind,GB-DFIG,Nd,2013,12.0
+Wind,GB-DFIG,Nd,2014,12.0
+Wind,GB-DFIG,Nd,2015,12.0
+Wind,GB-DFIG,Nd,2016,12.0
+Wind,GB-DFIG,Nd,2017,12.0
+Wind,GB-DFIG,Nd,2018,12.0
+Wind,GB-DFIG,Nd,2019,12.0
+Wind,GB-DFIG,Nd,2020,12.0
+Wind,GB-DFIG,Nd,2021,12.0
+Wind,GB-DFIG,Nd,2022,12.0
+Wind,GB-DFIG,Nd,2023,12.0
+Wind,GB-DFIG,Nd,2024,12.0
+Wind,GB-DFIG,Nd,2025,12.0
+Wind,GB-DFIG,Nd,2026,12.0
+Wind,GB-DFIG,Nd,2027,12.0
+Wind,GB-DFIG,Nd,2028,12.0
+Wind,GB-DFIG,Nd,2029,12.0
+Wind,GB-DFIG,Nd,2030,12.0
+Wind,GB-DFIG,Nd,2031,12.0
+Wind,GB-DFIG,Nd,2032,12.0
+Wind,GB-DFIG,Nd,2033,12.0
+Wind,GB-DFIG,Nd,2034,12.0
+Wind,GB-DFIG,Nd,2035,12.0
+Wind,GB-DFIG,Nd,2036,12.0
+Wind,GB-DFIG,Nd,2037,12.0
+Wind,GB-DFIG,Nd,2038,12.0
+Wind,GB-DFIG,Nd,2039,12.0
+Wind,GB-DFIG,Nd,2040,12.0
+Wind,GB-DFIG,Nd,2041,12.0
+Wind,GB-DFIG,Nd,2042,12.0
+Wind,GB-DFIG,Nd,2043,12.0
+Wind,GB-DFIG,Nd,2044,12.0
+Wind,GB-DFIG,Nd,2045,12.0
+Wind,GB-DFIG,Nd,2046,12.0
+Wind,GB-DFIG,Nd,2047,12.0
+Wind,GB-DFIG,Nd,2048,12.0
+Wind,GB-DFIG,Nd,2049,12.0
+Wind,GB-DFIG,Nd,2050,12.0
+Wind,GB-DFIG,Ni,2000,430.0
+Wind,GB-DFIG,Ni,2001,430.0
+Wind,GB-DFIG,Ni,2002,430.0
+Wind,GB-DFIG,Ni,2003,430.0
+Wind,GB-DFIG,Ni,2004,430.0
+Wind,GB-DFIG,Ni,2005,430.0
+Wind,GB-DFIG,Ni,2006,430.0
+Wind,GB-DFIG,Ni,2007,430.0
+Wind,GB-DFIG,Ni,2008,430.0
+Wind,GB-DFIG,Ni,2009,430.0
+Wind,GB-DFIG,Ni,2010,430.0
+Wind,GB-DFIG,Ni,2011,430.0
+Wind,GB-DFIG,Ni,2012,430.0
+Wind,GB-DFIG,Ni,2013,430.0
+Wind,GB-DFIG,Ni,2014,430.0
+Wind,GB-DFIG,Ni,2015,430.0
+Wind,GB-DFIG,Ni,2016,430.0
+Wind,GB-DFIG,Ni,2017,430.0
+Wind,GB-DFIG,Ni,2018,430.0
+Wind,GB-DFIG,Ni,2019,430.0
+Wind,GB-DFIG,Ni,2020,430.0
+Wind,GB-DFIG,Ni,2021,430.0
+Wind,GB-DFIG,Ni,2022,430.0
+Wind,GB-DFIG,Ni,2023,430.0
+Wind,GB-DFIG,Ni,2024,430.0
+Wind,GB-DFIG,Ni,2025,430.0
+Wind,GB-DFIG,Ni,2026,430.0
+Wind,GB-DFIG,Ni,2027,430.0
+Wind,GB-DFIG,Ni,2028,430.0
+Wind,GB-DFIG,Ni,2029,430.0
+Wind,GB-DFIG,Ni,2030,430.0
+Wind,GB-DFIG,Ni,2031,430.0
+Wind,GB-DFIG,Ni,2032,430.0
+Wind,GB-DFIG,Ni,2033,430.0
+Wind,GB-DFIG,Ni,2034,430.0
+Wind,GB-DFIG,Ni,2035,430.0
+Wind,GB-DFIG,Ni,2036,430.0
+Wind,GB-DFIG,Ni,2037,430.0
+Wind,GB-DFIG,Ni,2038,430.0
+Wind,GB-DFIG,Ni,2039,430.0
+Wind,GB-DFIG,Ni,2040,430.0
+Wind,GB-DFIG,Ni,2041,430.0
+Wind,GB-DFIG,Ni,2042,430.0
+Wind,GB-DFIG,Ni,2043,430.0
+Wind,GB-DFIG,Ni,2044,430.0
+Wind,GB-DFIG,Ni,2045,430.0
+Wind,GB-DFIG,Ni,2046,430.0
+Wind,GB-DFIG,Ni,2047,430.0
+Wind,GB-DFIG,Ni,2048,430.0
+Wind,GB-DFIG,Ni,2049,430.0
+Wind,GB-DFIG,Ni,2050,430.0
+Wind,GB-DFIG,Pr,2000,0.0
+Wind,GB-DFIG,Pr,2001,0.0
+Wind,GB-DFIG,Pr,2002,0.0
+Wind,GB-DFIG,Pr,2003,0.0
+Wind,GB-DFIG,Pr,2004,0.0
+Wind,GB-DFIG,Pr,2005,0.0
+Wind,GB-DFIG,Pr,2006,0.0
+Wind,GB-DFIG,Pr,2007,0.0
+Wind,GB-DFIG,Pr,2008,0.0
+Wind,GB-DFIG,Pr,2009,0.0
+Wind,GB-DFIG,Pr,2010,0.0
+Wind,GB-DFIG,Pr,2011,0.0
+Wind,GB-DFIG,Pr,2012,0.0
+Wind,GB-DFIG,Pr,2013,0.0
+Wind,GB-DFIG,Pr,2014,0.0
+Wind,GB-DFIG,Pr,2015,0.0
+Wind,GB-DFIG,Pr,2016,0.0
+Wind,GB-DFIG,Pr,2017,0.0
+Wind,GB-DFIG,Pr,2018,0.0
+Wind,GB-DFIG,Pr,2019,0.0
+Wind,GB-DFIG,Pr,2020,0.0
+Wind,GB-DFIG,Pr,2021,0.0
+Wind,GB-DFIG,Pr,2022,0.0
+Wind,GB-DFIG,Pr,2023,0.0
+Wind,GB-DFIG,Pr,2024,0.0
+Wind,GB-DFIG,Pr,2025,0.0
+Wind,GB-DFIG,Pr,2026,0.0
+Wind,GB-DFIG,Pr,2027,0.0
+Wind,GB-DFIG,Pr,2028,0.0
+Wind,GB-DFIG,Pr,2029,0.0
+Wind,GB-DFIG,Pr,2030,0.0
+Wind,GB-DFIG,Pr,2031,0.0
+Wind,GB-DFIG,Pr,2032,0.0
+Wind,GB-DFIG,Pr,2033,0.0
+Wind,GB-DFIG,Pr,2034,0.0
+Wind,GB-DFIG,Pr,2035,0.0
+Wind,GB-DFIG,Pr,2036,0.0
+Wind,GB-DFIG,Pr,2037,0.0
+Wind,GB-DFIG,Pr,2038,0.0
+Wind,GB-DFIG,Pr,2039,0.0
+Wind,GB-DFIG,Pr,2040,0.0
+Wind,GB-DFIG,Pr,2041,0.0
+Wind,GB-DFIG,Pr,2042,0.0
+Wind,GB-DFIG,Pr,2043,0.0
+Wind,GB-DFIG,Pr,2044,0.0
+Wind,GB-DFIG,Pr,2045,0.0
+Wind,GB-DFIG,Pr,2046,0.0
+Wind,GB-DFIG,Pr,2047,0.0
+Wind,GB-DFIG,Pr,2048,0.0
+Wind,GB-DFIG,Pr,2049,0.0
+Wind,GB-DFIG,Pr,2050,0.0
+Wind,GB-DFIG,Tb,2000,0.0
+Wind,GB-DFIG,Tb,2001,0.0
+Wind,GB-DFIG,Tb,2002,0.0
+Wind,GB-DFIG,Tb,2003,0.0
+Wind,GB-DFIG,Tb,2004,0.0
+Wind,GB-DFIG,Tb,2005,0.0
+Wind,GB-DFIG,Tb,2006,0.0
+Wind,GB-DFIG,Tb,2007,0.0
+Wind,GB-DFIG,Tb,2008,0.0
+Wind,GB-DFIG,Tb,2009,0.0
+Wind,GB-DFIG,Tb,2010,0.0
+Wind,GB-DFIG,Tb,2011,0.0
+Wind,GB-DFIG,Tb,2012,0.0
+Wind,GB-DFIG,Tb,2013,0.0
+Wind,GB-DFIG,Tb,2014,0.0
+Wind,GB-DFIG,Tb,2015,0.0
+Wind,GB-DFIG,Tb,2016,0.0
+Wind,GB-DFIG,Tb,2017,0.0
+Wind,GB-DFIG,Tb,2018,0.0
+Wind,GB-DFIG,Tb,2019,0.0
+Wind,GB-DFIG,Tb,2020,0.0
+Wind,GB-DFIG,Tb,2021,0.0
+Wind,GB-DFIG,Tb,2022,0.0
+Wind,GB-DFIG,Tb,2023,0.0
+Wind,GB-DFIG,Tb,2024,0.0
+Wind,GB-DFIG,Tb,2025,0.0
+Wind,GB-DFIG,Tb,2026,0.0
+Wind,GB-DFIG,Tb,2027,0.0
+Wind,GB-DFIG,Tb,2028,0.0
+Wind,GB-DFIG,Tb,2029,0.0
+Wind,GB-DFIG,Tb,2030,0.0
+Wind,GB-DFIG,Tb,2031,0.0
+Wind,GB-DFIG,Tb,2032,0.0
+Wind,GB-DFIG,Tb,2033,0.0
+Wind,GB-DFIG,Tb,2034,0.0
+Wind,GB-DFIG,Tb,2035,0.0
+Wind,GB-DFIG,Tb,2036,0.0
+Wind,GB-DFIG,Tb,2037,0.0
+Wind,GB-DFIG,Tb,2038,0.0
+Wind,GB-DFIG,Tb,2039,0.0
+Wind,GB-DFIG,Tb,2040,0.0
+Wind,GB-DFIG,Tb,2041,0.0
+Wind,GB-DFIG,Tb,2042,0.0
+Wind,GB-DFIG,Tb,2043,0.0
+Wind,GB-DFIG,Tb,2044,0.0
+Wind,GB-DFIG,Tb,2045,0.0
+Wind,GB-DFIG,Tb,2046,0.0
+Wind,GB-DFIG,Tb,2047,0.0
+Wind,GB-DFIG,Tb,2048,0.0
+Wind,GB-DFIG,Tb,2049,0.0
+Wind,GB-DFIG,Tb,2050,0.0
+Wind,GB-DFIG,Zn,2000,5500.0
+Wind,GB-DFIG,Zn,2001,5500.0
+Wind,GB-DFIG,Zn,2002,5500.0
+Wind,GB-DFIG,Zn,2003,5500.0
+Wind,GB-DFIG,Zn,2004,5500.0
+Wind,GB-DFIG,Zn,2005,5500.0
+Wind,GB-DFIG,Zn,2006,5500.0
+Wind,GB-DFIG,Zn,2007,5500.0
+Wind,GB-DFIG,Zn,2008,5500.0
+Wind,GB-DFIG,Zn,2009,5500.0
+Wind,GB-DFIG,Zn,2010,5500.0
+Wind,GB-DFIG,Zn,2011,5500.0
+Wind,GB-DFIG,Zn,2012,5500.0
+Wind,GB-DFIG,Zn,2013,5500.0
+Wind,GB-DFIG,Zn,2014,5500.0
+Wind,GB-DFIG,Zn,2015,5500.0
+Wind,GB-DFIG,Zn,2016,5500.0
+Wind,GB-DFIG,Zn,2017,5500.0
+Wind,GB-DFIG,Zn,2018,5500.0
+Wind,GB-DFIG,Zn,2019,5500.0
+Wind,GB-DFIG,Zn,2020,5500.0
+Wind,GB-DFIG,Zn,2021,5500.0
+Wind,GB-DFIG,Zn,2022,5500.0
+Wind,GB-DFIG,Zn,2023,5500.0
+Wind,GB-DFIG,Zn,2024,5500.0
+Wind,GB-DFIG,Zn,2025,5500.0
+Wind,GB-DFIG,Zn,2026,5500.0
+Wind,GB-DFIG,Zn,2027,5500.0
+Wind,GB-DFIG,Zn,2028,5500.0
+Wind,GB-DFIG,Zn,2029,5500.0
+Wind,GB-DFIG,Zn,2030,5500.0
+Wind,GB-DFIG,Zn,2031,5500.0
+Wind,GB-DFIG,Zn,2032,5500.0
+Wind,GB-DFIG,Zn,2033,5500.0
+Wind,GB-DFIG,Zn,2034,5500.0
+Wind,GB-DFIG,Zn,2035,5500.0
+Wind,GB-DFIG,Zn,2036,5500.0
+Wind,GB-DFIG,Zn,2037,5500.0
+Wind,GB-DFIG,Zn,2038,5500.0
+Wind,GB-DFIG,Zn,2039,5500.0
+Wind,GB-DFIG,Zn,2040,5500.0
+Wind,GB-DFIG,Zn,2041,5500.0
+Wind,GB-DFIG,Zn,2042,5500.0
+Wind,GB-DFIG,Zn,2043,5500.0
+Wind,GB-DFIG,Zn,2044,5500.0
+Wind,GB-DFIG,Zn,2045,5500.0
+Wind,GB-DFIG,Zn,2046,5500.0
+Wind,GB-DFIG,Zn,2047,5500.0
+Wind,GB-DFIG,Zn,2048,5500.0
+Wind,GB-DFIG,Zn,2049,5500.0
+Wind,GB-DFIG,Zn,2050,5500.0

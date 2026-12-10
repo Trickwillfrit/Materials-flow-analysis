@@ -1,0 +1,7 @@
+Material,Supply_mix,Primary_routes,Low,High,Reference_ID,Basis
+Steel,2.18,2.66,0.71,2.66,WSA25,"Crude steel GHG intensity 2024: global 2.18, BF-BOF 2.66, scrap-EAF 0.71 t CO2e/t"
+Concrete,0.148,0.148,0.0628,0.324,KBOB24,"KBOB concrete category: median 148, minimum 62.8, maximum 324 kg CO2e/t"
+Glass,1.03,1.03,0.48,1.11,AGC26,"EU average 10.3 kg CO2e/m2 at 4 mm; 10 kg/m2; low-carbon 4.8; high 9.8/0.88 kg CO2e/m2"
+Plastic,2.3,2.3,2.1,2.8,ESU26,"HDPE 2.3 as polymer proxy; PP 2.1 to E-PVC 2.8"
+Polymers,2.3,2.3,2.1,2.8,ESU26,"Same polymer proxy as PV plastic"
+Glass/carbon composites,2.21,2.21,2.21,2.21,TFE25,"Glass-fibre fabric, European average; resin and carbon fibre excluded"

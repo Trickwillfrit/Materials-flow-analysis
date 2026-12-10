@@ -1,0 +1,192 @@
+Country,Technology,Year,Capacity_GW,Basis
+Austria,Solar PV,2000,0.005,Observed series
+Austria,Solar PV,2001,0.007,Observed series
+Austria,Solar PV,2002,0.009,Observed series
+Austria,Solar PV,2003,0.023,Observed series
+Austria,Solar PV,2004,0.027,Observed series
+Austria,Solar PV,2005,0.021018,Observed series
+Austria,Solar PV,2006,0.022387002,Observed series
+Austria,Solar PV,2007,0.024238002,Observed series
+Austria,Solar PV,2008,0.030119998,Observed series
+Austria,Solar PV,2009,0.048915002,Observed series
+Austria,Solar PV,2010,0.08881301,Observed series
+Austria,Solar PV,2011,0.17406999,Observed series
+Austria,Solar PV,2012,0.337483,Observed series
+Austria,Solar PV,2013,0.625974,Observed series
+Austria,Solar PV,2014,0.785246,Observed series
+Austria,Solar PV,2015,0.937098,Observed series
+Austria,Solar PV,2016,1.096016,Observed series
+Austria,Solar PV,2017,1.2689711,Observed series
+Austria,Solar PV,2018,1.455132,Observed series
+Austria,Solar PV,2019,1.702093,Observed series
+Austria,Solar PV,2020,2.042934,Observed series
+Austria,Solar PV,2021,2.782602,Observed series
+Austria,Solar PV,2022,3.7917042,Observed series
+Austria,Solar PV,2023,6.3856144,Observed series
+Austria,Solar PV,2024,8.895074,Observed series
+Austria,Solar PV,2025,10.295074,Observed series
+Austria,Solar PV,2026,12.2360592,Linear interpolation
+Austria,Solar PV,2027,14.1770444,Linear interpolation
+Austria,Solar PV,2028,16.1180296,Linear interpolation
+Austria,Solar PV,2029,18.0590148,Linear interpolation
+Austria,Solar PV,2030,20.0,Official scenario anchor
+Austria,Solar PV,2031,21.905,Linear interpolation
+Austria,Solar PV,2032,23.81,Linear interpolation
+Austria,Solar PV,2033,25.715,Linear interpolation
+Austria,Solar PV,2034,27.619999999999997,Linear interpolation
+Austria,Solar PV,2035,29.525,Linear interpolation
+Austria,Solar PV,2036,31.43,Linear interpolation
+Austria,Solar PV,2037,33.335,Linear interpolation
+Austria,Solar PV,2038,35.239999999999995,Linear interpolation
+Austria,Solar PV,2039,37.144999999999996,Linear interpolation
+Austria,Solar PV,2040,39.05,Official scenario anchor
+Austria,Solar PV,2041,39.144999999999996,Linear interpolation
+Austria,Solar PV,2042,39.239999999999995,Linear interpolation
+Austria,Solar PV,2043,39.335,Linear interpolation
+Austria,Solar PV,2044,39.43,Linear interpolation
+Austria,Solar PV,2045,39.525,Linear interpolation
+Austria,Solar PV,2046,39.62,Linear interpolation
+Austria,Solar PV,2047,39.714999999999996,Linear interpolation
+Austria,Solar PV,2048,39.81,Linear interpolation
+Austria,Solar PV,2049,39.905,Linear interpolation
+Austria,Solar PV,2050,40.0,Official scenario anchor
+Austria,Wind,2000,0.05,Observed series
+Austria,Wind,2001,0.067,Observed series
+Austria,Wind,2002,0.109,Observed series
+Austria,Wind,2003,0.322,Observed series
+Austria,Wind,2004,0.581,Observed series
+Austria,Wind,2005,0.825219,Observed series
+Austria,Wind,2006,0.968269,Observed series
+Austria,Wind,2007,0.991159,Observed series
+Austria,Wind,2008,0.991974,Observed series
+Austria,Wind,2009,1.000985,Observed series
+Austria,Wind,2010,1.015828,Observed series
+Austria,Wind,2011,1.105966,Observed series
+Austria,Wind,2012,1.33715,Observed series
+Austria,Wind,2013,1.674538,Observed series
+Austria,Wind,2014,2.1102748,Observed series
+Austria,Wind,2015,2.4887261,Observed series
+Austria,Wind,2016,2.7299962,Observed series
+Austria,Wind,2017,2.886698,Observed series
+Austria,Wind,2018,3.1327128,Observed series
+Austria,Wind,2019,3.224117,Observed series
+Austria,Wind,2020,3.225979,Observed series
+Austria,Wind,2021,3.422335,Observed series
+Austria,Wind,2022,3.621926,Observed series
+Austria,Wind,2023,3.8962939,Observed series
+Austria,Wind,2024,4.092154,Observed series
+Austria,Wind,2025,4.292154,Observed series
+Austria,Wind,2026,5.1137232,Linear interpolation
+Austria,Wind,2027,5.9352924,Linear interpolation
+Austria,Wind,2028,6.756861600000001,Linear interpolation
+Austria,Wind,2029,7.5784308000000005,Linear interpolation
+Austria,Wind,2030,8.4,Official scenario anchor
+Austria,Wind,2031,8.72,Linear interpolation
+Austria,Wind,2032,9.040000000000001,Linear interpolation
+Austria,Wind,2033,9.36,Linear interpolation
+Austria,Wind,2034,9.68,Linear interpolation
+Austria,Wind,2035,10.0,Linear interpolation
+Austria,Wind,2036,10.32,Linear interpolation
+Austria,Wind,2037,10.64,Linear interpolation
+Austria,Wind,2038,10.96,Linear interpolation
+Austria,Wind,2039,11.28,Linear interpolation
+Austria,Wind,2040,11.6,Official scenario anchor
+Austria,Wind,2041,11.62,Linear interpolation
+Austria,Wind,2042,11.64,Linear interpolation
+Austria,Wind,2043,11.66,Linear interpolation
+Austria,Wind,2044,11.68,Linear interpolation
+Austria,Wind,2045,11.7,Linear interpolation
+Austria,Wind,2046,11.72,Linear interpolation
+Austria,Wind,2047,11.74,Linear interpolation
+Austria,Wind,2048,11.76,Linear interpolation
+Austria,Wind,2049,11.780000000000001,Linear interpolation
+Austria,Wind,2050,11.8,Official scenario anchor
+Croatia,Solar PV,2009,0.0003,Observed series
+Croatia,Solar PV,2010,0.0003,Observed series
+Croatia,Solar PV,2011,0.0003,Observed series
+Croatia,Solar PV,2012,0.004,Observed series
+Croatia,Solar PV,2013,0.019,Observed series
+Croatia,Solar PV,2014,0.033,Observed series
+Croatia,Solar PV,2015,0.0478,Observed series
+Croatia,Solar PV,2016,0.0558,Observed series
+Croatia,Solar PV,2017,0.06,Observed series
+Croatia,Solar PV,2018,0.0677,Observed series
+Croatia,Solar PV,2019,0.084800005,Observed series
+Croatia,Solar PV,2020,0.1085,Observed series
+Croatia,Solar PV,2021,0.1383,Observed series
+Croatia,Solar PV,2022,0.222,Observed series
+Croatia,Solar PV,2023,0.4625,Observed series
+Croatia,Solar PV,2024,0.9018,Observed series
+Croatia,Solar PV,2025,1.3188001,Observed series
+Croatia,Solar PV,2026,1.53144008,Linear interpolation
+Croatia,Solar PV,2027,1.74408006,Linear interpolation
+Croatia,Solar PV,2028,1.95672004,Linear interpolation
+Croatia,Solar PV,2029,2.16936002,Linear interpolation
+Croatia,Solar PV,2030,2.382,Official scenario anchor
+Croatia,Solar PV,2031,2.6298000000000004,Linear interpolation
+Croatia,Solar PV,2032,2.8776,Linear interpolation
+Croatia,Solar PV,2033,3.1254,Linear interpolation
+Croatia,Solar PV,2034,3.3732,Linear interpolation
+Croatia,Solar PV,2035,3.6210000000000004,Linear interpolation
+Croatia,Solar PV,2036,3.8688000000000002,Linear interpolation
+Croatia,Solar PV,2037,4.1166,Linear interpolation
+Croatia,Solar PV,2038,4.3644,Linear interpolation
+Croatia,Solar PV,2039,4.6122,Linear interpolation
+Croatia,Solar PV,2040,4.86,Official scenario anchor
+Croatia,Solar PV,2041,4.9510000000000005,Linear interpolation
+Croatia,Solar PV,2042,5.042,Linear interpolation
+Croatia,Solar PV,2043,5.133,Linear interpolation
+Croatia,Solar PV,2044,5.224,Linear interpolation
+Croatia,Solar PV,2045,5.3149999999999995,Linear interpolation
+Croatia,Solar PV,2046,5.406,Linear interpolation
+Croatia,Solar PV,2047,5.497,Linear interpolation
+Croatia,Solar PV,2048,5.588,Linear interpolation
+Croatia,Solar PV,2049,5.678999999999999,Linear interpolation
+Croatia,Solar PV,2050,5.77,Official scenario anchor
+Croatia,Wind,2004,0.006,Observed series
+Croatia,Wind,2005,0.006,Observed series
+Croatia,Wind,2006,0.017,Observed series
+Croatia,Wind,2007,0.017,Observed series
+Croatia,Wind,2008,0.017,Observed series
+Croatia,Wind,2009,0.07,Observed series
+Croatia,Wind,2010,0.079,Observed series
+Croatia,Wind,2011,0.13,Observed series
+Croatia,Wind,2012,0.18,Observed series
+Croatia,Wind,2013,0.254,Observed series
+Croatia,Wind,2014,0.339,Observed series
+Croatia,Wind,2015,0.418,Observed series
+Croatia,Wind,2016,0.483,Observed series
+Croatia,Wind,2017,0.5761,Observed series
+Croatia,Wind,2018,0.5863,Observed series
+Croatia,Wind,2019,0.64629996,Observed series
+Croatia,Wind,2020,0.8013,Observed series
+Croatia,Wind,2021,0.98690003,Observed series
+Croatia,Wind,2022,0.98690003,Observed series
+Croatia,Wind,2023,1.1602,Observed series
+Croatia,Wind,2024,1.3032,Observed series
+Croatia,Wind,2025,1.3751999,Observed series
+Croatia,Wind,2026,1.5537599199999999,Linear interpolation
+Croatia,Wind,2027,1.73231994,Linear interpolation
+Croatia,Wind,2028,1.91087996,Linear interpolation
+Croatia,Wind,2029,2.08943998,Linear interpolation
+Croatia,Wind,2030,2.268,Official scenario anchor
+Croatia,Wind,2031,2.3975,Linear interpolation
+Croatia,Wind,2032,2.5269999999999997,Linear interpolation
+Croatia,Wind,2033,2.6565,Linear interpolation
+Croatia,Wind,2034,2.786,Linear interpolation
+Croatia,Wind,2035,2.9154999999999998,Linear interpolation
+Croatia,Wind,2036,3.045,Linear interpolation
+Croatia,Wind,2037,3.1745,Linear interpolation
+Croatia,Wind,2038,3.3040000000000003,Linear interpolation
+Croatia,Wind,2039,3.4335,Linear interpolation
+Croatia,Wind,2040,3.563,Official scenario anchor
+Croatia,Wind,2041,3.6420000000000003,Linear interpolation
+Croatia,Wind,2042,3.721,Linear interpolation
+Croatia,Wind,2043,3.8,Linear interpolation
+Croatia,Wind,2044,3.879,Linear interpolation
+Croatia,Wind,2045,3.958,Linear interpolation
+Croatia,Wind,2046,4.037,Linear interpolation
+Croatia,Wind,2047,4.116,Linear interpolation
+Croatia,Wind,2048,4.195,Linear interpolation
+Croatia,Wind,2049,4.274,Linear interpolation
+Croatia,Wind,2050,4.353,Official scenario anchor

@@ -1,0 +1,3 @@
+Technology,Weibull_shape,Reference_ID,Basis
+Solar PV,5.38,IRENA26EOL,"Shape factor of the PV panel end-of-life model (section 2.1, footnote 5)"
+Wind,10.0,W12,"Weibull shape from Danish onshore blade retirements (ENV-501 Week 12, slide 15)"

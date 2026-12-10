@@ -1,0 +1,43 @@
+Year,Material,Baseline_design,Substitution,SR,Baseline_indicator,Baseline_ED,Baseline_ITE,Baseline_class,Coverage_family,Coverage_indicator,Coverage_ED,Coverage_ITE,Coverage_class,Weighted_family,Weighted_indicator,Weighted_ED,Weighted_ITE,Weighted_class,Delta_ITE,Class_changed
+2025,Ag,c-Si,3,2.5,0.91375,4,3.7,Near-critical,Solar PV,0.91375,4,3.7,Near-critical,Solar PV,0.91375,4,3.7,Near-critical,0.0,False
+2025,Al,c-Si,3,1.9,0.91375,4,3.7,Non-critical,Solar PV,1.0,4,3.7,Non-critical,Solar PV,1.0,4,3.7,Non-critical,0.0,False
+2025,B,GB-PMSG,3,2.3,0.2671875,3,3.0,Near-critical,Wind,0.3765625,3,3.0,Near-critical,Wind,0.15390625,2,2.3,Non-critical,-0.7,True
+2025,Cd,CdTe,2,1.8,0.040625,1,1.3,Non-critical,Solar PV,0.040625,1,1.3,Non-critical,Solar PV,0.040625,1,1.3,Non-critical,0.0,False
+2025,Cr,GB-DFIG,4,2.1,0.334375,3,3.3,Near-critical,Wind,1.0,4,4.0,Near-critical,Wind,0.8988011853448276,4,4.0,Near-critical,0.7,False
+2025,Cu,c-Si,3,1.7,0.91375,4,3.7,Non-critical,Solar PV,1.0,4,3.7,Non-critical,Solar PV,0.9957780541502084,4,3.7,Non-critical,0.0,False
+2025,Dy,GB-DFIG,2,3.3,0.334375,3,2.7,Near-critical,Wind,1.0,4,3.4,Critical,Wind,0.34503676470588235,3,2.7,Near-critical,0.0,False
+2025,Fe,GB-DFIG,3,1.4,0.334375,3,3.0,Non-critical,Wind,1.0,4,3.7,Non-critical,Wind,0.9415790264423077,4,3.7,Non-critical,0.7,False
+2025,Ga,CIGS,2,3.0,0.03671875,1,1.3,Non-critical,Solar PV,0.03671875,1,1.3,Non-critical,Solar PV,0.03671875,1,1.3,Non-critical,0.0,False
+2025,Ge,a-Si,2,3.4,0.008906250000000001,1,1.3,Non-critical,Solar PV,0.008906250000000001,1,1.3,Non-critical,Solar PV,0.008906250000000001,1,1.3,Non-critical,0.0,False
+2025,In,CIGS,3,2.7,0.03671875,1,1.6,Non-critical,Solar PV,0.03671875,1,1.6,Non-critical,Solar PV,0.03671875,1,1.6,Non-critical,0.0,False
+2025,Mn,GB-DFIG,3,1.6,0.334375,3,3.0,Non-critical,Wind,1.0,4,3.7,Non-critical,Wind,0.98666015625,4,3.7,Non-critical,0.7,False
+2025,Mo,GB-DFIG,3,1.6,0.334375,3,3.0,Non-critical,Wind,1.0,4,3.7,Non-critical,Wind,0.9103203781512605,4,3.7,Non-critical,0.7,False
+2025,Nd,GB-DFIG,3,2.9,0.334375,3,3.0,Near-critical,Wind,1.0,4,3.7,Near-critical,Wind,0.25233506944444445,3,3.0,Near-critical,0.0,False
+2025,Ni,GB-DFIG,3,2.6,0.334375,3,3.0,Near-critical,Wind,1.0,4,3.7,Near-critical,Wind,0.8769886363636363,4,3.7,Near-critical,0.7,False
+2025,Pr,DD-EESG,2,2.9,0.2890625,3,2.7,Non-critical,Wind,0.665625,4,3.4,Near-critical,Wind,0.21424107142857143,2,2.0,Non-critical,-0.7,False
+2025,Se,CIGS,2,2.3,0.03671875,1,1.3,Non-critical,Solar PV,0.03671875,1,1.3,Non-critical,Solar PV,0.03671875,1,1.3,Non-critical,0.0,False
+2025,Si,c-Si,3,2.3,0.91375,4,3.7,Near-critical,Solar PV,0.92265625,4,3.7,Near-critical,Solar PV,0.9140809755067567,4,3.7,Near-critical,0.0,False
+2025,Tb,DD-EESG,1,3.3,0.2890625,3,2.4,Near-critical,Wind,0.665625,4,3.1,Critical,Wind,0.1888392857142857,2,1.7,Non-critical,-0.7,True
+2025,Te,CdTe,1,3.2,0.040625,1,1.0,Non-critical,Solar PV,0.040625,1,1.0,Non-critical,Solar PV,0.040625,1,1.0,Non-critical,0.0,False
+2025,Zn,GB-DFIG,2,1.6,0.334375,3,2.7,Non-critical,Wind,1.0,4,3.4,Non-critical,Wind,1.0,4,3.4,Non-critical,0.7,False
+2050,Ag,c-Si,3,2.5,0.77,4,3.7,Near-critical,Solar PV,0.77,4,3.7,Near-critical,Solar PV,0.77,4,3.7,Near-critical,0.0,False
+2050,Al,c-Si,3,1.9,0.77,4,3.7,Non-critical,Solar PV,1.0,4,3.7,Non-critical,Solar PV,1.0,4,3.7,Non-critical,0.0,False
+2050,B,GB-PMSG,3,2.3,0.4,3,3.0,Near-critical,Wind,0.65,4,3.7,Near-critical,Wind,0.31666666666666665,3,3.0,Near-critical,0.0,False
+2050,Cd,CdTe,2,1.8,0.1,2,2.0,Non-critical,Solar PV,0.1,2,2.0,Non-critical,Solar PV,0.1,2,2.0,Non-critical,0.0,False
+2050,Cr,GB-PMSG,4,2.1,0.4,3,3.3,Near-critical,Wind,1.0,4,4.0,Near-critical,Wind,0.9336206896551724,4,4.0,Near-critical,0.7,False
+2050,Cu,c-Si,3,1.7,0.77,4,3.7,Non-critical,Solar PV,1.0,4,3.7,Non-critical,Solar PV,0.9970747562296859,4,3.7,Non-critical,0.0,False
+2050,Dy,GB-PMSG,2,3.7,0.4,3,2.7,Near-critical,Wind,1.0,4,3.4,Critical,Wind,0.4911764705882353,3,2.7,Near-critical,0.0,False
+2050,Fe,GB-PMSG,3,1.4,0.4,3,3.0,Non-critical,Wind,1.0,4,3.7,Non-critical,Wind,0.9697115384615385,4,3.7,Non-critical,0.7,False
+2050,Ga,CIGS,2,3.4,0.1,2,2.0,Near-critical,Solar PV,0.1,2,2.0,Near-critical,Solar PV,0.1,2,2.0,Near-critical,0.0,False
+2050,Ge,a-Si,2,3.8,0.03,1,1.3,Non-critical,Solar PV,0.03,1,1.3,Non-critical,Solar PV,0.03,1,1.3,Non-critical,0.0,False
+2050,In,CIGS,3,3.1,0.1,2,2.3,Near-critical,Solar PV,0.1,2,2.3,Near-critical,Solar PV,0.1,2,2.3,Near-critical,0.0,False
+2050,Mn,GB-PMSG,3,1.6,0.4,3,3.0,Non-critical,Wind,1.0,4,3.7,Non-critical,Wind,0.9912500000000001,4,3.7,Non-critical,0.7,False
+2050,Mo,GB-PMSG,3,1.6,0.4,3,3.0,Non-critical,Wind,1.0,4,3.7,Non-critical,Wind,0.9411764705882353,4,3.7,Non-critical,0.7,False
+2050,Nd,GB-PMSG,3,3.7,0.4,3,3.0,Critical,Wind,1.0,4,3.7,Critical,Wind,0.4088888888888889,3,3.0,Critical,0.0,False
+2050,Ni,GB-PMSG,3,2.6,0.4,3,3.0,Near-critical,Wind,1.0,4,3.7,Near-critical,Wind,0.8272727272727273,4,3.7,Near-critical,0.7,False
+2050,Pr,GB-PMSG,2,3.3,0.4,3,2.7,Near-critical,Wind,0.9,4,3.4,Critical,Wind,0.36,3,2.7,Near-critical,0.0,False
+2050,Se,CIGS,2,2.7,0.1,2,2.0,Non-critical,Solar PV,0.1,2,2.0,Non-critical,Solar PV,0.1,2,2.0,Non-critical,0.0,False
+2050,Si,c-Si,3,3.1,0.77,4,3.7,Critical,Solar PV,0.8,4,3.7,Critical,Solar PV,0.7711,4,3.7,Critical,0.0,False
+2050,Tb,GB-PMSG,1,3.7,0.4,3,2.4,Near-critical,Wind,0.9,4,3.1,Critical,Wind,0.34285714285714286,3,2.4,Near-critical,0.0,False
+2050,Te,CdTe,1,3.6,0.1,2,1.7,Non-critical,Solar PV,0.1,2,1.7,Non-critical,Solar PV,0.1,2,1.7,Non-critical,0.0,False
+2050,Zn,GB-PMSG,2,1.6,0.4,3,2.7,Non-critical,Wind,1.0,4,3.4,Non-critical,Wind,1.0,4,3.4,Non-critical,0.7,False
