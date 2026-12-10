@@ -1,0 +1,32 @@
+name: Reproduce results
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install the tested package versions
+        run: pip install -r requirements.txt
+
+      - name: Rerun the notebook and compare with the committed results
+        run: python tools/verify_reproducibility.py --workdir rerun
+
+      - name: Keep the rerun outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rerun-results
+          path: rerun/
+          if-no-files-found: ignore

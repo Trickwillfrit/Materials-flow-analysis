@@ -1,0 +1,10 @@
+# Tested with Python 3.13. These versions reproduce the committed results byte for byte.
+# pandas 3 changes some defaults; keep these pins when comparing results.
+numpy==2.3.5
+pandas==2.2.3
+matplotlib==3.10.8
+
+# Running the notebook from the command line (tools/verify_reproducibility.py)
+ipykernel==7.4.0
+nbclient==0.11.0
+nbformat==5.11.1

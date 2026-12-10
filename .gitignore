@@ -1,0 +1,17 @@
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Local environments
+.venv/
+venv/
+
+# Output of tools/verify_reproducibility.py (the committed results are in env501_results/)
+rerun/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

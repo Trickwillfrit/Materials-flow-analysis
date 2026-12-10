@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this model or its results, please cite it as below."
+title: "Critical materials for solar PV and wind in Austria and Croatia, 2000–2050: a dynamic material flow analysis"
+type: software
+authors:
+  - family-names: Streuli
+    given-names: Micha
+  - family-names: Yang
+    given-names: Wen-Han
+  - family-names: El Khoury
+    given-names: Vanessa
+  - family-names: Bulka
+    given-names: Eric
+version: "2.2"
+repository-code: "https://github.com/Trickwillfrit/Materials-flow-analysis"
+license: MIT
+keywords:
+  - material flow analysis
+  - dynamic MFA
+  - critical raw materials
+  - solar PV
+  - wind power
+  - Austria
+  - Croatia
