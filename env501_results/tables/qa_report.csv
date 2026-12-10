@@ -43,7 +43,7 @@ Impact domain,No missing/negative quantified impacts,0.0,PASS
 Material contributions reconcile to annual totals (t CO2e),Maximum absolute difference ≤ 1e-07,2.32830644e-10,PASS
 Baseline silicon stress agrees with climate total (Mt CO2e),Maximum absolute difference ≤ 1e-10,4.4408921e-16,PASS
 Secondary supply upper bound,No same-year substitution potential exceeds gross demand or gross EoL,2968,PASS
-Provenance keys,Each input record resolves to a reference,1029,PASS
+Provenance keys,Each input record resolves to a reference,1049,PASS
 Intensity matrix coverage and pairing,One paired row per baseline material and year,42,PASS
 Original dominant shares independently recovered,Maximum absolute difference ≤ 1e-12,0,PASS
 Supply-risk axis held fixed,Maximum absolute difference ≤ 1e-12,0,PASS
@@ -63,4 +63,6 @@ Team scoring domain,"21 assessed materials in each year, every score an integer 
 Team ITE and SR agree with the workbook formulas,Maximum absolute difference ≤ 1e-12,8.8817842e-16,PASS
 Second evaluation keeps the national adjustments,Maximum absolute difference ≤ 0,0,PASS
 Baseline columns carried unchanged into the comparison,Maximum absolute difference ≤ 0,0,PASS
-Export completeness,"All scheduled tables and figures exist, table dimensions round-trip",87,PASS
+Robustness rescoring reproduces the baseline,Maximum absolute difference ≤ 0,0,PASS
+Robustness tests cover every case,42 external rows and 46 national rows for each of the four cases,168 / 184,PASS
+Export completeness,"All scheduled tables and figures exist, table dimensions round-trip",90,PASS

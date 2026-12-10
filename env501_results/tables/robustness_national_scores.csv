@@ -1,0 +1,185 @@
+Country,Technology,Material,D,D_Adjustment,External_level,Score,Test,Delta
+Austria,Solar PV,Ag,0.4308640084532286,0,2,2,Baseline,0
+Austria,Solar PV,Al,1.4827737199999989,0,1,1,Baseline,0
+Austria,Solar PV,Cd,1.8649147292532269,0,1,1,Baseline,0
+Austria,Solar PV,Cu,1.4830175147728781,0,1,1,Baseline,0
+Austria,Solar PV,Ga,1.9229486946301908,0,2,2,Baseline,0
+Austria,Solar PV,Ge,2.497303107368418,1,1,2,Baseline,0
+Austria,Solar PV,In,2.0708678249863595,1,2,3,Baseline,0
+Austria,Solar PV,Se,1.7750295642740226,0,1,1,Baseline,0
+Austria,Solar PV,Si,1.0141926148384104,0,3,3,Baseline,0
+Austria,Solar PV,Te,1.8598239702106794,0,1,1,Baseline,0
+Austria,Wind,Al,1.8063822673970014,0,1,1,Baseline,0
+Austria,Wind,B,3.9667224062349735,1,2,3,Baseline,0
+Austria,Wind,Cr,2.0025923194334765,1,2,3,Baseline,0
+Austria,Wind,Cu,1.946918253574064,0,1,1,Baseline,0
+Austria,Wind,Dy,2.744466262850666,1,2,3,Baseline,0
+Austria,Wind,Fe,1.9855073653411592,0,1,1,Baseline,0
+Austria,Wind,Mn,1.936873801808564,0,1,1,Baseline,0
+Austria,Wind,Mo,1.9932533915864281,0,1,1,Baseline,0
+Austria,Wind,Nd,3.124017166731179,1,3,4,Baseline,0
+Austria,Wind,Ni,1.8186136917951607,0,2,2,Baseline,0
+Austria,Wind,Pr,3.239555945895456,1,2,3,Baseline,0
+Austria,Wind,Tb,3.5003104771703915,1,2,3,Baseline,0
+Austria,Wind,Zn,1.9279053800040047,0,1,1,Baseline,0
+Croatia,Solar PV,Ag,0.21158658656443083,0,2,2,Baseline,0
+Croatia,Solar PV,Al,0.7281532546395079,0,1,1,Baseline,0
+Croatia,Solar PV,Cd,0.9158131894399202,0,1,1,Baseline,0
+Croatia,Solar PV,Cu,0.7282729761822774,0,1,1,Baseline,0
+Croatia,Solar PV,Ga,0.9443122248617732,0,2,2,Baseline,0
+Croatia,Solar PV,Ge,1.2263633762349604,0,1,1,Baseline,0
+Croatia,Solar PV,In,1.0169516267742174,0,2,2,Baseline,0
+Croatia,Solar PV,Se,0.8716728229493291,0,1,1,Baseline,0
+Croatia,Solar PV,Si,0.4980447409911891,0,3,3,Baseline,0
+Croatia,Solar PV,Te,0.9133132444278003,0,1,1,Baseline,0
+Croatia,Wind,Al,3.4688623371811484,1,1,2,Baseline,0
+Croatia,Wind,B,7.617442999409683,2,2,4,Baseline,0
+Croatia,Wind,Cr,3.8456517200101006,1,2,3,Baseline,0
+Croatia,Wind,Cu,3.738738762712445,1,1,2,Baseline,0
+Croatia,Wind,Dy,5.270299552146045,2,2,4,Baseline,0
+Croatia,Wind,Fe,3.812842853994876,1,1,2,Baseline,0
+Croatia,Wind,Mn,3.7194500323834085,1,1,2,Baseline,0
+Croatia,Wind,Mo,3.8277178332226938,1,1,2,Baseline,0
+Croatia,Wind,Nd,5.999165119128945,2,3,5,Baseline,0
+Croatia,Wind,Ni,3.49235079153029,1,2,3,Baseline,0
+Croatia,Wind,Pr,6.221038488216202,2,2,4,Baseline,0
+Croatia,Wind,Tb,6.721775009557481,2,2,4,Baseline,0
+Croatia,Wind,Zn,3.7022276419828315,1,1,2,Baseline,0
+Austria,Solar PV,Ag,0.3481615255887824,0,2,2,Five-year demand windows,0
+Austria,Solar PV,Al,1.239254038434583,0,1,1,Five-year demand windows,0
+Austria,Solar PV,Cd,1.661678635069333,0,1,1,Five-year demand windows,0
+Austria,Solar PV,Cu,1.2394588006404135,0,1,1,Five-year demand windows,0
+Austria,Solar PV,Ga,1.7138921015890196,0,2,2,Five-year demand windows,0
+Austria,Solar PV,Ge,2.2899054912477217,1,1,2,Five-year demand windows,0
+Austria,Solar PV,In,1.8538145789073739,0,2,2,Five-year demand windows,-1
+Austria,Solar PV,Se,1.6073223172246067,0,1,1,Five-year demand windows,0
+Austria,Solar PV,Si,0.8641698070453798,0,3,3,Five-year demand windows,0
+Austria,Solar PV,Te,1.6629082456870763,0,1,1,Five-year demand windows,0
+Austria,Wind,Al,2.24127390350986,1,1,2,Five-year demand windows,1
+Austria,Wind,B,5.055767223894261,2,2,4,Five-year demand windows,1
+Austria,Wind,Cr,2.479837865718825,1,2,3,Five-year demand windows,0
+Austria,Wind,Cu,2.4118233824061286,1,1,2,Five-year demand windows,1
+Austria,Wind,Dy,3.411345739136078,1,2,3,Five-year demand windows,0
+Austria,Wind,Fe,2.4589386019199817,1,1,2,Five-year demand windows,1
+Austria,Wind,Mn,2.3995798690654873,1,1,2,Five-year demand windows,1
+Austria,Wind,Mo,2.4684109654065955,1,1,2,Five-year demand windows,1
+Austria,Wind,Nd,3.906792921643994,1,3,4,Five-year demand windows,0
+Austria,Wind,Ni,2.25605321946612,1,2,3,Five-year demand windows,1
+Austria,Wind,Pr,4.06025986068629,1,2,3,Five-year demand windows,0
+Austria,Wind,Tb,4.41127839270143,1,2,3,Five-year demand windows,0
+Austria,Wind,Zn,2.388655008107989,1,1,2,Five-year demand windows,1
+Croatia,Solar PV,Ag,0.3635339353370838,0,2,2,Five-year demand windows,0
+Croatia,Solar PV,Al,1.2546474217427563,0,1,1,Five-year demand windows,0
+Croatia,Solar PV,Cd,1.6425216955030966,0,1,1,Five-year demand windows,0
+Croatia,Solar PV,Cu,1.2548489092270672,0,1,1,Five-year demand windows,0
+Croatia,Solar PV,Ga,1.6845969592949501,0,2,2,Five-year demand windows,0
+Croatia,Solar PV,Ge,2.219457971956237,1,1,2,Five-year demand windows,1
+Croatia,Solar PV,In,1.8193100331383754,0,2,2,Five-year demand windows,0
+Croatia,Solar PV,Se,1.576244748044894,0,1,1,Five-year demand windows,0
+Croatia,Solar PV,Si,0.8838918512028116,0,3,3,Five-year demand windows,0
+Croatia,Solar PV,Te,1.6409359368154863,0,1,1,Five-year demand windows,0
+Croatia,Wind,Al,2.19848271961349,1,1,2,Five-year demand windows,0
+Croatia,Wind,B,5.093221417551213,2,2,4,Five-year demand windows,0
+Croatia,Wind,Cr,2.438444767770345,1,2,3,Five-year demand windows,0
+Croatia,Wind,Cu,2.369931993666945,1,1,2,Five-year demand windows,0
+Croatia,Wind,Dy,3.3848599958846144,1,2,3,Five-year demand windows,-1
+Croatia,Wind,Fe,2.417383912119988,1,1,2,Five-year demand windows,0
+Croatia,Wind,Mn,2.357607238260277,1,1,2,Five-year demand windows,0
+Croatia,Wind,Mo,2.4269285828818683,1,1,2,Five-year demand windows,0
+Croatia,Wind,Nd,3.894453026550849,1,3,4,Five-year demand windows,-1
+Croatia,Wind,Ni,2.2133202604413293,1,2,3,Five-year demand windows,0
+Croatia,Wind,Pr,4.05318943591169,1,2,3,Five-year demand windows,-1
+Croatia,Wind,Tb,4.417852879622522,1,2,3,Five-year demand windows,-1
+Croatia,Wind,Zn,2.3466120618403274,1,1,2,Five-year demand windows,0
+Austria,Solar PV,Ag,0.4308640084532286,0,2,2,Recycling at end of life,0
+Austria,Solar PV,Al,1.4827737199999989,0,1,1,Recycling at end of life,0
+Austria,Solar PV,Cd,1.8649147292532269,0,1,1,Recycling at end of life,0
+Austria,Solar PV,Cu,1.4830175147728781,0,1,1,Recycling at end of life,0
+Austria,Solar PV,Ga,1.9229486946301908,0,2,2,Recycling at end of life,0
+Austria,Solar PV,Ge,2.497303107368418,1,1,2,Recycling at end of life,0
+Austria,Solar PV,In,2.0708678249863595,1,2,3,Recycling at end of life,0
+Austria,Solar PV,Se,1.7750295642740226,0,1,1,Recycling at end of life,0
+Austria,Solar PV,Si,1.0141926148384104,0,3,3,Recycling at end of life,0
+Austria,Solar PV,Te,1.8598239702106794,0,1,1,Recycling at end of life,0
+Austria,Wind,Al,1.8063822673970014,0,1,1,Recycling at end of life,0
+Austria,Wind,B,3.9667224062349735,1,2,3,Recycling at end of life,0
+Austria,Wind,Cr,2.0025923194334765,1,1,2,Recycling at end of life,-1
+Austria,Wind,Cu,1.946918253574064,0,1,1,Recycling at end of life,0
+Austria,Wind,Dy,2.744466262850666,1,2,3,Recycling at end of life,0
+Austria,Wind,Fe,1.9855073653411592,0,1,1,Recycling at end of life,0
+Austria,Wind,Mn,1.936873801808564,0,1,1,Recycling at end of life,0
+Austria,Wind,Mo,1.9932533915864281,0,1,1,Recycling at end of life,0
+Austria,Wind,Nd,3.124017166731179,1,3,4,Recycling at end of life,0
+Austria,Wind,Ni,1.8186136917951607,0,2,2,Recycling at end of life,0
+Austria,Wind,Pr,3.239555945895456,1,2,3,Recycling at end of life,0
+Austria,Wind,Tb,3.5003104771703915,1,2,3,Recycling at end of life,0
+Austria,Wind,Zn,1.9279053800040047,0,1,1,Recycling at end of life,0
+Croatia,Solar PV,Ag,0.21158658656443083,0,2,2,Recycling at end of life,0
+Croatia,Solar PV,Al,0.7281532546395079,0,1,1,Recycling at end of life,0
+Croatia,Solar PV,Cd,0.9158131894399202,0,1,1,Recycling at end of life,0
+Croatia,Solar PV,Cu,0.7282729761822774,0,1,1,Recycling at end of life,0
+Croatia,Solar PV,Ga,0.9443122248617732,0,2,2,Recycling at end of life,0
+Croatia,Solar PV,Ge,1.2263633762349604,0,1,1,Recycling at end of life,0
+Croatia,Solar PV,In,1.0169516267742174,0,2,2,Recycling at end of life,0
+Croatia,Solar PV,Se,0.8716728229493291,0,1,1,Recycling at end of life,0
+Croatia,Solar PV,Si,0.4980447409911891,0,3,3,Recycling at end of life,0
+Croatia,Solar PV,Te,0.9133132444278003,0,1,1,Recycling at end of life,0
+Croatia,Wind,Al,3.4688623371811484,1,1,2,Recycling at end of life,0
+Croatia,Wind,B,7.617442999409683,2,2,4,Recycling at end of life,0
+Croatia,Wind,Cr,3.8456517200101006,1,1,2,Recycling at end of life,-1
+Croatia,Wind,Cu,3.738738762712445,1,1,2,Recycling at end of life,0
+Croatia,Wind,Dy,5.270299552146045,2,2,4,Recycling at end of life,0
+Croatia,Wind,Fe,3.812842853994876,1,1,2,Recycling at end of life,0
+Croatia,Wind,Mn,3.7194500323834085,1,1,2,Recycling at end of life,0
+Croatia,Wind,Mo,3.8277178332226938,1,1,2,Recycling at end of life,0
+Croatia,Wind,Nd,5.999165119128945,2,3,5,Recycling at end of life,0
+Croatia,Wind,Ni,3.49235079153029,1,2,3,Recycling at end of life,0
+Croatia,Wind,Pr,6.221038488216202,2,2,4,Recycling at end of life,0
+Croatia,Wind,Tb,6.721775009557481,2,2,4,Recycling at end of life,0
+Croatia,Wind,Zn,3.7022276419828315,1,1,2,Recycling at end of life,0
+Austria,Solar PV,Ag,0.4308640084532286,0,2,2,DOE medium-term availability,0
+Austria,Solar PV,Al,1.4827737199999989,0,2,2,DOE medium-term availability,1
+Austria,Solar PV,Cd,1.8649147292532269,0,1,1,DOE medium-term availability,0
+Austria,Solar PV,Cu,1.4830175147728781,0,2,2,DOE medium-term availability,1
+Austria,Solar PV,Ga,1.9229486946301908,0,2,2,DOE medium-term availability,0
+Austria,Solar PV,Ge,2.497303107368418,1,1,2,DOE medium-term availability,0
+Austria,Solar PV,In,2.0708678249863595,1,2,3,DOE medium-term availability,0
+Austria,Solar PV,Se,1.7750295642740226,0,1,1,DOE medium-term availability,0
+Austria,Solar PV,Si,1.0141926148384104,0,2,2,DOE medium-term availability,-1
+Austria,Solar PV,Te,1.8598239702106794,0,1,1,DOE medium-term availability,0
+Austria,Wind,Al,1.8063822673970014,0,2,2,DOE medium-term availability,1
+Austria,Wind,B,3.9667224062349735,1,2,3,DOE medium-term availability,0
+Austria,Wind,Cr,2.0025923194334765,1,2,3,DOE medium-term availability,0
+Austria,Wind,Cu,1.946918253574064,0,2,2,DOE medium-term availability,1
+Austria,Wind,Dy,2.744466262850666,1,2,3,DOE medium-term availability,0
+Austria,Wind,Fe,1.9855073653411592,0,1,1,DOE medium-term availability,0
+Austria,Wind,Mn,1.936873801808564,0,2,2,DOE medium-term availability,1
+Austria,Wind,Mo,1.9932533915864281,0,1,1,DOE medium-term availability,0
+Austria,Wind,Nd,3.124017166731179,1,3,4,DOE medium-term availability,0
+Austria,Wind,Ni,1.8186136917951607,0,3,3,DOE medium-term availability,1
+Austria,Wind,Pr,3.239555945895456,1,2,3,DOE medium-term availability,0
+Austria,Wind,Tb,3.5003104771703915,1,2,3,DOE medium-term availability,0
+Austria,Wind,Zn,1.9279053800040047,0,1,1,DOE medium-term availability,0
+Croatia,Solar PV,Ag,0.21158658656443083,0,2,2,DOE medium-term availability,0
+Croatia,Solar PV,Al,0.7281532546395079,0,2,2,DOE medium-term availability,1
+Croatia,Solar PV,Cd,0.9158131894399202,0,1,1,DOE medium-term availability,0
+Croatia,Solar PV,Cu,0.7282729761822774,0,2,2,DOE medium-term availability,1
+Croatia,Solar PV,Ga,0.9443122248617732,0,2,2,DOE medium-term availability,0
+Croatia,Solar PV,Ge,1.2263633762349604,0,1,1,DOE medium-term availability,0
+Croatia,Solar PV,In,1.0169516267742174,0,2,2,DOE medium-term availability,0
+Croatia,Solar PV,Se,0.8716728229493291,0,1,1,DOE medium-term availability,0
+Croatia,Solar PV,Si,0.4980447409911891,0,2,2,DOE medium-term availability,-1
+Croatia,Solar PV,Te,0.9133132444278003,0,1,1,DOE medium-term availability,0
+Croatia,Wind,Al,3.4688623371811484,1,2,3,DOE medium-term availability,1
+Croatia,Wind,B,7.617442999409683,2,2,4,DOE medium-term availability,0
+Croatia,Wind,Cr,3.8456517200101006,1,2,3,DOE medium-term availability,0
+Croatia,Wind,Cu,3.738738762712445,1,2,3,DOE medium-term availability,1
+Croatia,Wind,Dy,5.270299552146045,2,2,4,DOE medium-term availability,0
+Croatia,Wind,Fe,3.812842853994876,1,1,2,DOE medium-term availability,0
+Croatia,Wind,Mn,3.7194500323834085,1,2,3,DOE medium-term availability,1
+Croatia,Wind,Mo,3.8277178332226938,1,1,2,DOE medium-term availability,0
+Croatia,Wind,Nd,5.999165119128945,2,3,5,DOE medium-term availability,0
+Croatia,Wind,Ni,3.49235079153029,1,3,4,DOE medium-term availability,1
+Croatia,Wind,Pr,6.221038488216202,2,2,4,DOE medium-term availability,0
+Croatia,Wind,Tb,6.721775009557481,2,2,4,DOE medium-term availability,0
+Croatia,Wind,Zn,3.7022276419828315,1,1,2,DOE medium-term availability,0

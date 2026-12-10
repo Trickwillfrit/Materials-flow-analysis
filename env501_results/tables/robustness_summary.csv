@@ -1,0 +1,5 @@
+Test,Critical_2050,Classes_changed,National_changed,Croatia_wind_Nd,Austria_wind_Nd,Croatia_higher,Austria_higher
+Baseline,"Nd, Si",0,0,5,4,12,2
+Five-year demand windows,"Nd, Si",0,14,4,4,0,0
+Recycling at end of life,"Nd, Si",2,2,5,4,12,2
+DOE medium-term availability,"Nd, Ni",5,14,5,4,12,2
