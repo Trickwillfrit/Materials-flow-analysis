@@ -1,0 +1,337 @@
+Year,Material,Indicator,Team_score,Evidence_based_score,Difference,Verdict,Evidence
+2025,Ag,ED,4,4,0,Agrees,"MDC26 definition: share of the dominant design using the material = 91.4% (c-Si, 2025)"
+2025,Ag,Substitution,1,3,-2,Judgement differs; workbook gives no source,Project judgement with written rationale in expert_input_ledger.csv
+2025,Ag,BA,3,3,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,Ag,RR,2,4,-2,"Consistent with end-of-life recycling above 50%, not with the EOL-RIR proxy (tested in section 8.4)",EC 2023 EOL-RIR 4%; global EOL-RR above 50% (Graedel et al. 2011)
+2025,Ag,PRS,2,3,-1,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 5.05 (bands <3, ≤4.5, ≤6, >6)"
+2025,Ag,ENV,1,2,-1,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 46.7 (bands >60, ≥45, ≥30, <30)"
+2025,Ag,Co_dependence,2,2,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,Ag,PD,1,1,0,Agrees,"HHI of producer shares 1,099–1,398 (bands 2,500 / 3,333 / 5,000)"
+2025,Al,ED,4,4,0,Agrees,"MDC26 definition: share of the dominant design using the material = 91.4% (c-Si, 2025)"
+2025,Al,Substitution,2,3,-1,Contradicts DOE 2023,DOE 2023 Table A.1: 3 (medium term)
+2025,Al,BA,2,2,0,Agrees,DOE 2023 Table A.1: 2 (short term)
+2025,Al,RR,1,3,-2,"Consistent with end-of-life recycling above 50%, not with the EOL-RIR proxy (tested in section 8.4)",EC 2023 EOL-RIR 32%; global EOL-RR above 50% (Graedel et al. 2011)
+2025,Al,PRS,4,3,1,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 4.59 (bands <3, ≤4.5, ≤6, >6)"
+2025,Al,ENV,3,2,1,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 46.5 (bands >60, ≥45, ≥30, <30)"
+2025,Al,Co_dependence,1,1,0,Agrees,DOE 2023 Table A.1: 1 (both terms)
+2025,Al,PD,1,1,0,Agrees,"HHI of producer shares 1,714–1,960 (bands 2,500 / 3,333 / 5,000)"
+2025,B,ED,4,3,1,Contradicts the indicator definition,"MDC26 definition: share of the dominant design using the material = 26.7% (GB-PMSG, 2025)"
+2025,B,Substitution,3,3,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,B,BA,1,2,-1,Judgement differs; workbook gives no source,Project judgement with written rationale in expert_input_ledger.csv
+2025,B,RR,4,4,0,Agrees,EC 2023 EOL-RIR 1%
+2025,B,PRS,3,3,0,Agrees,"Production-weighted scaled WGI 4.60 (bands <3, ≤4.5, ≤6, >6)"
+2025,B,ENV,3,3,0,Agrees,"Production-weighted EPI 2024 44.7 (bands >60, ≥45, ≥30, <30)"
+2025,B,Co_dependence,1,1,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,B,PD,2,2,0,Agrees,"HHI of producer shares 3,077–3,333 (bands 2,500 / 3,333 / 5,000)"
+2025,Cd,ED,1,1,0,Agrees,"MDC26 definition: share of the dominant design using the material = 4.1% (CdTe, 2025)"
+2025,Cd,Substitution,2,2,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,Cd,BA,1,1,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,Cd,RR,1,3,-2,Not supported by EOL-RIR or by global end-of-life recycling rates,EC 2023 EOL-RIR 30%
+2025,Cd,PRS,1,3,-2,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 4.56 (bands <3, ≤4.5, ≤6, >6)"
+2025,Cd,ENV,1,2,-1,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 45.2 (bands >60, ≥45, ≥30, <30)"
+2025,Cd,Co_dependence,4,4,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,Cd,PD,1,1,0,Agrees,"HHI of producer shares 1,783–2,059 (bands 2,500 / 3,333 / 5,000)"
+2025,Cr,ED,3,3,0,Agrees,"MDC26 definition: share of the dominant design using the material = 33.4% (GB-DFIG, 2025)"
+2025,Cr,Substitution,3,4,-1,Judgement differs; workbook gives no source,Project judgement with written rationale in expert_input_ledger.csv
+2025,Cr,BA,1,1,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,Cr,RR,1,4,-3,"Consistent with end-of-life recycling above 50%, not with the EOL-RIR proxy (tested in section 8.4)",EC 2023 EOL-RIR 21%; global EOL-RR above 50% (Graedel et al. 2011)
+2025,Cr,PRS,2,3,-1,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 4.97 (bands <3, ≤4.5, ≤6, >6)"
+2025,Cr,ENV,2,3,-1,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 41.4 (bands >60, ≥45, ≥30, <30)"
+2025,Cr,Co_dependence,1,1,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,Cr,PD,3,3,0,Agrees,"HHI of producer shares 3,480–3,749 (bands 2,500 / 3,333 / 5,000)"
+2025,Cu,ED,4,4,0,Agrees,"MDC26 definition: share of the dominant design using the material = 91.4% (c-Si, 2025)"
+2025,Cu,Substitution,3,3,0,Agrees,DOE 2023 Table A.1: 3 (medium term)
+2025,Cu,BA,1,2,-1,Contradicts DOE 2023,DOE 2023 Table A.1: 2 (short term)
+2025,Cu,RR,1,2,-1,"Consistent with end-of-life recycling above 50%, not with the EOL-RIR proxy (tested in section 8.4)",EC 2023 EOL-RIR 55%; global EOL-RR above 50% (Graedel et al. 2011)
+2025,Cu,PRS,2,2,0,Agrees,"Production-weighted scaled WGI 4.40 (bands <3, ≤4.5, ≤6, >6)"
+2025,Cu,ENV,2,2,0,Agrees,"Production-weighted EPI 2024 47.5 (bands >60, ≥45, ≥30, <30)"
+2025,Cu,Co_dependence,1,1,0,Agrees,DOE 2023 Table A.1: 1 (both terms)
+2025,Cu,PD,1,1,0,Agrees,"HHI of producer shares 1,130–1,458 (bands 2,500 / 3,333 / 5,000)"
+2025,Dy,ED,3,3,0,Agrees,"MDC26 definition: share of the dominant design using the material = 33.4% (GB-DFIG, 2025)"
+2025,Dy,Substitution,1,2,-1,Contradicts DOE 2023,DOE 2023 Table A.1: 2 (medium term)
+2025,Dy,BA,3,3,0,Agrees,DOE 2023 Table A.1: 3 (short term)
+2025,Dy,RR,4,4,0,Agrees,EC 2023 EOL-RIR 1%
+2025,Dy,PRS,3,3,0,Agrees,"Production-weighted scaled WGI 5.68 (bands <3, ≤4.5, ≤6, >6)"
+2025,Dy,ENV,3,3,0,Agrees,"Production-weighted EPI 2024 35.4 (bands >60, ≥45, ≥30, <30)"
+2025,Dy,Co_dependence,3,3,0,Agrees,DOE 2023 Table A.1: 3 (both terms)
+2025,Dy,PD,4,4,0,Agrees,"HHI of producer shares 10,000–10,000 (bands 2,500 / 3,333 / 5,000)"
+2025,Fe,ED,4,3,1,Contradicts the indicator definition,"MDC26 definition: share of the dominant design using the material = 33.4% (GB-DFIG, 2025)"
+2025,Fe,Substitution,4,3,1,Judgement differs; workbook gives no source,Project judgement with written rationale in expert_input_ledger.csv
+2025,Fe,BA,1,1,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,Fe,RR,1,3,-2,"Consistent with end-of-life recycling above 50%, not with the EOL-RIR proxy (tested in section 8.4)",EC 2023 EOL-RIR 31%; global EOL-RR above 50% (Graedel et al. 2011)
+2025,Fe,PRS,1,2,-1,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 3.88 (bands <3, ≤4.5, ≤6, >6)"
+2025,Fe,ENV,1,2,-1,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 51.5 (bands >60, ≥45, ≥30, <30)"
+2025,Fe,Co_dependence,1,1,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,Fe,PD,1,1,0,Agrees,"HHI of producer shares 1,965–2,324 (bands 2,500 / 3,333 / 5,000)"
+2025,Ga,ED,1,1,0,Agrees,"MDC26 definition: share of the dominant design using the material = 3.7% (CIGS, 2025)"
+2025,Ga,Substitution,3,2,1,Contradicts DOE 2023,DOE 2023 Table A.1: 2 (medium term)
+2025,Ga,BA,2,2,0,Agrees,DOE 2023 Table A.1: 2 (short term)
+2025,Ga,RR,4,4,0,Agrees,EC 2023 EOL-RIR 0%
+2025,Ga,PRS,3,3,0,Agrees,"Production-weighted scaled WGI 5.68 (bands <3, ≤4.5, ≤6, >6)"
+2025,Ga,ENV,3,3,0,Agrees,"Production-weighted EPI 2024 35.4 (bands >60, ≥45, ≥30, <30)"
+2025,Ga,Co_dependence,4,4,0,Agrees,DOE 2023 Table A.1: 4 (both terms)
+2025,Ga,PD,4,4,0,Agrees,"HHI of producer shares 8,798–8,837 (bands 2,500 / 3,333 / 5,000)"
+2025,Ge,ED,1,1,0,Agrees,"MDC26 definition: share of the dominant design using the material = 0.9% (a-Si, 2025)"
+2025,Ge,Substitution,3,2,1,Judgement differs; workbook gives no source,Project judgement with written rationale in expert_input_ledger.csv
+2025,Ge,BA,3,3,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,Ge,RR,4,4,0,Agrees,EC 2023 EOL-RIR 2%
+2025,Ge,PRS,2,3,-1,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 5.68 (bands <3, ≤4.5, ≤6, >6)"
+2025,Ge,ENV,2,3,-1,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 35.4 (bands >60, ≥45, ≥30, <30)"
+2025,Ge,Co_dependence,4,4,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,Ge,PD,4,4,0,Agrees,"HHI of producer shares 6,906–7,191 (bands 2,500 / 3,333 / 5,000)"
+2025,In,ED,1,1,0,Agrees,"MDC26 definition: share of the dominant design using the material = 3.7% (CIGS, 2025)"
+2025,In,Substitution,3,3,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,In,BA,2,2,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,In,RR,4,4,0,Agrees,EC 2023 EOL-RIR 1%
+2025,In,PRS,2,2,0,Agrees,"Production-weighted scaled WGI 4.32 (bands <3, ≤4.5, ≤6, >6)"
+2025,In,ENV,1,3,-2,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 44.8 (bands >60, ≥45, ≥30, <30)"
+2025,In,Co_dependence,4,4,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,In,PD,3,3,0,Agrees,"HHI of producer shares 3,414–3,430 (bands 2,500 / 3,333 / 5,000)"
+2025,Mn,ED,3,3,0,Agrees,"MDC26 definition: share of the dominant design using the material = 33.4% (GB-DFIG, 2025)"
+2025,Mn,Substitution,3,3,0,Agrees,DOE 2023 Table A.1: 3 (medium term)
+2025,Mn,BA,1,1,0,Agrees,DOE 2023 Table A.1: 1 (short term)
+2025,Mn,RR,1,4,-3,"Consistent with end-of-life recycling above 50%, not with the EOL-RIR proxy (tested in section 8.4)",EC 2023 EOL-RIR 9%; global EOL-RR above 50% (Graedel et al. 2011)
+2025,Mn,PRS,3,3,0,Agrees,"Production-weighted scaled WGI 4.66 (bands <3, ≤4.5, ≤6, >6)"
+2025,Mn,ENV,2,2,0,Agrees,"Production-weighted EPI 2024 47.1 (bands >60, ≥45, ≥30, <30)"
+2025,Mn,Co_dependence,1,1,0,Agrees,DOE 2023 Table A.1: 1 (both terms)
+2025,Mn,PD,1,1,0,Agrees,"HHI of producer shares 1,510–1,706 (bands 2,500 / 3,333 / 5,000)"
+2025,Mo,ED,3,3,0,Agrees,"MDC26 definition: share of the dominant design using the material = 33.4% (GB-DFIG, 2025)"
+2025,Mo,Substitution,3,3,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,Mo,BA,1,1,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,Mo,RR,1,3,-2,Not supported by EOL-RIR or by global end-of-life recycling rates,EC 2023 EOL-RIR 30%
+2025,Mo,PRS,2,2,0,Agrees,"Production-weighted scaled WGI 4.43 (bands <3, ≤4.5, ≤6, >6)"
+2025,Mo,ENV,2,3,-1,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 44.2 (bands >60, ≥45, ≥30, <30)"
+2025,Mo,Co_dependence,2,2,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,Mo,PD,1,1,0,Agrees,"HHI of producer shares 2,268–2,478 (bands 2,500 / 3,333 / 5,000)"
+2025,Nd,ED,3,3,0,Agrees,"MDC26 definition: share of the dominant design using the material = 33.4% (GB-DFIG, 2025)"
+2025,Nd,Substitution,3,3,0,Agrees,DOE 2023 Table A.1: 3 (medium term)
+2025,Nd,BA,3,2,1,Contradicts DOE 2023,DOE 2023 Table A.1: 2 (short term)
+2025,Nd,RR,4,4,0,Agrees,EC 2023 EOL-RIR 1%
+2025,Nd,PRS,3,3,0,Agrees,"Production-weighted scaled WGI 5.68 (bands <3, ≤4.5, ≤6, >6)"
+2025,Nd,ENV,3,3,0,Agrees,"Production-weighted EPI 2024 35.4 (bands >60, ≥45, ≥30, <30)"
+2025,Nd,Co_dependence,3,3,0,Agrees,DOE 2023 Table A.1: 3 (both terms)
+2025,Nd,PD,3,4,-1,Not reproducible from producer shares,"HHI of producer shares 7,208–7,436 (bands 2,500 / 3,333 / 5,000)"
+2025,Ni,ED,3,3,0,Agrees,"MDC26 definition: share of the dominant design using the material = 33.4% (GB-DFIG, 2025)"
+2025,Ni,Substitution,3,3,0,Agrees,DOE 2023 Table A.1: 3 (medium term)
+2025,Ni,BA,2,2,0,Agrees,DOE 2023 Table A.1: 2 (short term)
+2025,Ni,RR,1,4,-3,"Consistent with end-of-life recycling above 50%, not with the EOL-RIR proxy (tested in section 8.4)",EC 2023 EOL-RIR 16%; global EOL-RR above 50% (Graedel et al. 2011)
+2025,Ni,PRS,2,3,-1,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 5.29 (bands <3, ≤4.5, ≤6, >6)"
+2025,Ni,ENV,2,3,-1,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 35.6 (bands >60, ≥45, ≥30, <30)"
+2025,Ni,Co_dependence,1,2,-1,Contradicts DOE 2023,DOE 2023 Table A.1: 2 (both terms)
+2025,Ni,PD,3,3,0,Agrees,"HHI of producer shares 3,899–4,185 (bands 2,500 / 3,333 / 5,000)"
+2025,Pr,ED,4,3,1,Contradicts the indicator definition,"MDC26 definition: share of the dominant design using the material = 28.9% (DD-EESG, 2025)"
+2025,Pr,Substitution,3,2,1,Contradicts DOE 2023,DOE 2023 Table A.1: 2 (medium term)
+2025,Pr,BA,2,2,0,Agrees,DOE 2023 Table A.1: 2 (short term)
+2025,Pr,RR,4,4,0,Agrees,EC 2023 EOL-RIR 1%
+2025,Pr,PRS,3,3,0,Agrees,"Production-weighted scaled WGI 5.52 (bands <3, ≤4.5, ≤6, >6)"
+2025,Pr,ENV,3,3,0,Agrees,"Production-weighted EPI 2024 36.1 (bands >60, ≥45, ≥30, <30)"
+2025,Pr,Co_dependence,3,3,0,Agrees,DOE 2023 Table A.1: 3 (both terms)
+2025,Pr,PD,3,4,-1,Not reproducible from producer shares,"HHI of producer shares 7,354–7,354 (bands 2,500 / 3,333 / 5,000)"
+2025,Se,ED,1,1,0,Agrees,"MDC26 definition: share of the dominant design using the material = 3.7% (CIGS, 2025)"
+2025,Se,Substitution,3,2,1,Judgement differs; workbook gives no source,Project judgement with written rationale in expert_input_ledger.csv
+2025,Se,BA,1,2,-1,Judgement differs; workbook gives no source,Project judgement with written rationale in expert_input_ledger.csv
+2025,Se,RR,4,4,0,Agrees,EC 2023 EOL-RIR 1%
+2025,Se,PRS,1,3,-2,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 4.50 (bands <3, ≤4.5, ≤6, >6)"
+2025,Se,ENV,1,2,-1,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 47.3 (bands >60, ≥45, ≥30, <30)"
+2025,Se,Co_dependence,4,4,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,Se,PD,1,1,0,Agrees,"HHI of producer shares 1,708–2,037 (bands 2,500 / 3,333 / 5,000)"
+2025,Si,ED,4,4,0,Agrees,"MDC26 definition: share of the dominant design using the material = 91.4% (c-Si, 2025)"
+2025,Si,Substitution,3,3,0,Agrees,DOE 2023 Table A.1: 3 (medium term)
+2025,Si,BA,1,1,0,Agrees,DOE 2023 Table A.1: 1 (short term)
+2025,Si,RR,1,4,-3,Not supported by EOL-RIR or by global end-of-life recycling rates,EC 2023 EOL-RIR 0%
+2025,Si,PRS,1,3,-2,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 5.26 (bands <3, ≤4.5, ≤6, >6)"
+2025,Si,ENV,1,3,-2,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 40.6 (bands >60, ≥45, ≥30, <30)"
+2025,Si,Co_dependence,1,1,0,Agrees,DOE 2023 Table A.1: 1 (both terms)
+2025,Si,PD,4,4,0,Agrees,"HHI of producer shares 5,843–5,867 (bands 2,500 / 3,333 / 5,000)"
+2025,Tb,ED,3,3,0,Agrees,"MDC26 definition: share of the dominant design using the material = 28.9% (DD-EESG, 2025)"
+2025,Tb,Substitution,3,1,2,Contradicts DOE 2023,DOE 2023 Table A.1: 1 (medium term)
+2025,Tb,BA,3,3,0,Agrees,DOE 2023 Table A.1: 3 (short term)
+2025,Tb,RR,4,4,0,Agrees,EC 2023 EOL-RIR 1%
+2025,Tb,PRS,3,3,0,Agrees,"Production-weighted scaled WGI 5.68 (bands <3, ≤4.5, ≤6, >6)"
+2025,Tb,ENV,3,3,0,Agrees,"Production-weighted EPI 2024 35.4 (bands >60, ≥45, ≥30, <30)"
+2025,Tb,Co_dependence,3,3,0,Agrees,DOE 2023 Table A.1: 3 (both terms)
+2025,Tb,PD,4,4,0,Agrees,"HHI of producer shares 10,000–10,000 (bands 2,500 / 3,333 / 5,000)"
+2025,Te,ED,1,1,0,Agrees,"MDC26 definition: share of the dominant design using the material = 4.1% (CdTe, 2025)"
+2025,Te,Substitution,2,1,1,Contradicts DOE 2023,DOE 2023 Table A.1: 1 (medium term)
+2025,Te,BA,3,3,0,Agrees,DOE 2023 Table A.1: 3 (short term)
+2025,Te,RR,1,4,-3,Not supported by EOL-RIR or by global end-of-life recycling rates,EC 2023 EOL-RIR 1%
+2025,Te,PRS,1,3,-2,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 4.92 (bands <3, ≤4.5, ≤6, >6)"
+2025,Te,ENV,1,3,-2,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 42.6 (bands >60, ≥45, ≥30, <30)"
+2025,Te,Co_dependence,3,4,-1,Contradicts DOE 2023,DOE 2023 Table A.1: 4 (both terms)
+2025,Te,PD,4,3,1,"Borderline (HHI just below 5,000)","HHI of producer shares 4,971–4,980 (bands 2,500 / 3,333 / 5,000)"
+2025,Zn,ED,4,3,1,Contradicts the indicator definition,"MDC26 definition: share of the dominant design using the material = 33.4% (GB-DFIG, 2025)"
+2025,Zn,Substitution,4,2,2,Judgement differs; workbook gives no source,Project judgement with written rationale in expert_input_ledger.csv
+2025,Zn,BA,2,1,1,Judgement differs; workbook gives no source,Project judgement with written rationale in expert_input_ledger.csv
+2025,Zn,RR,1,3,-2,"Consistent with end-of-life recycling above 50%, not with the EOL-RIR proxy (tested in section 8.4)",EC 2023 EOL-RIR 34%; global EOL-RR above 50% (Graedel et al. 2011)
+2025,Zn,PRS,1,3,-2,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 4.98 (bands <3, ≤4.5, ≤6, >6)"
+2025,Zn,ENV,1,3,-2,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 42.9 (bands >60, ≥45, ≥30, <30)"
+2025,Zn,Co_dependence,1,1,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2025,Zn,PD,1,1,0,Agrees,"HHI of producer shares 1,470–1,776 (bands 2,500 / 3,333 / 5,000)"
+2050,Ag,ED,4,4,0,Agrees,"MDC26 definition: share of the dominant design using the material = 77.0% (c-Si, 2050)"
+2050,Ag,Substitution,1,3,-2,Judgement differs; workbook gives no source,Project judgement with written rationale in expert_input_ledger.csv
+2050,Ag,BA,2,3,-1,Judgement differs; lower than the 2025 score,"Project rule max(BA 2025 = 3, JRC-based 2050 judgement = 2)"
+2050,Ag,RR,2,4,-2,"Consistent with end-of-life recycling above 50%, not with the EOL-RIR proxy (tested in section 8.4)",EC 2023 EOL-RIR 4%; global EOL-RR above 50% (Graedel et al. 2011)
+2050,Ag,PRS,2,3,-1,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 5.05 (bands <3, ≤4.5, ≤6, >6)"
+2050,Ag,ENV,1,2,-1,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 46.7 (bands >60, ≥45, ≥30, <30)"
+2050,Ag,Co_dependence,2,2,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2050,Ag,PD,1,1,0,Agrees,"HHI of producer shares 1,099–1,398 (bands 2,500 / 3,333 / 5,000)"
+2050,Al,ED,4,4,0,Agrees,"MDC26 definition: share of the dominant design using the material = 77.0% (c-Si, 2050)"
+2050,Al,Substitution,2,3,-1,Contradicts DOE 2023,DOE 2023 Table A.1: 3 (medium term)
+2050,Al,BA,2,2,0,Agrees,"Project rule max(BA 2025 = 2, JRC-based 2050 judgement = 1); DOE 2023 medium term: 3"
+2050,Al,RR,1,3,-2,"Consistent with end-of-life recycling above 50%, not with the EOL-RIR proxy (tested in section 8.4)",EC 2023 EOL-RIR 32%; global EOL-RR above 50% (Graedel et al. 2011)
+2050,Al,PRS,4,3,1,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 4.59 (bands <3, ≤4.5, ≤6, >6)"
+2050,Al,ENV,3,2,1,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 46.5 (bands >60, ≥45, ≥30, <30)"
+2050,Al,Co_dependence,1,1,0,Agrees,DOE 2023 Table A.1: 1 (both terms)
+2050,Al,PD,1,1,0,Agrees,"HHI of producer shares 1,714–1,960 (bands 2,500 / 3,333 / 5,000)"
+2050,B,ED,4,3,1,Contradicts the indicator definition,"MDC26 definition: share of the dominant design using the material = 40.0% (GB-PMSG, 2050)"
+2050,B,Substitution,3,3,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2050,B,BA,1,2,-1,Judgement differs; lower than the 2025 score,"Project rule max(BA 2025 = 2, JRC-based 2050 judgement = 1)"
+2050,B,RR,4,4,0,Agrees,EC 2023 EOL-RIR 1%
+2050,B,PRS,3,3,0,Agrees,"Production-weighted scaled WGI 4.60 (bands <3, ≤4.5, ≤6, >6)"
+2050,B,ENV,3,3,0,Agrees,"Production-weighted EPI 2024 44.7 (bands >60, ≥45, ≥30, <30)"
+2050,B,Co_dependence,1,1,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2050,B,PD,2,2,0,Agrees,"HHI of producer shares 3,077–3,333 (bands 2,500 / 3,333 / 5,000)"
+2050,Cd,ED,1,2,-1,Contradicts the indicator definition,"MDC26 definition: share of the dominant design using the material = 10.0% (CdTe, 2050)"
+2050,Cd,Substitution,2,2,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2050,Cd,BA,1,1,0,Agrees,"Project rule max(BA 2025 = 1, JRC-based 2050 judgement = 1)"
+2050,Cd,RR,1,3,-2,Not supported by EOL-RIR or by global end-of-life recycling rates,EC 2023 EOL-RIR 30%
+2050,Cd,PRS,1,3,-2,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 4.56 (bands <3, ≤4.5, ≤6, >6)"
+2050,Cd,ENV,1,2,-1,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 45.2 (bands >60, ≥45, ≥30, <30)"
+2050,Cd,Co_dependence,4,4,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2050,Cd,PD,1,1,0,Agrees,"HHI of producer shares 1,783–2,059 (bands 2,500 / 3,333 / 5,000)"
+2050,Cr,ED,4,3,1,Contradicts the indicator definition,"MDC26 definition: share of the dominant design using the material = 40.0% (GB-PMSG, 2050)"
+2050,Cr,Substitution,3,4,-1,Judgement differs; workbook gives no source,Project judgement with written rationale in expert_input_ledger.csv
+2050,Cr,BA,1,1,0,Agrees,"Project rule max(BA 2025 = 1, JRC-based 2050 judgement = 1)"
+2050,Cr,RR,1,4,-3,"Consistent with end-of-life recycling above 50%, not with the EOL-RIR proxy (tested in section 8.4)",EC 2023 EOL-RIR 21%; global EOL-RR above 50% (Graedel et al. 2011)
+2050,Cr,PRS,2,3,-1,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 4.97 (bands <3, ≤4.5, ≤6, >6)"
+2050,Cr,ENV,2,3,-1,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 41.4 (bands >60, ≥45, ≥30, <30)"
+2050,Cr,Co_dependence,1,1,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2050,Cr,PD,3,3,0,Agrees,"HHI of producer shares 3,480–3,749 (bands 2,500 / 3,333 / 5,000)"
+2050,Cu,ED,4,4,0,Agrees,"MDC26 definition: share of the dominant design using the material = 77.0% (c-Si, 2050)"
+2050,Cu,Substitution,3,3,0,Agrees,DOE 2023 Table A.1: 3 (medium term)
+2050,Cu,BA,1,2,-1,Judgement differs; lower than the 2025 score,"Project rule max(BA 2025 = 2, JRC-based 2050 judgement = 1); DOE 2023 medium term: 3"
+2050,Cu,RR,1,2,-1,"Consistent with end-of-life recycling above 50%, not with the EOL-RIR proxy (tested in section 8.4)",EC 2023 EOL-RIR 55%; global EOL-RR above 50% (Graedel et al. 2011)
+2050,Cu,PRS,2,2,0,Agrees,"Production-weighted scaled WGI 4.40 (bands <3, ≤4.5, ≤6, >6)"
+2050,Cu,ENV,2,2,0,Agrees,"Production-weighted EPI 2024 47.5 (bands >60, ≥45, ≥30, <30)"
+2050,Cu,Co_dependence,1,1,0,Agrees,DOE 2023 Table A.1: 1 (both terms)
+2050,Cu,PD,1,1,0,Agrees,"HHI of producer shares 1,130–1,458 (bands 2,500 / 3,333 / 5,000)"
+2050,Dy,ED,3,3,0,Agrees,"MDC26 definition: share of the dominant design using the material = 40.0% (GB-PMSG, 2050)"
+2050,Dy,Substitution,1,2,-1,Contradicts DOE 2023,DOE 2023 Table A.1: 2 (medium term)
+2050,Dy,BA,3,4,-1,Judgement differs; workbook gives no source,"Project rule max(BA 2025 = 3, JRC-based 2050 judgement = 4); DOE 2023 medium term: 4"
+2050,Dy,RR,4,4,0,Agrees,EC 2023 EOL-RIR 1%
+2050,Dy,PRS,3,3,0,Agrees,"Production-weighted scaled WGI 5.68 (bands <3, ≤4.5, ≤6, >6)"
+2050,Dy,ENV,3,3,0,Agrees,"Production-weighted EPI 2024 35.4 (bands >60, ≥45, ≥30, <30)"
+2050,Dy,Co_dependence,3,3,0,Agrees,DOE 2023 Table A.1: 3 (both terms)
+2050,Dy,PD,4,4,0,Agrees,"HHI of producer shares 10,000–10,000 (bands 2,500 / 3,333 / 5,000)"
+2050,Fe,ED,4,3,1,Contradicts the indicator definition,"MDC26 definition: share of the dominant design using the material = 40.0% (GB-PMSG, 2050)"
+2050,Fe,Substitution,4,3,1,Judgement differs; workbook gives no source,Project judgement with written rationale in expert_input_ledger.csv
+2050,Fe,BA,1,1,0,Agrees,"Project rule max(BA 2025 = 1, JRC-based 2050 judgement = 1)"
+2050,Fe,RR,1,3,-2,"Consistent with end-of-life recycling above 50%, not with the EOL-RIR proxy (tested in section 8.4)",EC 2023 EOL-RIR 31%; global EOL-RR above 50% (Graedel et al. 2011)
+2050,Fe,PRS,1,2,-1,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 3.88 (bands <3, ≤4.5, ≤6, >6)"
+2050,Fe,ENV,1,2,-1,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 51.5 (bands >60, ≥45, ≥30, <30)"
+2050,Fe,Co_dependence,1,1,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2050,Fe,PD,1,1,0,Agrees,"HHI of producer shares 1,965–2,324 (bands 2,500 / 3,333 / 5,000)"
+2050,Ga,ED,2,2,0,Agrees,"MDC26 definition: share of the dominant design using the material = 10.0% (CIGS, 2050)"
+2050,Ga,Substitution,3,2,1,Contradicts DOE 2023,DOE 2023 Table A.1: 2 (medium term)
+2050,Ga,BA,2,3,-1,Judgement differs; workbook gives no source,"Project rule max(BA 2025 = 2, JRC-based 2050 judgement = 3); DOE 2023 medium term: 3"
+2050,Ga,RR,4,4,0,Agrees,EC 2023 EOL-RIR 0%
+2050,Ga,PRS,3,3,0,Agrees,"Production-weighted scaled WGI 5.68 (bands <3, ≤4.5, ≤6, >6)"
+2050,Ga,ENV,3,3,0,Agrees,"Production-weighted EPI 2024 35.4 (bands >60, ≥45, ≥30, <30)"
+2050,Ga,Co_dependence,4,4,0,Agrees,DOE 2023 Table A.1: 4 (both terms)
+2050,Ga,PD,4,4,0,Agrees,"HHI of producer shares 8,798–8,837 (bands 2,500 / 3,333 / 5,000)"
+2050,Ge,ED,1,1,0,Agrees,"MDC26 definition: share of the dominant design using the material = 3.0% (a-Si, 2050)"
+2050,Ge,Substitution,3,2,1,Judgement differs; workbook gives no source,Project judgement with written rationale in expert_input_ledger.csv
+2050,Ge,BA,3,4,-1,Judgement differs; workbook gives no source,"Project rule max(BA 2025 = 3, JRC-based 2050 judgement = 4)"
+2050,Ge,RR,4,4,0,Agrees,EC 2023 EOL-RIR 2%
+2050,Ge,PRS,2,3,-1,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 5.68 (bands <3, ≤4.5, ≤6, >6)"
+2050,Ge,ENV,2,3,-1,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 35.4 (bands >60, ≥45, ≥30, <30)"
+2050,Ge,Co_dependence,4,4,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2050,Ge,PD,4,4,0,Agrees,"HHI of producer shares 6,906–7,191 (bands 2,500 / 3,333 / 5,000)"
+2050,In,ED,3,2,1,Contradicts the indicator definition,"MDC26 definition: share of the dominant design using the material = 10.0% (CIGS, 2050)"
+2050,In,Substitution,3,3,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2050,In,BA,4,3,1,Judgement differs; workbook gives no source,"Project rule max(BA 2025 = 2, JRC-based 2050 judgement = 3)"
+2050,In,RR,4,4,0,Agrees,EC 2023 EOL-RIR 1%
+2050,In,PRS,2,2,0,Agrees,"Production-weighted scaled WGI 4.32 (bands <3, ≤4.5, ≤6, >6)"
+2050,In,ENV,1,3,-2,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 44.8 (bands >60, ≥45, ≥30, <30)"
+2050,In,Co_dependence,4,4,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2050,In,PD,3,3,0,Agrees,"HHI of producer shares 3,414–3,430 (bands 2,500 / 3,333 / 5,000)"
+2050,Mn,ED,4,3,1,Contradicts the indicator definition,"MDC26 definition: share of the dominant design using the material = 40.0% (GB-PMSG, 2050)"
+2050,Mn,Substitution,3,3,0,Agrees,DOE 2023 Table A.1: 3 (medium term)
+2050,Mn,BA,1,1,0,Agrees,"Project rule max(BA 2025 = 1, JRC-based 2050 judgement = 1); DOE 2023 medium term: 2"
+2050,Mn,RR,1,4,-3,"Consistent with end-of-life recycling above 50%, not with the EOL-RIR proxy (tested in section 8.4)",EC 2023 EOL-RIR 9%; global EOL-RR above 50% (Graedel et al. 2011)
+2050,Mn,PRS,3,3,0,Agrees,"Production-weighted scaled WGI 4.66 (bands <3, ≤4.5, ≤6, >6)"
+2050,Mn,ENV,2,2,0,Agrees,"Production-weighted EPI 2024 47.1 (bands >60, ≥45, ≥30, <30)"
+2050,Mn,Co_dependence,1,1,0,Agrees,DOE 2023 Table A.1: 1 (both terms)
+2050,Mn,PD,1,1,0,Agrees,"HHI of producer shares 1,510–1,706 (bands 2,500 / 3,333 / 5,000)"
+2050,Mo,ED,4,3,1,Contradicts the indicator definition,"MDC26 definition: share of the dominant design using the material = 40.0% (GB-PMSG, 2050)"
+2050,Mo,Substitution,3,3,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2050,Mo,BA,2,1,1,Judgement differs; workbook gives no source,"Project rule max(BA 2025 = 1, JRC-based 2050 judgement = 1)"
+2050,Mo,RR,1,3,-2,Not supported by EOL-RIR or by global end-of-life recycling rates,EC 2023 EOL-RIR 30%
+2050,Mo,PRS,2,2,0,Agrees,"Production-weighted scaled WGI 4.43 (bands <3, ≤4.5, ≤6, >6)"
+2050,Mo,ENV,2,3,-1,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 44.2 (bands >60, ≥45, ≥30, <30)"
+2050,Mo,Co_dependence,2,2,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2050,Mo,PD,1,1,0,Agrees,"HHI of producer shares 2,268–2,478 (bands 2,500 / 3,333 / 5,000)"
+2050,Nd,ED,4,3,1,Contradicts the indicator definition,"MDC26 definition: share of the dominant design using the material = 40.0% (GB-PMSG, 2050)"
+2050,Nd,Substitution,3,3,0,Agrees,DOE 2023 Table A.1: 3 (medium term)
+2050,Nd,BA,4,4,0,Agrees,"Project rule max(BA 2025 = 2, JRC-based 2050 judgement = 4); DOE 2023 medium term: 4"
+2050,Nd,RR,4,4,0,Agrees,EC 2023 EOL-RIR 1%
+2050,Nd,PRS,3,3,0,Agrees,"Production-weighted scaled WGI 5.68 (bands <3, ≤4.5, ≤6, >6)"
+2050,Nd,ENV,3,3,0,Agrees,"Production-weighted EPI 2024 35.4 (bands >60, ≥45, ≥30, <30)"
+2050,Nd,Co_dependence,3,3,0,Agrees,DOE 2023 Table A.1: 3 (both terms)
+2050,Nd,PD,3,4,-1,Not reproducible from producer shares,"HHI of producer shares 7,208–7,436 (bands 2,500 / 3,333 / 5,000)"
+2050,Ni,ED,4,3,1,Contradicts the indicator definition,"MDC26 definition: share of the dominant design using the material = 40.0% (GB-PMSG, 2050)"
+2050,Ni,Substitution,3,3,0,Agrees,DOE 2023 Table A.1: 3 (medium term)
+2050,Ni,BA,2,2,0,Agrees,"Project rule max(BA 2025 = 2, JRC-based 2050 judgement = 1); DOE 2023 medium term: 3"
+2050,Ni,RR,1,4,-3,"Consistent with end-of-life recycling above 50%, not with the EOL-RIR proxy (tested in section 8.4)",EC 2023 EOL-RIR 16%; global EOL-RR above 50% (Graedel et al. 2011)
+2050,Ni,PRS,2,3,-1,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 5.29 (bands <3, ≤4.5, ≤6, >6)"
+2050,Ni,ENV,2,3,-1,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 35.6 (bands >60, ≥45, ≥30, <30)"
+2050,Ni,Co_dependence,1,2,-1,Contradicts DOE 2023,DOE 2023 Table A.1: 2 (both terms)
+2050,Ni,PD,3,3,0,Agrees,"HHI of producer shares 3,899–4,185 (bands 2,500 / 3,333 / 5,000)"
+2050,Pr,ED,4,3,1,Contradicts the indicator definition,"MDC26 definition: share of the dominant design using the material = 40.0% (GB-PMSG, 2050)"
+2050,Pr,Substitution,3,2,1,Contradicts DOE 2023,DOE 2023 Table A.1: 2 (medium term)
+2050,Pr,BA,3,3,0,Agrees,"Project rule max(BA 2025 = 2, JRC-based 2050 judgement = 3); DOE 2023 medium term: 4"
+2050,Pr,RR,4,4,0,Agrees,EC 2023 EOL-RIR 1%
+2050,Pr,PRS,3,3,0,Agrees,"Production-weighted scaled WGI 5.52 (bands <3, ≤4.5, ≤6, >6)"
+2050,Pr,ENV,3,3,0,Agrees,"Production-weighted EPI 2024 36.1 (bands >60, ≥45, ≥30, <30)"
+2050,Pr,Co_dependence,3,3,0,Agrees,DOE 2023 Table A.1: 3 (both terms)
+2050,Pr,PD,3,4,-1,Not reproducible from producer shares,"HHI of producer shares 7,354–7,354 (bands 2,500 / 3,333 / 5,000)"
+2050,Se,ED,2,2,0,Agrees,"MDC26 definition: share of the dominant design using the material = 10.0% (CIGS, 2050)"
+2050,Se,Substitution,3,2,1,Judgement differs; workbook gives no source,Project judgement with written rationale in expert_input_ledger.csv
+2050,Se,BA,2,3,-1,Judgement differs; workbook gives no source,"Project rule max(BA 2025 = 2, JRC-based 2050 judgement = 3)"
+2050,Se,RR,4,4,0,Agrees,EC 2023 EOL-RIR 1%
+2050,Se,PRS,1,3,-2,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 4.50 (bands <3, ≤4.5, ≤6, >6)"
+2050,Se,ENV,1,2,-1,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 47.3 (bands >60, ≥45, ≥30, <30)"
+2050,Se,Co_dependence,4,4,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2050,Se,PD,1,1,0,Agrees,"HHI of producer shares 1,708–2,037 (bands 2,500 / 3,333 / 5,000)"
+2050,Si,ED,4,4,0,Agrees,"MDC26 definition: share of the dominant design using the material = 77.0% (c-Si, 2050)"
+2050,Si,Substitution,3,3,0,Agrees,DOE 2023 Table A.1: 3 (medium term)
+2050,Si,BA,2,3,-1,Matches the DOE medium-term score (alternative tested in section 8.4),"Project rule max(BA 2025 = 1, JRC-based 2050 judgement = 3); DOE 2023 medium term: 2"
+2050,Si,RR,1,4,-3,Not supported by EOL-RIR or by global end-of-life recycling rates,EC 2023 EOL-RIR 0%
+2050,Si,PRS,1,3,-2,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 5.26 (bands <3, ≤4.5, ≤6, >6)"
+2050,Si,ENV,1,3,-2,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 40.6 (bands >60, ≥45, ≥30, <30)"
+2050,Si,Co_dependence,1,1,0,Agrees,DOE 2023 Table A.1: 1 (both terms)
+2050,Si,PD,4,4,0,Agrees,"HHI of producer shares 5,843–5,867 (bands 2,500 / 3,333 / 5,000)"
+2050,Tb,ED,4,3,1,Contradicts the indicator definition,"MDC26 definition: share of the dominant design using the material = 40.0% (GB-PMSG, 2050)"
+2050,Tb,Substitution,3,1,2,Contradicts DOE 2023,DOE 2023 Table A.1: 1 (medium term)
+2050,Tb,BA,4,4,0,Agrees,"Project rule max(BA 2025 = 3, JRC-based 2050 judgement = 4); DOE 2023 medium term: 4"
+2050,Tb,RR,4,4,0,Agrees,EC 2023 EOL-RIR 1%
+2050,Tb,PRS,3,3,0,Agrees,"Production-weighted scaled WGI 5.68 (bands <3, ≤4.5, ≤6, >6)"
+2050,Tb,ENV,3,3,0,Agrees,"Production-weighted EPI 2024 35.4 (bands >60, ≥45, ≥30, <30)"
+2050,Tb,Co_dependence,3,3,0,Agrees,DOE 2023 Table A.1: 3 (both terms)
+2050,Tb,PD,4,4,0,Agrees,"HHI of producer shares 10,000–10,000 (bands 2,500 / 3,333 / 5,000)"
+2050,Te,ED,2,2,0,Agrees,"MDC26 definition: share of the dominant design using the material = 10.0% (CdTe, 2050)"
+2050,Te,Substitution,2,1,1,Contradicts DOE 2023,DOE 2023 Table A.1: 1 (medium term)
+2050,Te,BA,4,4,0,Agrees,"Project rule max(BA 2025 = 3, JRC-based 2050 judgement = 4); DOE 2023 medium term: 4"
+2050,Te,RR,1,4,-3,Not supported by EOL-RIR or by global end-of-life recycling rates,EC 2023 EOL-RIR 1%
+2050,Te,PRS,1,3,-2,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 4.92 (bands <3, ≤4.5, ≤6, >6)"
+2050,Te,ENV,1,3,-2,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 42.6 (bands >60, ≥45, ≥30, <30)"
+2050,Te,Co_dependence,3,4,-1,Contradicts DOE 2023,DOE 2023 Table A.1: 4 (both terms)
+2050,Te,PD,4,3,1,"Borderline (HHI just below 5,000)","HHI of producer shares 4,971–4,980 (bands 2,500 / 3,333 / 5,000)"
+2050,Zn,ED,4,3,1,Contradicts the indicator definition,"MDC26 definition: share of the dominant design using the material = 40.0% (GB-PMSG, 2050)"
+2050,Zn,Substitution,4,2,2,Judgement differs; workbook gives no source,Project judgement with written rationale in expert_input_ledger.csv
+2050,Zn,BA,2,1,1,Judgement differs; workbook gives no source,"Project rule max(BA 2025 = 1, JRC-based 2050 judgement = 1)"
+2050,Zn,RR,1,3,-2,"Consistent with end-of-life recycling above 50%, not with the EOL-RIR proxy (tested in section 8.4)",EC 2023 EOL-RIR 34%; global EOL-RR above 50% (Graedel et al. 2011)
+2050,Zn,PRS,1,3,-2,Not reproducible from producer-country WGI,"Production-weighted scaled WGI 4.98 (bands <3, ≤4.5, ≤6, >6)"
+2050,Zn,ENV,1,3,-2,Not reproducible from producer-country EPI,"Production-weighted EPI 2024 42.9 (bands >60, ≥45, ≥30, <30)"
+2050,Zn,Co_dependence,1,1,0,Agrees,Project judgement with written rationale in expert_input_ledger.csv
+2050,Zn,PD,1,1,0,Agrees,"HHI of producer shares 1,470–1,776 (bands 2,500 / 3,333 / 5,000)"
