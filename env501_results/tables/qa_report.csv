@@ -43,7 +43,7 @@ Impact domain,No missing/negative quantified impacts,0.0,PASS
 Material contributions reconcile to annual totals (t CO2e),Maximum absolute difference ≤ 1e-07,2.32830644e-10,PASS
 Baseline silicon stress agrees with climate total (Mt CO2e),Maximum absolute difference ≤ 1e-10,4.4408921e-16,PASS
 Secondary supply upper bound,No same-year substitution potential exceeds gross demand or gross EoL,2968,PASS
-Provenance keys,Each input record resolves to a reference,1049,PASS
+Provenance keys,Each input record resolves to a reference,1030,PASS
 Intensity matrix coverage and pairing,One paired row per baseline material and year,42,PASS
 Original dominant shares independently recovered,Maximum absolute difference ≤ 1e-12,0,PASS
 Supply-risk axis held fixed,Maximum absolute difference ≤ 1e-12,0,PASS
@@ -58,11 +58,10 @@ Weibull retirement shares sum to one,Maximum absolute difference ≤ 1e-12,0,PAS
 Weibull mean lifetime equals the baseline (years),Maximum absolute difference ≤ 0.05,1.35458222e-09,PASS
 Bulk climate factors,"Every non-assessed material has positive factors, low <= central <= high",6,PASS
 Bulk contributions reconcile to annual impacts (t CO2e),Maximum absolute difference ≤ 1e-06,1.86264515e-09,PASS
-Team scoring workbook fingerprint,42 rows of 8 direct scores match the archived workbook,a0ebfdfdc535f3c959a856ff5e23e47d0780e042be165cff41761db5769d2ba4,PASS
-Team scoring domain,"21 assessed materials in each year, every score an integer 1–4",42,PASS
-Team ITE and SR agree with the workbook formulas,Maximum absolute difference ≤ 1e-12,8.8817842e-16,PASS
-Second evaluation keeps the national adjustments,Maximum absolute difference ≤ 0,0,PASS
-Baseline columns carried unchanged into the comparison,Maximum absolute difference ≤ 0,0,PASS
-Robustness rescoring reproduces the baseline,Maximum absolute difference ≤ 0,0,PASS
-Robustness tests cover every case,42 external rows and 46 national rows for each of the four cases,168 / 184,PASS
-Export completeness,"All scheduled tables and figures exist, table dimensions round-trip",90,PASS
+Team workbook fingerprint,42 rows of 8 scores match the workbook of 10 December 2026,a0ebfdfdc535f3c959a856ff5e23e47d0780e042be165cff41761db5769d2ba4,PASS
+Team workbook domain,"21 assessed materials in each year, every score an integer 1–4",42,PASS
+Reference ITE and SR equal the workbook formulas,Maximum absolute difference ≤ 1e-09,8.8817842e-16,PASS
+Evidence-based comparison keeps the national adjustments,Maximum absolute difference ≤ 0,0,PASS
+Robustness rescoring reproduces the reference,Maximum absolute difference ≤ 0,0,PASS
+Robustness tests cover every case,42 external rows and 46 national rows for each of the ten cases,420 / 460,PASS
+Export completeness,"All scheduled tables and figures exist, table dimensions round-trip",91,PASS

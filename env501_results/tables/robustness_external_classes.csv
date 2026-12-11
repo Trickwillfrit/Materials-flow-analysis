@@ -1,169 +1,421 @@
-Year,Material,RR,BA,ITE,SR,Class,Test,Class_changed
-2025,Ag,4,3,3.7,2.5,Near-critical,Baseline,False
-2025,Al,3,2,3.7,1.9,Non-critical,Baseline,False
-2025,B,4,2,3.0,2.3,Near-critical,Baseline,False
-2025,Cd,3,1,1.3,1.8,Non-critical,Baseline,False
-2025,Cr,4,1,3.3,2.1,Near-critical,Baseline,False
-2025,Cu,2,2,3.7,1.7,Non-critical,Baseline,False
-2025,Dy,4,3,2.7,3.3,Near-critical,Baseline,False
-2025,Fe,3,1,3.0,1.4,Non-critical,Baseline,False
-2025,Ga,4,2,1.3,3.0,Non-critical,Baseline,False
-2025,Ge,4,3,1.3,3.4,Non-critical,Baseline,False
-2025,In,4,2,1.6,2.7,Non-critical,Baseline,False
-2025,Mn,4,1,3.0,1.6,Non-critical,Baseline,False
-2025,Mo,3,1,3.0,1.6,Non-critical,Baseline,False
-2025,Nd,4,2,3.0,2.9,Near-critical,Baseline,False
-2025,Ni,4,2,3.0,2.6,Near-critical,Baseline,False
-2025,Pr,4,2,2.7,2.9,Non-critical,Baseline,False
-2025,Se,4,2,1.3,2.3,Non-critical,Baseline,False
-2025,Si,4,1,3.7,2.3,Near-critical,Baseline,False
-2025,Tb,4,3,2.4,3.3,Near-critical,Baseline,False
-2025,Te,4,3,1.0,3.2,Non-critical,Baseline,False
-2025,Zn,3,1,2.7,1.6,Non-critical,Baseline,False
-2050,Ag,4,3,3.7,2.5,Near-critical,Baseline,False
-2050,Al,3,2,3.7,1.9,Non-critical,Baseline,False
-2050,B,4,2,3.0,2.3,Near-critical,Baseline,False
-2050,Cd,3,1,2.0,1.8,Non-critical,Baseline,False
-2050,Cr,4,1,3.3,2.1,Near-critical,Baseline,False
-2050,Cu,2,2,3.7,1.7,Non-critical,Baseline,False
-2050,Dy,4,4,2.7,3.7,Near-critical,Baseline,False
-2050,Fe,3,1,3.0,1.4,Non-critical,Baseline,False
-2050,Ga,4,3,2.0,3.4,Near-critical,Baseline,False
-2050,Ge,4,4,1.3,3.8,Non-critical,Baseline,False
-2050,In,4,3,2.3,3.1,Near-critical,Baseline,False
-2050,Mn,4,1,3.0,1.6,Non-critical,Baseline,False
-2050,Mo,3,1,3.0,1.6,Non-critical,Baseline,False
-2050,Nd,4,4,3.0,3.7,Critical,Baseline,False
-2050,Ni,4,2,3.0,2.6,Near-critical,Baseline,False
-2050,Pr,4,3,2.7,3.3,Near-critical,Baseline,False
-2050,Se,4,3,2.0,2.7,Non-critical,Baseline,False
-2050,Si,4,3,3.7,3.1,Critical,Baseline,False
-2050,Tb,4,4,2.4,3.7,Near-critical,Baseline,False
-2050,Te,4,4,1.7,3.6,Non-critical,Baseline,False
-2050,Zn,3,1,2.7,1.6,Non-critical,Baseline,False
-2025,Ag,4,3,3.7,2.5,Near-critical,Five-year demand windows,False
-2025,Al,3,2,3.7,1.9,Non-critical,Five-year demand windows,False
-2025,B,4,2,3.0,2.3,Near-critical,Five-year demand windows,False
-2025,Cd,3,1,1.3,1.8,Non-critical,Five-year demand windows,False
-2025,Cr,4,1,3.3,2.1,Near-critical,Five-year demand windows,False
-2025,Cu,2,2,3.7,1.7,Non-critical,Five-year demand windows,False
-2025,Dy,4,3,2.7,3.3,Near-critical,Five-year demand windows,False
-2025,Fe,3,1,3.0,1.4,Non-critical,Five-year demand windows,False
-2025,Ga,4,2,1.3,3.0,Non-critical,Five-year demand windows,False
-2025,Ge,4,3,1.3,3.4,Non-critical,Five-year demand windows,False
-2025,In,4,2,1.6,2.7,Non-critical,Five-year demand windows,False
-2025,Mn,4,1,3.0,1.6,Non-critical,Five-year demand windows,False
-2025,Mo,3,1,3.0,1.6,Non-critical,Five-year demand windows,False
-2025,Nd,4,2,3.0,2.9,Near-critical,Five-year demand windows,False
-2025,Ni,4,2,3.0,2.6,Near-critical,Five-year demand windows,False
-2025,Pr,4,2,2.7,2.9,Non-critical,Five-year demand windows,False
-2025,Se,4,2,1.3,2.3,Non-critical,Five-year demand windows,False
-2025,Si,4,1,3.7,2.3,Near-critical,Five-year demand windows,False
-2025,Tb,4,3,2.4,3.3,Near-critical,Five-year demand windows,False
-2025,Te,4,3,1.0,3.2,Non-critical,Five-year demand windows,False
-2025,Zn,3,1,2.7,1.6,Non-critical,Five-year demand windows,False
-2050,Ag,4,3,3.7,2.5,Near-critical,Five-year demand windows,False
-2050,Al,3,2,3.7,1.9,Non-critical,Five-year demand windows,False
-2050,B,4,2,3.0,2.3,Near-critical,Five-year demand windows,False
-2050,Cd,3,1,2.0,1.8,Non-critical,Five-year demand windows,False
-2050,Cr,4,1,3.3,2.1,Near-critical,Five-year demand windows,False
-2050,Cu,2,2,3.7,1.7,Non-critical,Five-year demand windows,False
-2050,Dy,4,4,2.7,3.7,Near-critical,Five-year demand windows,False
-2050,Fe,3,1,3.0,1.4,Non-critical,Five-year demand windows,False
-2050,Ga,4,3,2.0,3.4,Near-critical,Five-year demand windows,False
-2050,Ge,4,4,1.3,3.8,Non-critical,Five-year demand windows,False
-2050,In,4,3,2.3,3.1,Near-critical,Five-year demand windows,False
-2050,Mn,4,1,3.0,1.6,Non-critical,Five-year demand windows,False
-2050,Mo,3,1,3.0,1.6,Non-critical,Five-year demand windows,False
-2050,Nd,4,4,3.0,3.7,Critical,Five-year demand windows,False
-2050,Ni,4,2,3.0,2.6,Near-critical,Five-year demand windows,False
-2050,Pr,4,3,2.7,3.3,Near-critical,Five-year demand windows,False
-2050,Se,4,3,2.0,2.7,Non-critical,Five-year demand windows,False
-2050,Si,4,3,3.7,3.1,Critical,Five-year demand windows,False
-2050,Tb,4,4,2.4,3.7,Near-critical,Five-year demand windows,False
-2050,Te,4,4,1.7,3.6,Non-critical,Five-year demand windows,False
-2050,Zn,3,1,2.7,1.6,Non-critical,Five-year demand windows,False
-2025,Ag,2,3,3.7,2.3,Near-critical,Recycling at end of life,False
-2025,Al,2,2,3.7,1.8,Non-critical,Recycling at end of life,False
-2025,B,4,2,3.0,2.3,Near-critical,Recycling at end of life,False
-2025,Cd,3,1,1.3,1.8,Non-critical,Recycling at end of life,False
-2025,Cr,2,1,3.3,1.9,Non-critical,Recycling at end of life,True
-2025,Cu,2,2,3.7,1.7,Non-critical,Recycling at end of life,False
-2025,Dy,4,3,2.7,3.3,Near-critical,Recycling at end of life,False
-2025,Fe,2,1,3.0,1.3,Non-critical,Recycling at end of life,False
-2025,Ga,4,2,1.3,3.0,Non-critical,Recycling at end of life,False
-2025,Ge,4,3,1.3,3.4,Non-critical,Recycling at end of life,False
-2025,In,4,2,1.6,2.7,Non-critical,Recycling at end of life,False
-2025,Mn,2,1,3.0,1.4,Non-critical,Recycling at end of life,False
-2025,Mo,3,1,3.0,1.6,Non-critical,Recycling at end of life,False
-2025,Nd,4,2,3.0,2.9,Near-critical,Recycling at end of life,False
-2025,Ni,2,2,3.0,2.4,Near-critical,Recycling at end of life,False
-2025,Pr,4,2,2.7,2.9,Non-critical,Recycling at end of life,False
-2025,Se,4,2,1.3,2.3,Non-critical,Recycling at end of life,False
-2025,Si,4,1,3.7,2.3,Near-critical,Recycling at end of life,False
-2025,Tb,4,3,2.4,3.3,Near-critical,Recycling at end of life,False
-2025,Te,4,3,1.0,3.2,Non-critical,Recycling at end of life,False
-2025,Zn,2,1,2.7,1.5,Non-critical,Recycling at end of life,False
-2050,Ag,2,3,3.7,2.3,Near-critical,Recycling at end of life,False
-2050,Al,2,2,3.7,1.8,Non-critical,Recycling at end of life,False
-2050,B,4,2,3.0,2.3,Near-critical,Recycling at end of life,False
-2050,Cd,3,1,2.0,1.8,Non-critical,Recycling at end of life,False
-2050,Cr,2,1,3.3,1.9,Non-critical,Recycling at end of life,True
-2050,Cu,2,2,3.7,1.7,Non-critical,Recycling at end of life,False
-2050,Dy,4,4,2.7,3.7,Near-critical,Recycling at end of life,False
-2050,Fe,2,1,3.0,1.3,Non-critical,Recycling at end of life,False
-2050,Ga,4,3,2.0,3.4,Near-critical,Recycling at end of life,False
-2050,Ge,4,4,1.3,3.8,Non-critical,Recycling at end of life,False
-2050,In,4,3,2.3,3.1,Near-critical,Recycling at end of life,False
-2050,Mn,2,1,3.0,1.4,Non-critical,Recycling at end of life,False
-2050,Mo,3,1,3.0,1.6,Non-critical,Recycling at end of life,False
-2050,Nd,4,4,3.0,3.7,Critical,Recycling at end of life,False
-2050,Ni,2,2,3.0,2.4,Near-critical,Recycling at end of life,False
-2050,Pr,4,3,2.7,3.3,Near-critical,Recycling at end of life,False
-2050,Se,4,3,2.0,2.7,Non-critical,Recycling at end of life,False
-2050,Si,4,3,3.7,3.1,Critical,Recycling at end of life,False
-2050,Tb,4,4,2.4,3.7,Near-critical,Recycling at end of life,False
-2050,Te,4,4,1.7,3.6,Non-critical,Recycling at end of life,False
-2050,Zn,2,1,2.7,1.5,Non-critical,Recycling at end of life,False
-2025,Ag,4,3,3.7,2.5,Near-critical,DOE medium-term availability,False
-2025,Al,3,2,3.7,1.9,Non-critical,DOE medium-term availability,False
-2025,B,4,2,3.0,2.3,Near-critical,DOE medium-term availability,False
-2025,Cd,3,1,1.3,1.8,Non-critical,DOE medium-term availability,False
-2025,Cr,4,1,3.3,2.1,Near-critical,DOE medium-term availability,False
-2025,Cu,2,2,3.7,1.7,Non-critical,DOE medium-term availability,False
-2025,Dy,4,3,2.7,3.3,Near-critical,DOE medium-term availability,False
-2025,Fe,3,1,3.0,1.4,Non-critical,DOE medium-term availability,False
-2025,Ga,4,2,1.3,3.0,Non-critical,DOE medium-term availability,False
-2025,Ge,4,3,1.3,3.4,Non-critical,DOE medium-term availability,False
-2025,In,4,2,1.6,2.7,Non-critical,DOE medium-term availability,False
-2025,Mn,4,1,3.0,1.6,Non-critical,DOE medium-term availability,False
-2025,Mo,3,1,3.0,1.6,Non-critical,DOE medium-term availability,False
-2025,Nd,4,2,3.0,2.9,Near-critical,DOE medium-term availability,False
-2025,Ni,4,2,3.0,2.6,Near-critical,DOE medium-term availability,False
-2025,Pr,4,2,2.7,2.9,Non-critical,DOE medium-term availability,False
-2025,Se,4,2,1.3,2.3,Non-critical,DOE medium-term availability,False
-2025,Si,4,1,3.7,2.3,Near-critical,DOE medium-term availability,False
-2025,Tb,4,3,2.4,3.3,Near-critical,DOE medium-term availability,False
-2025,Te,4,3,1.0,3.2,Non-critical,DOE medium-term availability,False
-2025,Zn,3,1,2.7,1.6,Non-critical,DOE medium-term availability,False
-2050,Ag,4,3,3.7,2.5,Near-critical,DOE medium-term availability,False
-2050,Al,3,3,3.7,2.3,Near-critical,DOE medium-term availability,True
-2050,B,4,2,3.0,2.3,Near-critical,DOE medium-term availability,False
-2050,Cd,3,1,2.0,1.8,Non-critical,DOE medium-term availability,False
-2050,Cr,4,1,3.3,2.1,Near-critical,DOE medium-term availability,False
-2050,Cu,2,3,3.7,2.1,Near-critical,DOE medium-term availability,True
-2050,Dy,4,4,2.7,3.7,Near-critical,DOE medium-term availability,False
-2050,Fe,3,1,3.0,1.4,Non-critical,DOE medium-term availability,False
-2050,Ga,4,3,2.0,3.4,Near-critical,DOE medium-term availability,False
-2050,Ge,4,4,1.3,3.8,Non-critical,DOE medium-term availability,False
-2050,In,4,3,2.3,3.1,Near-critical,DOE medium-term availability,False
-2050,Mn,4,2,3.0,2.0,Near-critical,DOE medium-term availability,True
-2050,Mo,3,1,3.0,1.6,Non-critical,DOE medium-term availability,False
-2050,Nd,4,4,3.0,3.7,Critical,DOE medium-term availability,False
-2050,Ni,4,3,3.0,3.0,Critical,DOE medium-term availability,True
-2050,Pr,4,4,2.7,3.7,Near-critical,DOE medium-term availability,False
-2050,Se,4,3,2.0,2.7,Non-critical,DOE medium-term availability,False
-2050,Si,4,2,3.7,2.7,Near-critical,DOE medium-term availability,True
-2050,Tb,4,4,2.4,3.7,Near-critical,DOE medium-term availability,False
-2050,Te,4,4,1.7,3.6,Non-critical,DOE medium-term availability,False
-2050,Zn,3,1,2.7,1.6,Non-critical,DOE medium-term availability,False
+Year,Material,ED,Substitution,BA,RR,PRS,ENV,Co_dependence,PD,ITE,SR,Class,Test,Class_changed
+2025,Ag,4,1,3,2,2,1,2,1,3.1,2.1,Near-critical,Reference,False
+2025,Al,4,2,2,1,4,3,1,1,3.4,1.9,Non-critical,Reference,False
+2025,B,4,3,1,4,3,3,1,2,3.7,1.9,Non-critical,Reference,False
+2025,Cd,1,2,1,1,1,1,4,1,1.3,1.3,Non-critical,Reference,False
+2025,Cr,3,3,1,1,2,2,1,3,3.0,1.6,Non-critical,Reference,False
+2025,Cu,4,3,1,1,2,2,1,1,3.7,1.2,Non-critical,Reference,False
+2025,Dy,3,1,3,4,3,3,3,4,2.4,3.3,Near-critical,Reference,False
+2025,Fe,4,4,1,1,1,1,1,1,4.0,1.0,Non-critical,Reference,False
+2025,Ga,1,3,2,4,3,3,4,4,1.6,3.0,Non-critical,Reference,False
+2025,Ge,1,3,3,4,2,2,4,4,1.6,3.2,Non-critical,Reference,False
+2025,In,1,3,2,4,2,1,4,3,1.6,2.5,Non-critical,Reference,False
+2025,Mn,3,3,1,1,3,2,1,1,3.0,1.3,Non-critical,Reference,False
+2025,Mo,3,3,1,1,2,2,2,1,3.0,1.3,Non-critical,Reference,False
+2025,Nd,3,3,3,4,3,3,3,3,3.0,3.1,Critical,Reference,False
+2025,Ni,3,3,2,1,2,2,1,3,3.0,2.0,Near-critical,Reference,False
+2025,Pr,4,3,2,4,3,3,3,3,3.7,2.7,Near-critical,Reference,False
+2025,Se,1,3,1,4,1,1,4,1,1.6,1.6,Non-critical,Reference,False
+2025,Si,4,3,1,1,1,1,1,4,3.7,1.6,Non-critical,Reference,False
+2025,Tb,3,3,3,4,3,3,3,4,3.0,3.3,Critical,Reference,False
+2025,Te,1,2,3,1,1,1,3,4,1.3,2.6,Non-critical,Reference,False
+2025,Zn,4,4,2,1,1,1,1,1,4.0,1.4,Non-critical,Reference,False
+2050,Ag,4,1,2,2,2,1,2,1,3.1,1.7,Non-critical,Reference,False
+2050,Al,4,2,2,1,4,3,1,1,3.4,1.9,Non-critical,Reference,False
+2050,B,4,3,1,4,3,3,1,2,3.7,1.9,Non-critical,Reference,False
+2050,Cd,1,2,1,1,1,1,4,1,1.3,1.3,Non-critical,Reference,False
+2050,Cr,4,3,1,1,2,2,1,3,3.7,1.6,Non-critical,Reference,False
+2050,Cu,4,3,1,1,2,2,1,1,3.7,1.2,Non-critical,Reference,False
+2050,Dy,3,1,3,4,3,3,3,4,2.4,3.3,Near-critical,Reference,False
+2050,Fe,4,4,1,1,1,1,1,1,4.0,1.0,Non-critical,Reference,False
+2050,Ga,2,3,2,4,3,3,4,4,2.3,3.0,Near-critical,Reference,False
+2050,Ge,1,3,3,4,2,2,4,4,1.6,3.2,Non-critical,Reference,False
+2050,In,3,3,4,4,2,1,4,3,3.0,3.3,Critical,Reference,False
+2050,Mn,4,3,1,1,3,2,1,1,3.7,1.3,Non-critical,Reference,False
+2050,Mo,4,3,2,1,2,2,2,1,3.7,1.7,Non-critical,Reference,False
+2050,Nd,4,3,4,4,3,3,3,3,3.7,3.5,Critical,Reference,False
+2050,Ni,4,3,2,1,2,2,1,3,3.7,2.0,Near-critical,Reference,False
+2050,Pr,4,3,3,4,3,3,3,3,3.7,3.1,Critical,Reference,False
+2050,Se,2,3,2,4,1,1,4,1,2.3,2.0,Non-critical,Reference,False
+2050,Si,4,3,2,1,1,1,1,4,3.7,2.0,Near-critical,Reference,False
+2050,Tb,4,3,4,4,3,3,3,4,3.7,3.7,Critical,Reference,False
+2050,Te,2,2,4,1,1,1,3,4,2.0,3.0,Near-critical,Reference,False
+2050,Zn,4,4,2,1,1,1,1,1,4.0,1.4,Non-critical,Reference,False
+2025,Ag,4,1,3,2,2,1,2,1,3.1,2.1,Near-critical,Five-year demand windows,False
+2025,Al,4,2,2,1,4,3,1,1,3.4,1.9,Non-critical,Five-year demand windows,False
+2025,B,4,3,1,4,3,3,1,2,3.7,1.9,Non-critical,Five-year demand windows,False
+2025,Cd,1,2,1,1,1,1,4,1,1.3,1.3,Non-critical,Five-year demand windows,False
+2025,Cr,3,3,1,1,2,2,1,3,3.0,1.6,Non-critical,Five-year demand windows,False
+2025,Cu,4,3,1,1,2,2,1,1,3.7,1.2,Non-critical,Five-year demand windows,False
+2025,Dy,3,1,3,4,3,3,3,4,2.4,3.3,Near-critical,Five-year demand windows,False
+2025,Fe,4,4,1,1,1,1,1,1,4.0,1.0,Non-critical,Five-year demand windows,False
+2025,Ga,1,3,2,4,3,3,4,4,1.6,3.0,Non-critical,Five-year demand windows,False
+2025,Ge,1,3,3,4,2,2,4,4,1.6,3.2,Non-critical,Five-year demand windows,False
+2025,In,1,3,2,4,2,1,4,3,1.6,2.5,Non-critical,Five-year demand windows,False
+2025,Mn,3,3,1,1,3,2,1,1,3.0,1.3,Non-critical,Five-year demand windows,False
+2025,Mo,3,3,1,1,2,2,2,1,3.0,1.3,Non-critical,Five-year demand windows,False
+2025,Nd,3,3,3,4,3,3,3,3,3.0,3.1,Critical,Five-year demand windows,False
+2025,Ni,3,3,2,1,2,2,1,3,3.0,2.0,Near-critical,Five-year demand windows,False
+2025,Pr,4,3,2,4,3,3,3,3,3.7,2.7,Near-critical,Five-year demand windows,False
+2025,Se,1,3,1,4,1,1,4,1,1.6,1.6,Non-critical,Five-year demand windows,False
+2025,Si,4,3,1,1,1,1,1,4,3.7,1.6,Non-critical,Five-year demand windows,False
+2025,Tb,3,3,3,4,3,3,3,4,3.0,3.3,Critical,Five-year demand windows,False
+2025,Te,1,2,3,1,1,1,3,4,1.3,2.6,Non-critical,Five-year demand windows,False
+2025,Zn,4,4,2,1,1,1,1,1,4.0,1.4,Non-critical,Five-year demand windows,False
+2050,Ag,4,1,2,2,2,1,2,1,3.1,1.7,Non-critical,Five-year demand windows,False
+2050,Al,4,2,2,1,4,3,1,1,3.4,1.9,Non-critical,Five-year demand windows,False
+2050,B,4,3,1,4,3,3,1,2,3.7,1.9,Non-critical,Five-year demand windows,False
+2050,Cd,1,2,1,1,1,1,4,1,1.3,1.3,Non-critical,Five-year demand windows,False
+2050,Cr,4,3,1,1,2,2,1,3,3.7,1.6,Non-critical,Five-year demand windows,False
+2050,Cu,4,3,1,1,2,2,1,1,3.7,1.2,Non-critical,Five-year demand windows,False
+2050,Dy,3,1,3,4,3,3,3,4,2.4,3.3,Near-critical,Five-year demand windows,False
+2050,Fe,4,4,1,1,1,1,1,1,4.0,1.0,Non-critical,Five-year demand windows,False
+2050,Ga,2,3,2,4,3,3,4,4,2.3,3.0,Near-critical,Five-year demand windows,False
+2050,Ge,1,3,3,4,2,2,4,4,1.6,3.2,Non-critical,Five-year demand windows,False
+2050,In,3,3,4,4,2,1,4,3,3.0,3.3,Critical,Five-year demand windows,False
+2050,Mn,4,3,1,1,3,2,1,1,3.7,1.3,Non-critical,Five-year demand windows,False
+2050,Mo,4,3,2,1,2,2,2,1,3.7,1.7,Non-critical,Five-year demand windows,False
+2050,Nd,4,3,4,4,3,3,3,3,3.7,3.5,Critical,Five-year demand windows,False
+2050,Ni,4,3,2,1,2,2,1,3,3.7,2.0,Near-critical,Five-year demand windows,False
+2050,Pr,4,3,3,4,3,3,3,3,3.7,3.1,Critical,Five-year demand windows,False
+2050,Se,2,3,2,4,1,1,4,1,2.3,2.0,Non-critical,Five-year demand windows,False
+2050,Si,4,3,2,1,1,1,1,4,3.7,2.0,Near-critical,Five-year demand windows,False
+2050,Tb,4,3,4,4,3,3,3,4,3.7,3.7,Critical,Five-year demand windows,False
+2050,Te,2,2,4,1,1,1,3,4,2.0,3.0,Near-critical,Five-year demand windows,False
+2050,Zn,4,4,2,1,1,1,1,1,4.0,1.4,Non-critical,Five-year demand windows,False
+2025,Ag,4,1,3,2,2,1,2,1,3.1,2.1,Near-critical,Evidence-based ED,False
+2025,Al,4,2,2,1,4,3,1,1,3.4,1.9,Non-critical,Evidence-based ED,False
+2025,B,3,3,1,4,3,3,1,2,3.0,1.9,Non-critical,Evidence-based ED,False
+2025,Cd,1,2,1,1,1,1,4,1,1.3,1.3,Non-critical,Evidence-based ED,False
+2025,Cr,3,3,1,1,2,2,1,3,3.0,1.6,Non-critical,Evidence-based ED,False
+2025,Cu,4,3,1,1,2,2,1,1,3.7,1.2,Non-critical,Evidence-based ED,False
+2025,Dy,3,1,3,4,3,3,3,4,2.4,3.3,Near-critical,Evidence-based ED,False
+2025,Fe,3,4,1,1,1,1,1,1,3.3,1.0,Non-critical,Evidence-based ED,False
+2025,Ga,1,3,2,4,3,3,4,4,1.6,3.0,Non-critical,Evidence-based ED,False
+2025,Ge,1,3,3,4,2,2,4,4,1.6,3.2,Non-critical,Evidence-based ED,False
+2025,In,1,3,2,4,2,1,4,3,1.6,2.5,Non-critical,Evidence-based ED,False
+2025,Mn,3,3,1,1,3,2,1,1,3.0,1.3,Non-critical,Evidence-based ED,False
+2025,Mo,3,3,1,1,2,2,2,1,3.0,1.3,Non-critical,Evidence-based ED,False
+2025,Nd,3,3,3,4,3,3,3,3,3.0,3.1,Critical,Evidence-based ED,False
+2025,Ni,3,3,2,1,2,2,1,3,3.0,2.0,Near-critical,Evidence-based ED,False
+2025,Pr,3,3,2,4,3,3,3,3,3.0,2.7,Near-critical,Evidence-based ED,False
+2025,Se,1,3,1,4,1,1,4,1,1.6,1.6,Non-critical,Evidence-based ED,False
+2025,Si,4,3,1,1,1,1,1,4,3.7,1.6,Non-critical,Evidence-based ED,False
+2025,Tb,3,3,3,4,3,3,3,4,3.0,3.3,Critical,Evidence-based ED,False
+2025,Te,1,2,3,1,1,1,3,4,1.3,2.6,Non-critical,Evidence-based ED,False
+2025,Zn,3,4,2,1,1,1,1,1,3.3,1.4,Non-critical,Evidence-based ED,False
+2050,Ag,4,1,2,2,2,1,2,1,3.1,1.7,Non-critical,Evidence-based ED,False
+2050,Al,4,2,2,1,4,3,1,1,3.4,1.9,Non-critical,Evidence-based ED,False
+2050,B,3,3,1,4,3,3,1,2,3.0,1.9,Non-critical,Evidence-based ED,False
+2050,Cd,2,2,1,1,1,1,4,1,2.0,1.3,Non-critical,Evidence-based ED,False
+2050,Cr,3,3,1,1,2,2,1,3,3.0,1.6,Non-critical,Evidence-based ED,False
+2050,Cu,4,3,1,1,2,2,1,1,3.7,1.2,Non-critical,Evidence-based ED,False
+2050,Dy,3,1,3,4,3,3,3,4,2.4,3.3,Near-critical,Evidence-based ED,False
+2050,Fe,3,4,1,1,1,1,1,1,3.3,1.0,Non-critical,Evidence-based ED,False
+2050,Ga,2,3,2,4,3,3,4,4,2.3,3.0,Near-critical,Evidence-based ED,False
+2050,Ge,1,3,3,4,2,2,4,4,1.6,3.2,Non-critical,Evidence-based ED,False
+2050,In,2,3,4,4,2,1,4,3,2.3,3.3,Near-critical,Evidence-based ED,True
+2050,Mn,3,3,1,1,3,2,1,1,3.0,1.3,Non-critical,Evidence-based ED,False
+2050,Mo,3,3,2,1,2,2,2,1,3.0,1.7,Non-critical,Evidence-based ED,False
+2050,Nd,3,3,4,4,3,3,3,3,3.0,3.5,Critical,Evidence-based ED,False
+2050,Ni,3,3,2,1,2,2,1,3,3.0,2.0,Near-critical,Evidence-based ED,False
+2050,Pr,3,3,3,4,3,3,3,3,3.0,3.1,Critical,Evidence-based ED,False
+2050,Se,2,3,2,4,1,1,4,1,2.3,2.0,Non-critical,Evidence-based ED,False
+2050,Si,4,3,2,1,1,1,1,4,3.7,2.0,Near-critical,Evidence-based ED,False
+2050,Tb,3,3,4,4,3,3,3,4,3.0,3.7,Critical,Evidence-based ED,False
+2050,Te,2,2,4,1,1,1,3,4,2.0,3.0,Near-critical,Evidence-based ED,False
+2050,Zn,3,4,2,1,1,1,1,1,3.3,1.4,Non-critical,Evidence-based ED,False
+2025,Ag,4,3,3,2,2,1,2,1,3.7,2.1,Near-critical,Evidence-based Substitution,False
+2025,Al,4,3,2,1,4,3,1,1,3.7,1.9,Non-critical,Evidence-based Substitution,False
+2025,B,4,3,1,4,3,3,1,2,3.7,1.9,Non-critical,Evidence-based Substitution,False
+2025,Cd,1,2,1,1,1,1,4,1,1.3,1.3,Non-critical,Evidence-based Substitution,False
+2025,Cr,3,4,1,1,2,2,1,3,3.3,1.6,Non-critical,Evidence-based Substitution,False
+2025,Cu,4,3,1,1,2,2,1,1,3.7,1.2,Non-critical,Evidence-based Substitution,False
+2025,Dy,3,2,3,4,3,3,3,4,2.7,3.3,Near-critical,Evidence-based Substitution,False
+2025,Fe,4,3,1,1,1,1,1,1,3.7,1.0,Non-critical,Evidence-based Substitution,False
+2025,Ga,1,2,2,4,3,3,4,4,1.3,3.0,Non-critical,Evidence-based Substitution,False
+2025,Ge,1,2,3,4,2,2,4,4,1.3,3.2,Non-critical,Evidence-based Substitution,False
+2025,In,1,3,2,4,2,1,4,3,1.6,2.5,Non-critical,Evidence-based Substitution,False
+2025,Mn,3,3,1,1,3,2,1,1,3.0,1.3,Non-critical,Evidence-based Substitution,False
+2025,Mo,3,3,1,1,2,2,2,1,3.0,1.3,Non-critical,Evidence-based Substitution,False
+2025,Nd,3,3,3,4,3,3,3,3,3.0,3.1,Critical,Evidence-based Substitution,False
+2025,Ni,3,3,2,1,2,2,1,3,3.0,2.0,Near-critical,Evidence-based Substitution,False
+2025,Pr,4,2,2,4,3,3,3,3,3.4,2.7,Near-critical,Evidence-based Substitution,False
+2025,Se,1,2,1,4,1,1,4,1,1.3,1.6,Non-critical,Evidence-based Substitution,False
+2025,Si,4,3,1,1,1,1,1,4,3.7,1.6,Non-critical,Evidence-based Substitution,False
+2025,Tb,3,1,3,4,3,3,3,4,2.4,3.3,Near-critical,Evidence-based Substitution,True
+2025,Te,1,1,3,1,1,1,3,4,1.0,2.6,Non-critical,Evidence-based Substitution,False
+2025,Zn,4,2,2,1,1,1,1,1,3.4,1.4,Non-critical,Evidence-based Substitution,False
+2050,Ag,4,3,2,2,2,1,2,1,3.7,1.7,Non-critical,Evidence-based Substitution,False
+2050,Al,4,3,2,1,4,3,1,1,3.7,1.9,Non-critical,Evidence-based Substitution,False
+2050,B,4,3,1,4,3,3,1,2,3.7,1.9,Non-critical,Evidence-based Substitution,False
+2050,Cd,1,2,1,1,1,1,4,1,1.3,1.3,Non-critical,Evidence-based Substitution,False
+2050,Cr,4,4,1,1,2,2,1,3,4.0,1.6,Non-critical,Evidence-based Substitution,False
+2050,Cu,4,3,1,1,2,2,1,1,3.7,1.2,Non-critical,Evidence-based Substitution,False
+2050,Dy,3,2,3,4,3,3,3,4,2.7,3.3,Near-critical,Evidence-based Substitution,False
+2050,Fe,4,3,1,1,1,1,1,1,3.7,1.0,Non-critical,Evidence-based Substitution,False
+2050,Ga,2,2,2,4,3,3,4,4,2.0,3.0,Near-critical,Evidence-based Substitution,False
+2050,Ge,1,2,3,4,2,2,4,4,1.3,3.2,Non-critical,Evidence-based Substitution,False
+2050,In,3,3,4,4,2,1,4,3,3.0,3.3,Critical,Evidence-based Substitution,False
+2050,Mn,4,3,1,1,3,2,1,1,3.7,1.3,Non-critical,Evidence-based Substitution,False
+2050,Mo,4,3,2,1,2,2,2,1,3.7,1.7,Non-critical,Evidence-based Substitution,False
+2050,Nd,4,3,4,4,3,3,3,3,3.7,3.5,Critical,Evidence-based Substitution,False
+2050,Ni,4,3,2,1,2,2,1,3,3.7,2.0,Near-critical,Evidence-based Substitution,False
+2050,Pr,4,2,3,4,3,3,3,3,3.4,3.1,Critical,Evidence-based Substitution,False
+2050,Se,2,2,2,4,1,1,4,1,2.0,2.0,Non-critical,Evidence-based Substitution,False
+2050,Si,4,3,2,1,1,1,1,4,3.7,2.0,Near-critical,Evidence-based Substitution,False
+2050,Tb,4,1,4,4,3,3,3,4,3.1,3.7,Critical,Evidence-based Substitution,False
+2050,Te,2,1,4,1,1,1,3,4,1.7,3.0,Non-critical,Evidence-based Substitution,True
+2050,Zn,4,2,2,1,1,1,1,1,3.4,1.4,Non-critical,Evidence-based Substitution,False
+2025,Ag,4,1,3,2,2,1,2,1,3.1,2.1,Near-critical,Evidence-based BA,False
+2025,Al,4,2,2,1,4,3,1,1,3.4,1.9,Non-critical,Evidence-based BA,False
+2025,B,4,3,2,4,3,3,1,2,3.7,2.3,Near-critical,Evidence-based BA,True
+2025,Cd,1,2,1,1,1,1,4,1,1.3,1.3,Non-critical,Evidence-based BA,False
+2025,Cr,3,3,1,1,2,2,1,3,3.0,1.6,Non-critical,Evidence-based BA,False
+2025,Cu,4,3,2,1,2,2,1,1,3.7,1.6,Non-critical,Evidence-based BA,False
+2025,Dy,3,1,3,4,3,3,3,4,2.4,3.3,Near-critical,Evidence-based BA,False
+2025,Fe,4,4,1,1,1,1,1,1,4.0,1.0,Non-critical,Evidence-based BA,False
+2025,Ga,1,3,2,4,3,3,4,4,1.6,3.0,Non-critical,Evidence-based BA,False
+2025,Ge,1,3,3,4,2,2,4,4,1.6,3.2,Non-critical,Evidence-based BA,False
+2025,In,1,3,2,4,2,1,4,3,1.6,2.5,Non-critical,Evidence-based BA,False
+2025,Mn,3,3,1,1,3,2,1,1,3.0,1.3,Non-critical,Evidence-based BA,False
+2025,Mo,3,3,1,1,2,2,2,1,3.0,1.3,Non-critical,Evidence-based BA,False
+2025,Nd,3,3,2,4,3,3,3,3,3.0,2.7,Near-critical,Evidence-based BA,True
+2025,Ni,3,3,2,1,2,2,1,3,3.0,2.0,Near-critical,Evidence-based BA,False
+2025,Pr,4,3,2,4,3,3,3,3,3.7,2.7,Near-critical,Evidence-based BA,False
+2025,Se,1,3,2,4,1,1,4,1,1.6,2.0,Non-critical,Evidence-based BA,False
+2025,Si,4,3,1,1,1,1,1,4,3.7,1.6,Non-critical,Evidence-based BA,False
+2025,Tb,3,3,3,4,3,3,3,4,3.0,3.3,Critical,Evidence-based BA,False
+2025,Te,1,2,3,1,1,1,3,4,1.3,2.6,Non-critical,Evidence-based BA,False
+2025,Zn,4,4,1,1,1,1,1,1,4.0,1.0,Non-critical,Evidence-based BA,False
+2050,Ag,4,1,3,2,2,1,2,1,3.1,2.1,Near-critical,Evidence-based BA,True
+2050,Al,4,2,2,1,4,3,1,1,3.4,1.9,Non-critical,Evidence-based BA,False
+2050,B,4,3,2,4,3,3,1,2,3.7,2.3,Near-critical,Evidence-based BA,True
+2050,Cd,1,2,1,1,1,1,4,1,1.3,1.3,Non-critical,Evidence-based BA,False
+2050,Cr,4,3,1,1,2,2,1,3,3.7,1.6,Non-critical,Evidence-based BA,False
+2050,Cu,4,3,2,1,2,2,1,1,3.7,1.6,Non-critical,Evidence-based BA,False
+2050,Dy,3,1,4,4,3,3,3,4,2.4,3.7,Near-critical,Evidence-based BA,False
+2050,Fe,4,4,1,1,1,1,1,1,4.0,1.0,Non-critical,Evidence-based BA,False
+2050,Ga,2,3,3,4,3,3,4,4,2.3,3.4,Near-critical,Evidence-based BA,False
+2050,Ge,1,3,4,4,2,2,4,4,1.6,3.6,Non-critical,Evidence-based BA,False
+2050,In,3,3,3,4,2,1,4,3,3.0,2.9,Near-critical,Evidence-based BA,True
+2050,Mn,4,3,1,1,3,2,1,1,3.7,1.3,Non-critical,Evidence-based BA,False
+2050,Mo,4,3,1,1,2,2,2,1,3.7,1.3,Non-critical,Evidence-based BA,False
+2050,Nd,4,3,4,4,3,3,3,3,3.7,3.5,Critical,Evidence-based BA,False
+2050,Ni,4,3,2,1,2,2,1,3,3.7,2.0,Near-critical,Evidence-based BA,False
+2050,Pr,4,3,3,4,3,3,3,3,3.7,3.1,Critical,Evidence-based BA,False
+2050,Se,2,3,3,4,1,1,4,1,2.3,2.4,Non-critical,Evidence-based BA,False
+2050,Si,4,3,3,1,1,1,1,4,3.7,2.4,Near-critical,Evidence-based BA,False
+2050,Tb,4,3,4,4,3,3,3,4,3.7,3.7,Critical,Evidence-based BA,False
+2050,Te,2,2,4,1,1,1,3,4,2.0,3.0,Near-critical,Evidence-based BA,False
+2050,Zn,4,4,1,1,1,1,1,1,4.0,1.0,Non-critical,Evidence-based BA,False
+2025,Ag,4,1,3,4,2,1,2,1,3.1,2.3,Near-critical,Evidence-based RR,False
+2025,Al,4,2,2,3,4,3,1,1,3.4,2.1,Near-critical,Evidence-based RR,True
+2025,B,4,3,1,4,3,3,1,2,3.7,1.9,Non-critical,Evidence-based RR,False
+2025,Cd,1,2,1,3,1,1,4,1,1.3,1.5,Non-critical,Evidence-based RR,False
+2025,Cr,3,3,1,4,2,2,1,3,3.0,1.9,Non-critical,Evidence-based RR,False
+2025,Cu,4,3,1,2,2,2,1,1,3.7,1.3,Non-critical,Evidence-based RR,False
+2025,Dy,3,1,3,4,3,3,3,4,2.4,3.3,Near-critical,Evidence-based RR,False
+2025,Fe,4,4,1,3,1,1,1,1,4.0,1.2,Non-critical,Evidence-based RR,False
+2025,Ga,1,3,2,4,3,3,4,4,1.6,3.0,Non-critical,Evidence-based RR,False
+2025,Ge,1,3,3,4,2,2,4,4,1.6,3.2,Non-critical,Evidence-based RR,False
+2025,In,1,3,2,4,2,1,4,3,1.6,2.5,Non-critical,Evidence-based RR,False
+2025,Mn,3,3,1,4,3,2,1,1,3.0,1.6,Non-critical,Evidence-based RR,False
+2025,Mo,3,3,1,3,2,2,2,1,3.0,1.5,Non-critical,Evidence-based RR,False
+2025,Nd,3,3,3,4,3,3,3,3,3.0,3.1,Critical,Evidence-based RR,False
+2025,Ni,3,3,2,4,2,2,1,3,3.0,2.3,Near-critical,Evidence-based RR,False
+2025,Pr,4,3,2,4,3,3,3,3,3.7,2.7,Near-critical,Evidence-based RR,False
+2025,Se,1,3,1,4,1,1,4,1,1.6,1.6,Non-critical,Evidence-based RR,False
+2025,Si,4,3,1,4,1,1,1,4,3.7,1.9,Non-critical,Evidence-based RR,False
+2025,Tb,3,3,3,4,3,3,3,4,3.0,3.3,Critical,Evidence-based RR,False
+2025,Te,1,2,3,4,1,1,3,4,1.3,2.9,Non-critical,Evidence-based RR,False
+2025,Zn,4,4,2,3,1,1,1,1,4.0,1.6,Non-critical,Evidence-based RR,False
+2050,Ag,4,1,2,4,2,1,2,1,3.1,1.9,Non-critical,Evidence-based RR,False
+2050,Al,4,2,2,3,4,3,1,1,3.4,2.1,Near-critical,Evidence-based RR,True
+2050,B,4,3,1,4,3,3,1,2,3.7,1.9,Non-critical,Evidence-based RR,False
+2050,Cd,1,2,1,3,1,1,4,1,1.3,1.5,Non-critical,Evidence-based RR,False
+2050,Cr,4,3,1,4,2,2,1,3,3.7,1.9,Non-critical,Evidence-based RR,False
+2050,Cu,4,3,1,2,2,2,1,1,3.7,1.3,Non-critical,Evidence-based RR,False
+2050,Dy,3,1,3,4,3,3,3,4,2.4,3.3,Near-critical,Evidence-based RR,False
+2050,Fe,4,4,1,3,1,1,1,1,4.0,1.2,Non-critical,Evidence-based RR,False
+2050,Ga,2,3,2,4,3,3,4,4,2.3,3.0,Near-critical,Evidence-based RR,False
+2050,Ge,1,3,3,4,2,2,4,4,1.6,3.2,Non-critical,Evidence-based RR,False
+2050,In,3,3,4,4,2,1,4,3,3.0,3.3,Critical,Evidence-based RR,False
+2050,Mn,4,3,1,4,3,2,1,1,3.7,1.6,Non-critical,Evidence-based RR,False
+2050,Mo,4,3,2,3,2,2,2,1,3.7,1.9,Non-critical,Evidence-based RR,False
+2050,Nd,4,3,4,4,3,3,3,3,3.7,3.5,Critical,Evidence-based RR,False
+2050,Ni,4,3,2,4,2,2,1,3,3.7,2.3,Near-critical,Evidence-based RR,False
+2050,Pr,4,3,3,4,3,3,3,3,3.7,3.1,Critical,Evidence-based RR,False
+2050,Se,2,3,2,4,1,1,4,1,2.3,2.0,Non-critical,Evidence-based RR,False
+2050,Si,4,3,2,4,1,1,1,4,3.7,2.3,Near-critical,Evidence-based RR,False
+2050,Tb,4,3,4,4,3,3,3,4,3.7,3.7,Critical,Evidence-based RR,False
+2050,Te,2,2,4,4,1,1,3,4,2.0,3.3,Near-critical,Evidence-based RR,False
+2050,Zn,4,4,2,3,1,1,1,1,4.0,1.6,Non-critical,Evidence-based RR,False
+2025,Ag,4,1,3,2,3,1,2,1,3.1,2.2,Near-critical,Evidence-based PRS,False
+2025,Al,4,2,2,1,3,3,1,1,3.4,1.8,Non-critical,Evidence-based PRS,False
+2025,B,4,3,1,4,3,3,1,2,3.7,1.9,Non-critical,Evidence-based PRS,False
+2025,Cd,1,2,1,1,3,1,4,1,1.3,1.5,Non-critical,Evidence-based PRS,False
+2025,Cr,3,3,1,1,3,2,1,3,3.0,1.7,Non-critical,Evidence-based PRS,False
+2025,Cu,4,3,1,1,2,2,1,1,3.7,1.2,Non-critical,Evidence-based PRS,False
+2025,Dy,3,1,3,4,3,3,3,4,2.4,3.3,Near-critical,Evidence-based PRS,False
+2025,Fe,4,4,1,1,2,1,1,1,4.0,1.1,Non-critical,Evidence-based PRS,False
+2025,Ga,1,3,2,4,3,3,4,4,1.6,3.0,Non-critical,Evidence-based PRS,False
+2025,Ge,1,3,3,4,3,2,4,4,1.6,3.3,Non-critical,Evidence-based PRS,False
+2025,In,1,3,2,4,2,1,4,3,1.6,2.5,Non-critical,Evidence-based PRS,False
+2025,Mn,3,3,1,1,3,2,1,1,3.0,1.3,Non-critical,Evidence-based PRS,False
+2025,Mo,3,3,1,1,2,2,2,1,3.0,1.3,Non-critical,Evidence-based PRS,False
+2025,Nd,3,3,3,4,3,3,3,3,3.0,3.1,Critical,Evidence-based PRS,False
+2025,Ni,3,3,2,1,3,2,1,3,3.0,2.1,Near-critical,Evidence-based PRS,False
+2025,Pr,4,3,2,4,3,3,3,3,3.7,2.7,Near-critical,Evidence-based PRS,False
+2025,Se,1,3,1,4,3,1,4,1,1.6,1.8,Non-critical,Evidence-based PRS,False
+2025,Si,4,3,1,1,3,1,1,4,3.7,1.8,Non-critical,Evidence-based PRS,False
+2025,Tb,3,3,3,4,3,3,3,4,3.0,3.3,Critical,Evidence-based PRS,False
+2025,Te,1,2,3,1,3,1,3,4,1.3,2.8,Non-critical,Evidence-based PRS,False
+2025,Zn,4,4,2,1,3,1,1,1,4.0,1.6,Non-critical,Evidence-based PRS,False
+2050,Ag,4,1,2,2,3,1,2,1,3.1,1.8,Non-critical,Evidence-based PRS,False
+2050,Al,4,2,2,1,3,3,1,1,3.4,1.8,Non-critical,Evidence-based PRS,False
+2050,B,4,3,1,4,3,3,1,2,3.7,1.9,Non-critical,Evidence-based PRS,False
+2050,Cd,1,2,1,1,3,1,4,1,1.3,1.5,Non-critical,Evidence-based PRS,False
+2050,Cr,4,3,1,1,3,2,1,3,3.7,1.7,Non-critical,Evidence-based PRS,False
+2050,Cu,4,3,1,1,2,2,1,1,3.7,1.2,Non-critical,Evidence-based PRS,False
+2050,Dy,3,1,3,4,3,3,3,4,2.4,3.3,Near-critical,Evidence-based PRS,False
+2050,Fe,4,4,1,1,2,1,1,1,4.0,1.1,Non-critical,Evidence-based PRS,False
+2050,Ga,2,3,2,4,3,3,4,4,2.3,3.0,Near-critical,Evidence-based PRS,False
+2050,Ge,1,3,3,4,3,2,4,4,1.6,3.3,Non-critical,Evidence-based PRS,False
+2050,In,3,3,4,4,2,1,4,3,3.0,3.3,Critical,Evidence-based PRS,False
+2050,Mn,4,3,1,1,3,2,1,1,3.7,1.3,Non-critical,Evidence-based PRS,False
+2050,Mo,4,3,2,1,2,2,2,1,3.7,1.7,Non-critical,Evidence-based PRS,False
+2050,Nd,4,3,4,4,3,3,3,3,3.7,3.5,Critical,Evidence-based PRS,False
+2050,Ni,4,3,2,1,3,2,1,3,3.7,2.1,Near-critical,Evidence-based PRS,False
+2050,Pr,4,3,3,4,3,3,3,3,3.7,3.1,Critical,Evidence-based PRS,False
+2050,Se,2,3,2,4,3,1,4,1,2.3,2.2,Non-critical,Evidence-based PRS,False
+2050,Si,4,3,2,1,3,1,1,4,3.7,2.2,Near-critical,Evidence-based PRS,False
+2050,Tb,4,3,4,4,3,3,3,4,3.7,3.7,Critical,Evidence-based PRS,False
+2050,Te,2,2,4,1,3,1,3,4,2.0,3.2,Near-critical,Evidence-based PRS,False
+2050,Zn,4,4,2,1,3,1,1,1,4.0,1.6,Non-critical,Evidence-based PRS,False
+2025,Ag,4,1,3,2,2,2,2,1,3.1,2.2,Near-critical,Evidence-based ENV,False
+2025,Al,4,2,2,1,4,2,1,1,3.4,1.8,Non-critical,Evidence-based ENV,False
+2025,B,4,3,1,4,3,3,1,2,3.7,1.9,Non-critical,Evidence-based ENV,False
+2025,Cd,1,2,1,1,1,2,4,1,1.3,1.4,Non-critical,Evidence-based ENV,False
+2025,Cr,3,3,1,1,2,3,1,3,3.0,1.7,Non-critical,Evidence-based ENV,False
+2025,Cu,4,3,1,1,2,2,1,1,3.7,1.2,Non-critical,Evidence-based ENV,False
+2025,Dy,3,1,3,4,3,3,3,4,2.4,3.3,Near-critical,Evidence-based ENV,False
+2025,Fe,4,4,1,1,1,2,1,1,4.0,1.1,Non-critical,Evidence-based ENV,False
+2025,Ga,1,3,2,4,3,3,4,4,1.6,3.0,Non-critical,Evidence-based ENV,False
+2025,Ge,1,3,3,4,2,3,4,4,1.6,3.3,Non-critical,Evidence-based ENV,False
+2025,In,1,3,2,4,2,3,4,3,1.6,2.7,Non-critical,Evidence-based ENV,False
+2025,Mn,3,3,1,1,3,2,1,1,3.0,1.3,Non-critical,Evidence-based ENV,False
+2025,Mo,3,3,1,1,2,3,2,1,3.0,1.4,Non-critical,Evidence-based ENV,False
+2025,Nd,3,3,3,4,3,3,3,3,3.0,3.1,Critical,Evidence-based ENV,False
+2025,Ni,3,3,2,1,2,3,1,3,3.0,2.1,Near-critical,Evidence-based ENV,False
+2025,Pr,4,3,2,4,3,3,3,3,3.7,2.7,Near-critical,Evidence-based ENV,False
+2025,Se,1,3,1,4,1,2,4,1,1.6,1.7,Non-critical,Evidence-based ENV,False
+2025,Si,4,3,1,1,1,3,1,4,3.7,1.8,Non-critical,Evidence-based ENV,False
+2025,Tb,3,3,3,4,3,3,3,4,3.0,3.3,Critical,Evidence-based ENV,False
+2025,Te,1,2,3,1,1,3,3,4,1.3,2.8,Non-critical,Evidence-based ENV,False
+2025,Zn,4,4,2,1,1,3,1,1,4.0,1.6,Non-critical,Evidence-based ENV,False
+2050,Ag,4,1,2,2,2,2,2,1,3.1,1.8,Non-critical,Evidence-based ENV,False
+2050,Al,4,2,2,1,4,2,1,1,3.4,1.8,Non-critical,Evidence-based ENV,False
+2050,B,4,3,1,4,3,3,1,2,3.7,1.9,Non-critical,Evidence-based ENV,False
+2050,Cd,1,2,1,1,1,2,4,1,1.3,1.4,Non-critical,Evidence-based ENV,False
+2050,Cr,4,3,1,1,2,3,1,3,3.7,1.7,Non-critical,Evidence-based ENV,False
+2050,Cu,4,3,1,1,2,2,1,1,3.7,1.2,Non-critical,Evidence-based ENV,False
+2050,Dy,3,1,3,4,3,3,3,4,2.4,3.3,Near-critical,Evidence-based ENV,False
+2050,Fe,4,4,1,1,1,2,1,1,4.0,1.1,Non-critical,Evidence-based ENV,False
+2050,Ga,2,3,2,4,3,3,4,4,2.3,3.0,Near-critical,Evidence-based ENV,False
+2050,Ge,1,3,3,4,2,3,4,4,1.6,3.3,Non-critical,Evidence-based ENV,False
+2050,In,3,3,4,4,2,3,4,3,3.0,3.5,Critical,Evidence-based ENV,False
+2050,Mn,4,3,1,1,3,2,1,1,3.7,1.3,Non-critical,Evidence-based ENV,False
+2050,Mo,4,3,2,1,2,3,2,1,3.7,1.8,Non-critical,Evidence-based ENV,False
+2050,Nd,4,3,4,4,3,3,3,3,3.7,3.5,Critical,Evidence-based ENV,False
+2050,Ni,4,3,2,1,2,3,1,3,3.7,2.1,Near-critical,Evidence-based ENV,False
+2050,Pr,4,3,3,4,3,3,3,3,3.7,3.1,Critical,Evidence-based ENV,False
+2050,Se,2,3,2,4,1,2,4,1,2.3,2.1,Non-critical,Evidence-based ENV,False
+2050,Si,4,3,2,1,1,3,1,4,3.7,2.2,Near-critical,Evidence-based ENV,False
+2050,Tb,4,3,4,4,3,3,3,4,3.7,3.7,Critical,Evidence-based ENV,False
+2050,Te,2,2,4,1,1,3,3,4,2.0,3.2,Near-critical,Evidence-based ENV,False
+2050,Zn,4,4,2,1,1,3,1,1,4.0,1.6,Non-critical,Evidence-based ENV,False
+2025,Ag,4,1,3,2,2,1,2,1,3.1,2.1,Near-critical,Evidence-based Co_dependence,False
+2025,Al,4,2,2,1,4,3,1,1,3.4,1.9,Non-critical,Evidence-based Co_dependence,False
+2025,B,4,3,1,4,3,3,1,2,3.7,1.9,Non-critical,Evidence-based Co_dependence,False
+2025,Cd,1,2,1,1,1,1,4,1,1.3,1.3,Non-critical,Evidence-based Co_dependence,False
+2025,Cr,3,3,1,1,2,2,1,3,3.0,1.6,Non-critical,Evidence-based Co_dependence,False
+2025,Cu,4,3,1,1,2,2,1,1,3.7,1.2,Non-critical,Evidence-based Co_dependence,False
+2025,Dy,3,1,3,4,3,3,3,4,2.4,3.3,Near-critical,Evidence-based Co_dependence,False
+2025,Fe,4,4,1,1,1,1,1,1,4.0,1.0,Non-critical,Evidence-based Co_dependence,False
+2025,Ga,1,3,2,4,3,3,4,4,1.6,3.0,Non-critical,Evidence-based Co_dependence,False
+2025,Ge,1,3,3,4,2,2,4,4,1.6,3.2,Non-critical,Evidence-based Co_dependence,False
+2025,In,1,3,2,4,2,1,4,3,1.6,2.5,Non-critical,Evidence-based Co_dependence,False
+2025,Mn,3,3,1,1,3,2,1,1,3.0,1.3,Non-critical,Evidence-based Co_dependence,False
+2025,Mo,3,3,1,1,2,2,2,1,3.0,1.3,Non-critical,Evidence-based Co_dependence,False
+2025,Nd,3,3,3,4,3,3,3,3,3.0,3.1,Critical,Evidence-based Co_dependence,False
+2025,Ni,3,3,2,1,2,2,2,3,3.0,2.1,Near-critical,Evidence-based Co_dependence,False
+2025,Pr,4,3,2,4,3,3,3,3,3.7,2.7,Near-critical,Evidence-based Co_dependence,False
+2025,Se,1,3,1,4,1,1,4,1,1.6,1.6,Non-critical,Evidence-based Co_dependence,False
+2025,Si,4,3,1,1,1,1,1,4,3.7,1.6,Non-critical,Evidence-based Co_dependence,False
+2025,Tb,3,3,3,4,3,3,3,4,3.0,3.3,Critical,Evidence-based Co_dependence,False
+2025,Te,1,2,3,1,1,1,4,4,1.3,2.7,Non-critical,Evidence-based Co_dependence,False
+2025,Zn,4,4,2,1,1,1,1,1,4.0,1.4,Non-critical,Evidence-based Co_dependence,False
+2050,Ag,4,1,2,2,2,1,2,1,3.1,1.7,Non-critical,Evidence-based Co_dependence,False
+2050,Al,4,2,2,1,4,3,1,1,3.4,1.9,Non-critical,Evidence-based Co_dependence,False
+2050,B,4,3,1,4,3,3,1,2,3.7,1.9,Non-critical,Evidence-based Co_dependence,False
+2050,Cd,1,2,1,1,1,1,4,1,1.3,1.3,Non-critical,Evidence-based Co_dependence,False
+2050,Cr,4,3,1,1,2,2,1,3,3.7,1.6,Non-critical,Evidence-based Co_dependence,False
+2050,Cu,4,3,1,1,2,2,1,1,3.7,1.2,Non-critical,Evidence-based Co_dependence,False
+2050,Dy,3,1,3,4,3,3,3,4,2.4,3.3,Near-critical,Evidence-based Co_dependence,False
+2050,Fe,4,4,1,1,1,1,1,1,4.0,1.0,Non-critical,Evidence-based Co_dependence,False
+2050,Ga,2,3,2,4,3,3,4,4,2.3,3.0,Near-critical,Evidence-based Co_dependence,False
+2050,Ge,1,3,3,4,2,2,4,4,1.6,3.2,Non-critical,Evidence-based Co_dependence,False
+2050,In,3,3,4,4,2,1,4,3,3.0,3.3,Critical,Evidence-based Co_dependence,False
+2050,Mn,4,3,1,1,3,2,1,1,3.7,1.3,Non-critical,Evidence-based Co_dependence,False
+2050,Mo,4,3,2,1,2,2,2,1,3.7,1.7,Non-critical,Evidence-based Co_dependence,False
+2050,Nd,4,3,4,4,3,3,3,3,3.7,3.5,Critical,Evidence-based Co_dependence,False
+2050,Ni,4,3,2,1,2,2,2,3,3.7,2.1,Near-critical,Evidence-based Co_dependence,False
+2050,Pr,4,3,3,4,3,3,3,3,3.7,3.1,Critical,Evidence-based Co_dependence,False
+2050,Se,2,3,2,4,1,1,4,1,2.3,2.0,Non-critical,Evidence-based Co_dependence,False
+2050,Si,4,3,2,1,1,1,1,4,3.7,2.0,Near-critical,Evidence-based Co_dependence,False
+2050,Tb,4,3,4,4,3,3,3,4,3.7,3.7,Critical,Evidence-based Co_dependence,False
+2050,Te,2,2,4,1,1,1,4,4,2.0,3.1,Near-critical,Evidence-based Co_dependence,False
+2050,Zn,4,4,2,1,1,1,1,1,4.0,1.4,Non-critical,Evidence-based Co_dependence,False
+2025,Ag,4,1,3,2,2,1,2,1,3.1,2.1,Near-critical,Evidence-based PD,False
+2025,Al,4,2,2,1,4,3,1,1,3.4,1.9,Non-critical,Evidence-based PD,False
+2025,B,4,3,1,4,3,3,1,2,3.7,1.9,Non-critical,Evidence-based PD,False
+2025,Cd,1,2,1,1,1,1,4,1,1.3,1.3,Non-critical,Evidence-based PD,False
+2025,Cr,3,3,1,1,2,2,1,3,3.0,1.6,Non-critical,Evidence-based PD,False
+2025,Cu,4,3,1,1,2,2,1,1,3.7,1.2,Non-critical,Evidence-based PD,False
+2025,Dy,3,1,3,4,3,3,3,4,2.4,3.3,Near-critical,Evidence-based PD,False
+2025,Fe,4,4,1,1,1,1,1,1,4.0,1.0,Non-critical,Evidence-based PD,False
+2025,Ga,1,3,2,4,3,3,4,4,1.6,3.0,Non-critical,Evidence-based PD,False
+2025,Ge,1,3,3,4,2,2,4,4,1.6,3.2,Non-critical,Evidence-based PD,False
+2025,In,1,3,2,4,2,1,4,3,1.6,2.5,Non-critical,Evidence-based PD,False
+2025,Mn,3,3,1,1,3,2,1,1,3.0,1.3,Non-critical,Evidence-based PD,False
+2025,Mo,3,3,1,1,2,2,2,1,3.0,1.3,Non-critical,Evidence-based PD,False
+2025,Nd,3,3,3,4,3,3,3,4,3.0,3.3,Critical,Evidence-based PD,False
+2025,Ni,3,3,2,1,2,2,1,3,3.0,2.0,Near-critical,Evidence-based PD,False
+2025,Pr,4,3,2,4,3,3,3,4,3.7,2.9,Near-critical,Evidence-based PD,False
+2025,Se,1,3,1,4,1,1,4,1,1.6,1.6,Non-critical,Evidence-based PD,False
+2025,Si,4,3,1,1,1,1,1,4,3.7,1.6,Non-critical,Evidence-based PD,False
+2025,Tb,3,3,3,4,3,3,3,4,3.0,3.3,Critical,Evidence-based PD,False
+2025,Te,1,2,3,1,1,1,3,3,1.3,2.4,Non-critical,Evidence-based PD,False
+2025,Zn,4,4,2,1,1,1,1,1,4.0,1.4,Non-critical,Evidence-based PD,False
+2050,Ag,4,1,2,2,2,1,2,1,3.1,1.7,Non-critical,Evidence-based PD,False
+2050,Al,4,2,2,1,4,3,1,1,3.4,1.9,Non-critical,Evidence-based PD,False
+2050,B,4,3,1,4,3,3,1,2,3.7,1.9,Non-critical,Evidence-based PD,False
+2050,Cd,1,2,1,1,1,1,4,1,1.3,1.3,Non-critical,Evidence-based PD,False
+2050,Cr,4,3,1,1,2,2,1,3,3.7,1.6,Non-critical,Evidence-based PD,False
+2050,Cu,4,3,1,1,2,2,1,1,3.7,1.2,Non-critical,Evidence-based PD,False
+2050,Dy,3,1,3,4,3,3,3,4,2.4,3.3,Near-critical,Evidence-based PD,False
+2050,Fe,4,4,1,1,1,1,1,1,4.0,1.0,Non-critical,Evidence-based PD,False
+2050,Ga,2,3,2,4,3,3,4,4,2.3,3.0,Near-critical,Evidence-based PD,False
+2050,Ge,1,3,3,4,2,2,4,4,1.6,3.2,Non-critical,Evidence-based PD,False
+2050,In,3,3,4,4,2,1,4,3,3.0,3.3,Critical,Evidence-based PD,False
+2050,Mn,4,3,1,1,3,2,1,1,3.7,1.3,Non-critical,Evidence-based PD,False
+2050,Mo,4,3,2,1,2,2,2,1,3.7,1.7,Non-critical,Evidence-based PD,False
+2050,Nd,4,3,4,4,3,3,3,4,3.7,3.7,Critical,Evidence-based PD,False
+2050,Ni,4,3,2,1,2,2,1,3,3.7,2.0,Near-critical,Evidence-based PD,False
+2050,Pr,4,3,3,4,3,3,3,4,3.7,3.3,Critical,Evidence-based PD,False
+2050,Se,2,3,2,4,1,1,4,1,2.3,2.0,Non-critical,Evidence-based PD,False
+2050,Si,4,3,2,1,1,1,1,4,3.7,2.0,Near-critical,Evidence-based PD,False
+2050,Tb,4,3,4,4,3,3,3,4,3.7,3.7,Critical,Evidence-based PD,False
+2050,Te,2,2,4,1,1,1,3,3,2.0,2.8,Non-critical,Evidence-based PD,True
+2050,Zn,4,4,2,1,1,1,1,1,4.0,1.4,Non-critical,Evidence-based PD,False

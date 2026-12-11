@@ -1,5 +1,11 @@
-Test,Critical_2050,Classes_changed,National_changed,Croatia_wind_Nd,Austria_wind_Nd,Croatia_higher,Austria_higher
-Baseline,"Nd, Si",0,0,5,4,12,2
-Five-year demand windows,"Nd, Si",0,14,4,4,0,0
-Recycling at end of life,"Nd, Si",2,2,5,4,12,2
-DOE medium-term availability,"Nd, Ni",5,14,5,4,12,2
+Test,Critical_2050,Classes_changed,Classes_changed_2050,National_changed,Croatia_wind_Nd,Austria_wind_Nd,Croatia_higher,Austria_higher
+Reference,"In, Nd, Pr, Tb",0,0,0,5,4,12,2
+Five-year demand windows,"In, Nd, Pr, Tb",0,0,14,4,4,0,0
+Evidence-based ED,"Nd, Pr, Tb",1,1,2,5,4,12,2
+Evidence-based Substitution,"In, Nd, Pr, Tb",2,1,2,5,4,12,2
+Evidence-based BA,"Nd, Pr, Tb",5,3,6,5,4,12,2
+Evidence-based RR,"In, Nd, Pr, Tb",2,1,4,5,4,12,2
+Evidence-based PRS,"In, Nd, Pr, Tb",0,0,0,5,4,12,2
+Evidence-based ENV,"In, Nd, Pr, Tb",0,0,0,5,4,12,2
+Evidence-based Co_dependence,"In, Nd, Pr, Tb",0,0,0,5,4,12,2
+Evidence-based PD,"In, Nd, Pr, Tb",1,1,2,5,4,12,2

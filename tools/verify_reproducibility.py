@@ -4,14 +4,15 @@ Usage (from the repository root):
     python tools/verify_reproducibility.py [--workdir rerun]
 
 The script
-1. checks that every CSV in inputs/ is identical to the table embedded in the notebook;
-2. runs the notebook from an empty folder (it never overwrites env501_results/);
+1. checks that every input file the notebook reads exists;
+2. copies the notebook, inputs/ and data/ to a clean folder and runs it there
+   (it never overwrites env501_results/);
 3. requires every QA check of the rerun to pass;
 4. compares each table with the committed one: byte-identical, or numerically equal
    within a relative tolerance of 1e-9 (last-digit floating-point noise between machines);
 5. reports figures whose files differ, which is expected across operating systems and fonts.
 
-It exits with status 1 if an input copy, a QA check or a table does not match.
+It exits with status 1 if an input file is missing, a QA check fails or a table does not match.
 """
 import argparse
 import hashlib
@@ -39,18 +40,9 @@ def sha(path):
 
 
 def check_inputs(notebook):
-    """Each '# Input table · name' block must equal inputs/name.csv byte for byte."""
-    pattern = re.compile(r'# Input table · (.+?)\n.*?StringIO\("""\n(.*?)"""\)', re.S)
-    problems, found = [], 0
-    for cell in notebook.cells:
-        for name, text in pattern.findall(cell.source):
-            found += 1
-            path = INPUTS / (name.replace(" ", "_") + ".csv")
-            if not path.is_file():
-                problems.append(f"missing {path.relative_to(ROOT)}")
-            elif path.read_text(encoding="utf-8") != text:
-                problems.append(f"{path.relative_to(ROOT)} differs from the notebook")
-    return found, problems
+    """Every INPUTS / "name" read by the notebook must exist in inputs/."""
+    names = sorted(set(re.findall(r'INPUTS / "([^"]+)"', "\n".join(c.source for c in notebook.cells))))
+    return names, [f"missing inputs/{name}" for name in names if not (INPUTS / name).is_file()]
 
 
 def tables_equal(a, b):
@@ -74,8 +66,8 @@ def main():
     args = parser.parse_args()
 
     notebook = nbformat.read(NOTEBOOK, as_version=4)
-    found, problems = check_inputs(notebook)
-    print(f"Input tables: {found} embedded, {found - len(problems)} identical to inputs/.")
+    names, problems = check_inputs(notebook)
+    print(f"Input files: {len(names)} read by the notebook, {len(names) - len(problems)} present in inputs/.")
     for problem in problems:
         print(f"  FAIL  {problem}")
 
@@ -83,6 +75,8 @@ def main():
     if workdir.exists():
         shutil.rmtree(workdir)
     workdir.mkdir(parents=True)
+    for folder in ("inputs", "data"):
+        shutil.copytree(ROOT / folder, workdir / folder)
     print(f"Running the notebook in {workdir} ...")
     NotebookClient(notebook, timeout=1800, kernel_name="python3",
                    resources={"metadata": {"path": str(workdir)}}).execute()
