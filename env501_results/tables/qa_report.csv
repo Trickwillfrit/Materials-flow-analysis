@@ -64,4 +64,4 @@ Reference ITE and SR equal the workbook formulas,Maximum absolute difference ≤
 Evidence-based comparison keeps the national adjustments,Maximum absolute difference ≤ 0,0,PASS
 Robustness rescoring reproduces the reference,Maximum absolute difference ≤ 0,0,PASS
 Robustness tests cover every case,42 external rows and 46 national rows for each of the ten cases,420 / 460,PASS
-Export completeness,"All scheduled tables and figures exist, table dimensions round-trip",91,PASS
+Export completeness,"All scheduled tables and figures exist, table dimensions round-trip",93,PASS

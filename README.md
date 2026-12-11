@@ -47,7 +47,7 @@ data/raw/                                archived capacity extracts (IRENA via O
 data/regression/                         archived results of the original release, for the regression test
 env501_results/
   tables/                                73 result tables, including qa_report.csv
-  figures/                               18 figures (00–15)
+  figures/                               20 figures (00–16)
   manifest.csv                           SHA-256 fingerprint of every output
   runtime.json                           software versions of the committed run
 annex/                                   change log, export crosswalk, original cell inventory, BibTeX
@@ -97,6 +97,7 @@ The committed results come from Python 3.13 with pandas 2.2.3, NumPy 2.3.5, Matp
 | 8.2 | Generation, all materials, end of life, full-scope climate, lifetimes (Figures 9–13) |
 | 8.3 | Team reference scores versus evidence-based scores (Figures 14–15) |
 | 8.4 | Robustness: demand-growth window and one indicator at a time |
+| 8.5 | Yearly inputs, end-of-life outputs and in-use stocks by country (Figure 16) |
 | 9 | Provenance and source register |
 | 10 | Regression test against the original release |
 | 11 | Limitations |
