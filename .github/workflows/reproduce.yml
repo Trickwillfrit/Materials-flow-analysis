@@ -23,6 +23,16 @@ jobs:
       - name: Rerun the notebook and compare with the committed results
         run: python tools/verify_reproducibility.py --workdir rerun
 
+      - name: Check that the exploratory data analysis runs
+        run: |
+          python - <<'PY'
+          import nbformat
+          from nbclient import NotebookClient
+          nb = nbformat.read("ENV501_Exploratory_Data_Analysis.ipynb", as_version=4)
+          NotebookClient(nb, timeout=600, kernel_name="python3").execute()
+          print("EDA notebook runs without errors.")
+          PY
+
       - name: Keep the rerun outputs
         if: always()
         uses: actions/upload-artifact@v4

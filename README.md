@@ -42,6 +42,7 @@ Austria / Croatia, reference case, from `env501_results/tables/report_findings.c
 
 ```
 ENV501_Austria_Croatia_MFA_Final.ipynb   the model: run it top to bottom
+ENV501_Exploratory_Data_Analysis.ipynb   exploratory analysis of the input data (start here)
 inputs/                                  input tables (CSV) and the team's criticality workbook (xlsx), read by the notebook
 data/raw/                                archived capacity extracts (IRENA via OWID)
 data/regression/                         archived results of the original release, for the regression test
@@ -52,9 +53,25 @@ env501_results/
   runtime.json                           software versions of the committed run
 annex/                                   change log, export crosswalk, original cell inventory, BibTeX
 tools/verify_reproducibility.py          reruns the notebook and compares with the committed results
+eda_results/                             figures (E01–E12) and summary tables of the exploratory analysis
 docs/audit/                              independent audit of 10 December 2026 and review of the team scores
 docs/archive/                            superseded audit report and workbook (release before section 8.1)
 ```
+
+## Exploratory data analysis
+
+`ENV501_Exploratory_Data_Analysis.ipynb` explores the inputs before any modelling. It answers four questions:
+
+- What data do we have?
+- How ambitious are the national targets?
+- Which materials matter?
+- How do the team's criticality scores compare with the raw data?
+
+It reads only `inputs/` and writes 12 figures and 9 tables to `eda_results/`. Among the findings:
+
+- Austrian wind needs almost twice its record build rate to reach its 2030 target.
+- The magnet elements per GW of new wind capacity rise by 42% to 106% by 2050.
+- The team scores agree with the data on concentration and co-dependence, but differ on recycling, governance and environmental performance.
 
 ## Reproduce the results
 

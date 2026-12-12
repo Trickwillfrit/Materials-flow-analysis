@@ -1,0 +1,5 @@
+Country,Technology,First_year,Years_observed,Missing_years,Stock_2025_GW,Target_2030_GW,Target_2050_GW,Share_of_2050_reached_pct,Growth_2015_2025_pct_per_year,Record_net_addition_GW,Record_year,Mean_net_addition_2021_2025_GW,Needed_net_addition_2026_2030_GW,Needed_vs_record,Years_with_decline
+Austria,Solar PV,2000,26,0,10.295,20.0,40.0,25.738,27.082,2.594,2023,1.65,1.941,0.748,2005
+Austria,Wind,2000,26,0,4.292,8.4,11.8,36.374,5.601,0.436,2014,0.213,0.822,1.885,none
+Croatia,Solar PV,2009,17,0,1.319,2.382,5.77,22.856,39.34,0.439,2024,0.242,0.213,0.484,none
+Croatia,Wind,2004,22,0,1.375,2.268,4.353,31.592,12.647,0.186,2021,0.115,0.179,0.962,none

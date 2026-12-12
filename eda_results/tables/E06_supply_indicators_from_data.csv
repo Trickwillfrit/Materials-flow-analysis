@@ -1,0 +1,22 @@
+Material,Stage,Top_producer,Top_share_pct,Covered_pct,HHI_lower,WGI_weighted,EPI_weighted,PD_from_data,PRS_from_data,ENV_from_data,EOL_RIR_pct,RR_from_data
+Ag,Extraction,Mexico,24.3,82.7,1098.89,5.05,46.72,1,3,2,4.0,4
+Al,Extraction,Australia,28.4,84.3,1714.01,4.59,46.51,1,3,2,32.0,3
+B,Extraction,Türkiye,48.4,84.0,3077.06,4.6,44.71,2,3,3,1.0,4
+Cd,Processing,China,35.9,83.4,1783.48,4.56,45.19,1,3,2,30.0,3
+Cr,Extraction,South Africa,55.5,83.6,3480.5,4.97,41.42,3,3,3,21.0,4
+Cu,Extraction,Chile,27.7,81.9,1130.23,4.4,47.54,1,2,2,55.0,2
+Dy,Processing,China,100.0,100.0,10000.0,5.68,35.4,4,3,3,1.0,4
+Fe,Extraction,Australia,37.33,81.06,1964.8,3.88,51.46,1,2,2,31.0,3
+Ga,Processing,China,93.8,93.8,8798.44,5.68,35.4,4,3,3,0.0,4
+Ge,Processing,China,83.1,83.1,6905.61,5.68,35.4,4,3,3,2.0,4
+In,Processing,China,51.0,96.0,3414.0,4.32,44.81,3,2,3,1.0,4
+Mn,Extraction,South Africa,29.3,86.0,1510.08,4.66,47.08,1,3,2,9.0,4
+Mo,Extraction,China,38.3,85.5,2267.99,4.43,44.23,1,2,3,30.0,3
+Nd,Processing,China,84.9,84.9,7208.01,5.68,35.4,4,3,3,1.0,4
+Ni,Extraction,Indonesia,61.3,83.1,3899.11,5.29,35.58,3,3,3,16.0,4
+Pr,Processing,China,85.0,100.0,7354.0,5.52,36.09,4,3,3,1.0,4
+Se,Processing,China,35.06,81.86,1708.42,4.5,47.25,1,3,2,1.0,4
+Si,Processing,China,75.7,95.1,5843.07,5.26,40.64,4,3,3,0.0,4
+Tb,Processing,China,100.0,100.0,10000.0,5.68,35.4,4,3,3,1.0,4
+Te,Processing,China,69.0,97.0,4971.0,4.92,42.57,3,3,3,1.0,4
+Zn,Extraction,China,33.3,82.5,1469.69,4.98,42.87,1,3,3,34.0,3
