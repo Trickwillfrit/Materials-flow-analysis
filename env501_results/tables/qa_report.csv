@@ -23,7 +23,8 @@ Material_Stock_t all scenarios,Finite and nonnegative,6.2699976130895e-05,PASS
 Cohort masses,Finite/nonnegative,0.0,PASS
 "Material mass balance vs surviving vintages, all scenarios (t)",Maximum absolute difference ≤ 1e-07,1.45519152e-09,PASS
 Structural materials excluded from index,21 assessed and 46 applicable national rows per external year,"{2025: 46, 2050: 46}",PASS
-Integrated score completeness and bounds,Finite and bounded 0–6,"1–5, clipped 0",PASS
+Integrated score completeness and bounds,Finite and bounded 0–6,"0–5, clipped 0",PASS
+2025 national assessment,BT = D = 1 with no BT or D adjustment; score = external level + RM adjustment,46 rows,PASS
 External factor domain,42 complete rows with all components 1–4,42,PASS
 Threshold equality and near-critical edges,3/3 critical; 2/3 and 3/2 near; 2.9/2.9 noncritical,"[3, 2, 2, 1]",PASS
 "BT, D and RM tie conventions",BT .2/.5 = 1/0; D 2/5 = 0/1; RM 30/60 = 1/0,boundary tests,PASS
@@ -43,7 +44,7 @@ Impact domain,No missing/negative quantified impacts,0.0,PASS
 Material contributions reconcile to annual totals (t CO2e),Maximum absolute difference ≤ 1e-07,2.32830644e-10,PASS
 Baseline silicon stress agrees with climate total (Mt CO2e),Maximum absolute difference ≤ 1e-10,4.4408921e-16,PASS
 Secondary supply upper bound,No same-year substitution potential exceeds gross demand or gross EoL,2968,PASS
-Provenance keys,Each input record resolves to a reference,1030,PASS
+Provenance keys,Each input record resolves to a reference,1031,PASS
 Intensity matrix coverage and pairing,One paired row per baseline material and year,42,PASS
 Original dominant shares independently recovered,Maximum absolute difference ≤ 1e-12,0,PASS
 Supply-risk axis held fixed,Maximum absolute difference ≤ 1e-12,0,PASS
