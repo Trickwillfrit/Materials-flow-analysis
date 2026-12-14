@@ -5,7 +5,7 @@ Austria,Solar PV,Cd,1.8649147292532269,0,1,1,Reference,0
 Austria,Solar PV,Cu,1.4830175147728781,0,1,1,Reference,0
 Austria,Solar PV,Ga,1.9229486946301908,0,2,2,Reference,0
 Austria,Solar PV,Ge,2.497303107368418,1,1,2,Reference,0
-Austria,Solar PV,In,2.0708678249863595,1,3,4,Reference,0
+Austria,Solar PV,In,2.0708678249863595,1,2,3,Reference,0
 Austria,Solar PV,Se,1.7750295642740226,0,1,1,Reference,0
 Austria,Solar PV,Si,1.0141926148384104,0,2,2,Reference,0
 Austria,Solar PV,Te,1.8598239702106794,0,2,2,Reference,0
@@ -28,7 +28,7 @@ Croatia,Solar PV,Cd,0.9158131894399202,0,1,1,Reference,0
 Croatia,Solar PV,Cu,0.7282729761822774,0,1,1,Reference,0
 Croatia,Solar PV,Ga,0.9443122248617732,0,2,2,Reference,0
 Croatia,Solar PV,Ge,1.2263633762349604,0,1,1,Reference,0
-Croatia,Solar PV,In,1.0169516267742174,0,3,3,Reference,0
+Croatia,Solar PV,In,1.0169516267742174,0,2,2,Reference,0
 Croatia,Solar PV,Se,0.8716728229493291,0,1,1,Reference,0
 Croatia,Solar PV,Si,0.4980447409911891,0,2,2,Reference,0
 Croatia,Solar PV,Te,0.9133132444278003,0,2,2,Reference,0
@@ -51,7 +51,7 @@ Austria,Solar PV,Cd,1.661678635069333,0,1,1,Five-year demand windows,0
 Austria,Solar PV,Cu,1.2394588006404135,0,1,1,Five-year demand windows,0
 Austria,Solar PV,Ga,1.7138921015890196,0,2,2,Five-year demand windows,0
 Austria,Solar PV,Ge,2.2899054912477217,1,1,2,Five-year demand windows,0
-Austria,Solar PV,In,1.8538145789073739,0,3,3,Five-year demand windows,-1
+Austria,Solar PV,In,1.8538145789073739,0,2,2,Five-year demand windows,-1
 Austria,Solar PV,Se,1.6073223172246067,0,1,1,Five-year demand windows,0
 Austria,Solar PV,Si,0.8641698070453798,0,2,2,Five-year demand windows,0
 Austria,Solar PV,Te,1.6629082456870763,0,2,2,Five-year demand windows,0
@@ -74,7 +74,7 @@ Croatia,Solar PV,Cd,1.6425216955030966,0,1,1,Five-year demand windows,0
 Croatia,Solar PV,Cu,1.2548489092270672,0,1,1,Five-year demand windows,0
 Croatia,Solar PV,Ga,1.6845969592949501,0,2,2,Five-year demand windows,0
 Croatia,Solar PV,Ge,2.219457971956237,1,1,2,Five-year demand windows,1
-Croatia,Solar PV,In,1.8193100331383754,0,3,3,Five-year demand windows,0
+Croatia,Solar PV,In,1.8193100331383754,0,2,2,Five-year demand windows,0
 Croatia,Solar PV,Se,1.576244748044894,0,1,1,Five-year demand windows,0
 Croatia,Solar PV,Si,0.8838918512028116,0,2,2,Five-year demand windows,0
 Croatia,Solar PV,Te,1.6409359368154863,0,2,2,Five-year demand windows,0
@@ -97,7 +97,7 @@ Austria,Solar PV,Cd,1.8649147292532269,0,1,1,Evidence-based ED,0
 Austria,Solar PV,Cu,1.4830175147728781,0,1,1,Evidence-based ED,0
 Austria,Solar PV,Ga,1.9229486946301908,0,2,2,Evidence-based ED,0
 Austria,Solar PV,Ge,2.497303107368418,1,1,2,Evidence-based ED,0
-Austria,Solar PV,In,2.0708678249863595,1,2,3,Evidence-based ED,-1
+Austria,Solar PV,In,2.0708678249863595,1,2,3,Evidence-based ED,0
 Austria,Solar PV,Se,1.7750295642740226,0,1,1,Evidence-based ED,0
 Austria,Solar PV,Si,1.0141926148384104,0,2,2,Evidence-based ED,0
 Austria,Solar PV,Te,1.8598239702106794,0,2,2,Evidence-based ED,0
@@ -120,7 +120,7 @@ Croatia,Solar PV,Cd,0.9158131894399202,0,1,1,Evidence-based ED,0
 Croatia,Solar PV,Cu,0.7282729761822774,0,1,1,Evidence-based ED,0
 Croatia,Solar PV,Ga,0.9443122248617732,0,2,2,Evidence-based ED,0
 Croatia,Solar PV,Ge,1.2263633762349604,0,1,1,Evidence-based ED,0
-Croatia,Solar PV,In,1.0169516267742174,0,2,2,Evidence-based ED,-1
+Croatia,Solar PV,In,1.0169516267742174,0,2,2,Evidence-based ED,0
 Croatia,Solar PV,Se,0.8716728229493291,0,1,1,Evidence-based ED,0
 Croatia,Solar PV,Si,0.4980447409911891,0,2,2,Evidence-based ED,0
 Croatia,Solar PV,Te,0.9133132444278003,0,2,2,Evidence-based ED,0
@@ -143,7 +143,7 @@ Austria,Solar PV,Cd,1.8649147292532269,0,1,1,Evidence-based Substitution,0
 Austria,Solar PV,Cu,1.4830175147728781,0,1,1,Evidence-based Substitution,0
 Austria,Solar PV,Ga,1.9229486946301908,0,2,2,Evidence-based Substitution,0
 Austria,Solar PV,Ge,2.497303107368418,1,1,2,Evidence-based Substitution,0
-Austria,Solar PV,In,2.0708678249863595,1,3,4,Evidence-based Substitution,0
+Austria,Solar PV,In,2.0708678249863595,1,2,3,Evidence-based Substitution,0
 Austria,Solar PV,Se,1.7750295642740226,0,1,1,Evidence-based Substitution,0
 Austria,Solar PV,Si,1.0141926148384104,0,2,2,Evidence-based Substitution,0
 Austria,Solar PV,Te,1.8598239702106794,0,1,1,Evidence-based Substitution,-1
@@ -157,8 +157,8 @@ Austria,Wind,Mn,1.936873801808564,0,1,1,Evidence-based Substitution,0
 Austria,Wind,Mo,1.9932533915864281,0,1,1,Evidence-based Substitution,0
 Austria,Wind,Nd,3.124017166731179,1,3,4,Evidence-based Substitution,0
 Austria,Wind,Ni,1.8186136917951607,0,2,2,Evidence-based Substitution,0
-Austria,Wind,Pr,3.239555945895456,1,3,4,Evidence-based Substitution,0
-Austria,Wind,Tb,3.5003104771703915,1,3,4,Evidence-based Substitution,0
+Austria,Wind,Pr,3.239555945895456,1,2,3,Evidence-based Substitution,-1
+Austria,Wind,Tb,3.5003104771703915,1,2,3,Evidence-based Substitution,-1
 Austria,Wind,Zn,1.9279053800040047,0,1,1,Evidence-based Substitution,0
 Croatia,Solar PV,Ag,0.21158658656443083,0,1,1,Evidence-based Substitution,0
 Croatia,Solar PV,Al,0.7281532546395079,0,1,1,Evidence-based Substitution,0
@@ -166,7 +166,7 @@ Croatia,Solar PV,Cd,0.9158131894399202,0,1,1,Evidence-based Substitution,0
 Croatia,Solar PV,Cu,0.7282729761822774,0,1,1,Evidence-based Substitution,0
 Croatia,Solar PV,Ga,0.9443122248617732,0,2,2,Evidence-based Substitution,0
 Croatia,Solar PV,Ge,1.2263633762349604,0,1,1,Evidence-based Substitution,0
-Croatia,Solar PV,In,1.0169516267742174,0,3,3,Evidence-based Substitution,0
+Croatia,Solar PV,In,1.0169516267742174,0,2,2,Evidence-based Substitution,0
 Croatia,Solar PV,Se,0.8716728229493291,0,1,1,Evidence-based Substitution,0
 Croatia,Solar PV,Si,0.4980447409911891,0,2,2,Evidence-based Substitution,0
 Croatia,Solar PV,Te,0.9133132444278003,0,1,1,Evidence-based Substitution,-1
@@ -180,8 +180,8 @@ Croatia,Wind,Mn,3.7194500323834085,1,1,2,Evidence-based Substitution,0
 Croatia,Wind,Mo,3.8277178332226938,1,1,2,Evidence-based Substitution,0
 Croatia,Wind,Nd,5.999165119128945,2,3,5,Evidence-based Substitution,0
 Croatia,Wind,Ni,3.49235079153029,1,2,3,Evidence-based Substitution,0
-Croatia,Wind,Pr,6.221038488216202,2,3,5,Evidence-based Substitution,0
-Croatia,Wind,Tb,6.721775009557481,2,3,5,Evidence-based Substitution,0
+Croatia,Wind,Pr,6.221038488216202,2,2,4,Evidence-based Substitution,-1
+Croatia,Wind,Tb,6.721775009557481,2,2,4,Evidence-based Substitution,-1
 Croatia,Wind,Zn,3.7022276419828315,1,1,2,Evidence-based Substitution,0
 Austria,Solar PV,Ag,0.4308640084532286,0,2,2,Evidence-based BA,1
 Austria,Solar PV,Al,1.4827737199999989,0,1,1,Evidence-based BA,0
@@ -189,7 +189,7 @@ Austria,Solar PV,Cd,1.8649147292532269,0,1,1,Evidence-based BA,0
 Austria,Solar PV,Cu,1.4830175147728781,0,1,1,Evidence-based BA,0
 Austria,Solar PV,Ga,1.9229486946301908,0,2,2,Evidence-based BA,0
 Austria,Solar PV,Ge,2.497303107368418,1,1,2,Evidence-based BA,0
-Austria,Solar PV,In,2.0708678249863595,1,2,3,Evidence-based BA,-1
+Austria,Solar PV,In,2.0708678249863595,1,1,2,Evidence-based BA,-1
 Austria,Solar PV,Se,1.7750295642740226,0,1,1,Evidence-based BA,0
 Austria,Solar PV,Si,1.0141926148384104,0,2,2,Evidence-based BA,0
 Austria,Solar PV,Te,1.8598239702106794,0,2,2,Evidence-based BA,0
@@ -212,7 +212,7 @@ Croatia,Solar PV,Cd,0.9158131894399202,0,1,1,Evidence-based BA,0
 Croatia,Solar PV,Cu,0.7282729761822774,0,1,1,Evidence-based BA,0
 Croatia,Solar PV,Ga,0.9443122248617732,0,2,2,Evidence-based BA,0
 Croatia,Solar PV,Ge,1.2263633762349604,0,1,1,Evidence-based BA,0
-Croatia,Solar PV,In,1.0169516267742174,0,2,2,Evidence-based BA,-1
+Croatia,Solar PV,In,1.0169516267742174,0,1,1,Evidence-based BA,-1
 Croatia,Solar PV,Se,0.8716728229493291,0,1,1,Evidence-based BA,0
 Croatia,Solar PV,Si,0.4980447409911891,0,2,2,Evidence-based BA,0
 Croatia,Solar PV,Te,0.9133132444278003,0,2,2,Evidence-based BA,0
@@ -235,7 +235,7 @@ Austria,Solar PV,Cd,1.8649147292532269,0,1,1,Evidence-based RR,0
 Austria,Solar PV,Cu,1.4830175147728781,0,1,1,Evidence-based RR,0
 Austria,Solar PV,Ga,1.9229486946301908,0,2,2,Evidence-based RR,0
 Austria,Solar PV,Ge,2.497303107368418,1,1,2,Evidence-based RR,0
-Austria,Solar PV,In,2.0708678249863595,1,3,4,Evidence-based RR,0
+Austria,Solar PV,In,2.0708678249863595,1,2,3,Evidence-based RR,0
 Austria,Solar PV,Se,1.7750295642740226,0,1,1,Evidence-based RR,0
 Austria,Solar PV,Si,1.0141926148384104,0,2,2,Evidence-based RR,0
 Austria,Solar PV,Te,1.8598239702106794,0,2,2,Evidence-based RR,0
@@ -258,7 +258,7 @@ Croatia,Solar PV,Cd,0.9158131894399202,0,1,1,Evidence-based RR,0
 Croatia,Solar PV,Cu,0.7282729761822774,0,1,1,Evidence-based RR,0
 Croatia,Solar PV,Ga,0.9443122248617732,0,2,2,Evidence-based RR,0
 Croatia,Solar PV,Ge,1.2263633762349604,0,1,1,Evidence-based RR,0
-Croatia,Solar PV,In,1.0169516267742174,0,3,3,Evidence-based RR,0
+Croatia,Solar PV,In,1.0169516267742174,0,2,2,Evidence-based RR,0
 Croatia,Solar PV,Se,0.8716728229493291,0,1,1,Evidence-based RR,0
 Croatia,Solar PV,Si,0.4980447409911891,0,2,2,Evidence-based RR,0
 Croatia,Solar PV,Te,0.9133132444278003,0,2,2,Evidence-based RR,0
@@ -281,7 +281,7 @@ Austria,Solar PV,Cd,1.8649147292532269,0,1,1,Evidence-based PRS,0
 Austria,Solar PV,Cu,1.4830175147728781,0,1,1,Evidence-based PRS,0
 Austria,Solar PV,Ga,1.9229486946301908,0,2,2,Evidence-based PRS,0
 Austria,Solar PV,Ge,2.497303107368418,1,1,2,Evidence-based PRS,0
-Austria,Solar PV,In,2.0708678249863595,1,3,4,Evidence-based PRS,0
+Austria,Solar PV,In,2.0708678249863595,1,2,3,Evidence-based PRS,0
 Austria,Solar PV,Se,1.7750295642740226,0,1,1,Evidence-based PRS,0
 Austria,Solar PV,Si,1.0141926148384104,0,2,2,Evidence-based PRS,0
 Austria,Solar PV,Te,1.8598239702106794,0,2,2,Evidence-based PRS,0
@@ -304,7 +304,7 @@ Croatia,Solar PV,Cd,0.9158131894399202,0,1,1,Evidence-based PRS,0
 Croatia,Solar PV,Cu,0.7282729761822774,0,1,1,Evidence-based PRS,0
 Croatia,Solar PV,Ga,0.9443122248617732,0,2,2,Evidence-based PRS,0
 Croatia,Solar PV,Ge,1.2263633762349604,0,1,1,Evidence-based PRS,0
-Croatia,Solar PV,In,1.0169516267742174,0,3,3,Evidence-based PRS,0
+Croatia,Solar PV,In,1.0169516267742174,0,2,2,Evidence-based PRS,0
 Croatia,Solar PV,Se,0.8716728229493291,0,1,1,Evidence-based PRS,0
 Croatia,Solar PV,Si,0.4980447409911891,0,2,2,Evidence-based PRS,0
 Croatia,Solar PV,Te,0.9133132444278003,0,2,2,Evidence-based PRS,0
@@ -327,7 +327,7 @@ Austria,Solar PV,Cd,1.8649147292532269,0,1,1,Evidence-based ENV,0
 Austria,Solar PV,Cu,1.4830175147728781,0,1,1,Evidence-based ENV,0
 Austria,Solar PV,Ga,1.9229486946301908,0,2,2,Evidence-based ENV,0
 Austria,Solar PV,Ge,2.497303107368418,1,1,2,Evidence-based ENV,0
-Austria,Solar PV,In,2.0708678249863595,1,3,4,Evidence-based ENV,0
+Austria,Solar PV,In,2.0708678249863595,1,2,3,Evidence-based ENV,0
 Austria,Solar PV,Se,1.7750295642740226,0,1,1,Evidence-based ENV,0
 Austria,Solar PV,Si,1.0141926148384104,0,2,2,Evidence-based ENV,0
 Austria,Solar PV,Te,1.8598239702106794,0,2,2,Evidence-based ENV,0
@@ -350,7 +350,7 @@ Croatia,Solar PV,Cd,0.9158131894399202,0,1,1,Evidence-based ENV,0
 Croatia,Solar PV,Cu,0.7282729761822774,0,1,1,Evidence-based ENV,0
 Croatia,Solar PV,Ga,0.9443122248617732,0,2,2,Evidence-based ENV,0
 Croatia,Solar PV,Ge,1.2263633762349604,0,1,1,Evidence-based ENV,0
-Croatia,Solar PV,In,1.0169516267742174,0,3,3,Evidence-based ENV,0
+Croatia,Solar PV,In,1.0169516267742174,0,2,2,Evidence-based ENV,0
 Croatia,Solar PV,Se,0.8716728229493291,0,1,1,Evidence-based ENV,0
 Croatia,Solar PV,Si,0.4980447409911891,0,2,2,Evidence-based ENV,0
 Croatia,Solar PV,Te,0.9133132444278003,0,2,2,Evidence-based ENV,0
@@ -373,7 +373,7 @@ Austria,Solar PV,Cd,1.8649147292532269,0,1,1,Evidence-based Co_dependence,0
 Austria,Solar PV,Cu,1.4830175147728781,0,1,1,Evidence-based Co_dependence,0
 Austria,Solar PV,Ga,1.9229486946301908,0,2,2,Evidence-based Co_dependence,0
 Austria,Solar PV,Ge,2.497303107368418,1,1,2,Evidence-based Co_dependence,0
-Austria,Solar PV,In,2.0708678249863595,1,3,4,Evidence-based Co_dependence,0
+Austria,Solar PV,In,2.0708678249863595,1,2,3,Evidence-based Co_dependence,0
 Austria,Solar PV,Se,1.7750295642740226,0,1,1,Evidence-based Co_dependence,0
 Austria,Solar PV,Si,1.0141926148384104,0,2,2,Evidence-based Co_dependence,0
 Austria,Solar PV,Te,1.8598239702106794,0,2,2,Evidence-based Co_dependence,0
@@ -396,7 +396,7 @@ Croatia,Solar PV,Cd,0.9158131894399202,0,1,1,Evidence-based Co_dependence,0
 Croatia,Solar PV,Cu,0.7282729761822774,0,1,1,Evidence-based Co_dependence,0
 Croatia,Solar PV,Ga,0.9443122248617732,0,2,2,Evidence-based Co_dependence,0
 Croatia,Solar PV,Ge,1.2263633762349604,0,1,1,Evidence-based Co_dependence,0
-Croatia,Solar PV,In,1.0169516267742174,0,3,3,Evidence-based Co_dependence,0
+Croatia,Solar PV,In,1.0169516267742174,0,2,2,Evidence-based Co_dependence,0
 Croatia,Solar PV,Se,0.8716728229493291,0,1,1,Evidence-based Co_dependence,0
 Croatia,Solar PV,Si,0.4980447409911891,0,2,2,Evidence-based Co_dependence,0
 Croatia,Solar PV,Te,0.9133132444278003,0,2,2,Evidence-based Co_dependence,0
@@ -419,7 +419,7 @@ Austria,Solar PV,Cd,1.8649147292532269,0,1,1,Evidence-based PD,0
 Austria,Solar PV,Cu,1.4830175147728781,0,1,1,Evidence-based PD,0
 Austria,Solar PV,Ga,1.9229486946301908,0,2,2,Evidence-based PD,0
 Austria,Solar PV,Ge,2.497303107368418,1,1,2,Evidence-based PD,0
-Austria,Solar PV,In,2.0708678249863595,1,3,4,Evidence-based PD,0
+Austria,Solar PV,In,2.0708678249863595,1,2,3,Evidence-based PD,0
 Austria,Solar PV,Se,1.7750295642740226,0,1,1,Evidence-based PD,0
 Austria,Solar PV,Si,1.0141926148384104,0,2,2,Evidence-based PD,0
 Austria,Solar PV,Te,1.8598239702106794,0,1,1,Evidence-based PD,-1
@@ -442,7 +442,7 @@ Croatia,Solar PV,Cd,0.9158131894399202,0,1,1,Evidence-based PD,0
 Croatia,Solar PV,Cu,0.7282729761822774,0,1,1,Evidence-based PD,0
 Croatia,Solar PV,Ga,0.9443122248617732,0,2,2,Evidence-based PD,0
 Croatia,Solar PV,Ge,1.2263633762349604,0,1,1,Evidence-based PD,0
-Croatia,Solar PV,In,1.0169516267742174,0,3,3,Evidence-based PD,0
+Croatia,Solar PV,In,1.0169516267742174,0,2,2,Evidence-based PD,0
 Croatia,Solar PV,Se,0.8716728229493291,0,1,1,Evidence-based PD,0
 Croatia,Solar PV,Si,0.4980447409911891,0,2,2,Evidence-based PD,0
 Croatia,Solar PV,Te,0.9133132444278003,0,1,1,Evidence-based PD,-1

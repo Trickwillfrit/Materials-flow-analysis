@@ -32,12 +32,12 @@ Austria / Croatia, reference case, from `env501_results/tables/report_findings.c
 
 - **Capacity in 2050:** PV 40.0 / 5.77 GW, wind 11.8 / 4.35 GW. Between 2026 and 2050, 49.8 / 6.8 GW of PV are installed and 20.1 / 2.4 GW retire.
 - **Wind neodymium, 2026–2050:** 962 / 324 t of inflow and 382 / 102 t reaching end of life.
-- **External criticality (team scores):** neodymium and terbium are critical in 2025; indium, neodymium, praseodymium and terbium are critical in 2050.
+- **External criticality (team scores):** neodymium and terbium are critical in 2025; neodymium, praseodymium and terbium are critical in 2050.
 - **National criticality, 2050:** wind neodymium, praseodymium and terbium reach 5/6 in Croatia and 4/6 in Austria. Croatia scores higher in 12 of 23 cases because its wind demand grows more between 2025 and 2050; section 8.4 shows that this gap depends on the single reference years.
 - **National criticality, 2025:** 2025 is the reference year, so build-out and demand growth equal 1 and only recycling maturity adjusts the external level (−1 in both countries). Wind neodymium and terbium reach 2/6, PV silver and wind dysprosium, nickel and praseodymium 1/6, and the two countries score the same on all 23 pairs.
 - **Upstream climate, 2026–2050, primary routes including bulk materials:** PV 26.7 / 3.6 Mt CO₂e, wind 7.6 / 2.5 Mt CO₂e. Bulk materials make up about 48% of the PV totals and 84% of the wind totals.
-- **Evidence-based comparison (section 8.3):** with indicators derived from documented sources, neodymium and silicon are critical in 2050. The two scorings differ on 14 of 42 classes and 138 of 336 indicator scores.
-- **Robustness (section 8.4):** no single evidence-based indicator removes neodymium, praseodymium or terbium from the critical class in 2050. Indium depends on the energy-demand and availability judgements, and the higher Croatian scores depend on using single reference years for demand growth.
+- **Evidence-based comparison (section 8.3):** with indicators derived from documented sources, neodymium and silicon are critical in 2050. The two scorings differ on 13 of 42 classes and 122 of 336 indicator scores; their energy-demand scores are identical.
+- **Robustness (section 8.4):** neodymium stays critical in 2050 whichever single team indicator is replaced by its evidence-based value. Praseodymium and terbium are critical only with the team's substitution scores, and the higher Croatian scores depend on using single reference years for demand growth.
 
 ## Repository layout
 

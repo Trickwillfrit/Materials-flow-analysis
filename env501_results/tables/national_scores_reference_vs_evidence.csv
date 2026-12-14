@@ -12,7 +12,7 @@ Austria,Solar PV,Ga,2050,0,2,2,2,2,0
 Austria,Solar PV,Ge,2025,0,1,0,1,0,0
 Austria,Solar PV,Ge,2050,1,1,2,1,2,0
 Austria,Solar PV,In,2025,0,1,0,1,0,0
-Austria,Solar PV,In,2050,1,3,4,2,3,-1
+Austria,Solar PV,In,2050,1,2,3,2,3,0
 Austria,Solar PV,Se,2025,0,1,0,1,0,0
 Austria,Solar PV,Se,2050,0,1,1,1,1,0
 Austria,Solar PV,Si,2025,0,1,0,2,1,1
@@ -58,7 +58,7 @@ Croatia,Solar PV,Ga,2050,0,2,2,2,2,0
 Croatia,Solar PV,Ge,2025,0,1,0,1,0,0
 Croatia,Solar PV,Ge,2050,0,1,1,1,1,0
 Croatia,Solar PV,In,2025,0,1,0,1,0,0
-Croatia,Solar PV,In,2050,0,3,3,2,2,-1
+Croatia,Solar PV,In,2050,0,2,2,2,2,0
 Croatia,Solar PV,Se,2025,0,1,0,1,0,0
 Croatia,Solar PV,Se,2050,0,1,1,1,1,0
 Croatia,Solar PV,Si,2025,0,1,0,2,1,1

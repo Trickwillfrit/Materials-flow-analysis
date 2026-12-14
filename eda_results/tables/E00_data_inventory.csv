@@ -10,4 +10,4 @@ gwp_routes.csv,Cradle-to-gate GWP of the element supply routes,49,8,1,"CLIC, S38
 bulk_climate_factors.csv,"Cradle-to-gate GWP of steel, concrete, glass, plastics, composites",6,7,0,"AGC26, ESU26, KBOB24, TFE25, WSA25"
 lifetime_shapes.csv,Weibull shape factors of the lifetime sensitivity case,2,4,0,"IRENA26EOL, W12"
 references.csv,Bibliography with page and table locators,51,7,8,"AGC26, ARCHIVE, AT26, CLIC, COURSE, DOE23, EC23, EPI24, ESU26, EUROSTAT_PEH, HR25, IRENA26, IRENA26EOL, JRC20, KBOB24, MDC26, MODEL, NRCNI, NRCZN, OWIDPV, OWIDW, PV25, RM23, S38, S38DATA, SESSIONS, STAN, S_IN, S_MO, S_TE, TEAM26, TFE25, USGS26, USGS_Ag, USGS_B, USGS_Cd, USGS_Cr, USGS_Fe, USGS_Ge, USGS_In, USGS_Mo, USGS_Se, USGS_Zn, W12, W6, W9, WGI, WIND25, WMD22, WMD25, WSA25"
-MFA_Group_Project_cleaned.xlsx,"Team criticality scores, 8 indicators, 2025 and 2050",42,10,0,
+MFA_Group_Project.xlsx,"Team criticality scores, 8 indicators, 2025 and 2050",42,10,0,
